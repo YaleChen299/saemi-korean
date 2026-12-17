@@ -30,7 +30,7 @@ function setSpeakingTurn(row){
 }
 function playExchange(rows,button){
   if(playingButton===button){stopSound();return}
-  const turns=button.parentElement.querySelectorAll(".dialogue,.example")
+  const turns=button.closest(".block").querySelectorAll(".dialogue,.example")
   function turn(i){
     if(i===rows.length||!button.isConnected)return
     playKorean(rows[i][1],button,()=>turn(i+1),turns[i])

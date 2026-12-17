@@ -24,11 +24,11 @@ const dialoguePractice=(()=>{
     session={rows,index:0}
     const options=rows.map((_,i)=>'<option value="'+i+'">'+(i+1)+'</option>')
     const roles=[...new Set(rows.map(r=>r[0]))].map(role=>'<option value="'+escapeHTML(role)+'">'+label("Play "+role,"扮演 "+role)+'</option>').join("")
-    modal("Speaking practice",'<label>'+label("Practice mode","练习方式")+' <select name="role"><option value="">'+label("Shadow both speakers","跟读整段对话")+'</option>'+roles+'</select></label>'+
-      '<div class="chips"><label>'+label("From line","起始句")+' <select name="from">'+options.join("")+'</select></label><label>'+label("Through line","结束句")+' <select name="to">'+options.map((o,i)=>i===rows.length-1?o.replace("<option","<option selected"):o).join("")+'</select></label>'+
+    modal("Speaking practice",'<div class="speaking-panel"><label>'+label("Practice mode","练习方式")+' <select name="role"><option value="">'+label("Shadow both speakers","跟读整段对话")+'</option>'+roles+'</select></label>'+
+      '<div class="practice-settings"><label>'+label("From line","起始句")+' <select name="from">'+options.join("")+'</select></label><label>'+label("Through line","结束句")+' <select name="to">'+options.map((o,i)=>i===rows.length-1?o.replace("<option","<option selected"):o).join("")+'</select></label>'+
       '<label>'+label("Pause","句间停顿")+' <select name="delay"><option value="500">'+label("0.5 s","0.5 秒")+'</option><option value="1500">'+label("1.5 s","1.5 秒")+'</option><option value="3000">'+label("3 s","3 秒")+'</option></select></label><label class="dialogue-repeat"><input type="checkbox" name="loop"> '+label("Repeat range","循环所选片段")+'</label></div>'+
-      '<div role="status" class="practice-turn"></div><div class="actions">'+btn("dialogueStart",label("Start practice","开始练习"),"primary")+btn("dialogueStop",label("Stop","停止"),"secondary")+'</div>'+
-      (navigator.mediaDevices?.getUserMedia&&window.MediaRecorder?'<details><summary>'+label("Record and compare","录下自己的声音，和示范对照")+icon("down",16)+'</summary><p>'+label("The recording stays on this device until you close this practice.","录音只留在本机，关闭练习后即清除。")+'</p>'+btn("dialogueRecord",label("Record my voice","录音"),"secondary")+' <span class="mic-status" role="status"></span><div class="recording"></div></details>':""))
+      '<div role="status" class="practice-turn"></div><div class="practice-buttons">'+btn("dialogueStart",label("Start practice","开始练习"),"primary")+btn("dialogueStop",label("Stop","停止"),"secondary")+'</div>'+
+      (navigator.mediaDevices?.getUserMedia&&window.MediaRecorder?'<details><summary>'+label("Record and compare","录下自己的声音，和示范对照")+icon("down",16)+'</summary><p>'+label("The recording stays on this device until you close this practice.","录音只留在本机，关闭练习后即清除。")+'</p>'+btn("dialogueRecord",label("Record my voice","录音"),"secondary")+' <span class="mic-status" role="status"></span><div class="recording"></div></details>':"")+'</div>')
   }
   function halt(){
     clearTimeout(timer);stopSound()
@@ -46,7 +46,7 @@ const dialoguePractice=(()=>{
     const pane=dialog().querySelector(".practice-turn")
     const mine=field("role").value===role
     pane.innerHTML='<strong>'+escapeHTML(role)+' · '+(index+1)+'</strong><p>'+(mine?label("Your turn. Say your reply aloud.","轮到你了，请说出你的回答。"):escapeHTML(text))+'</p>'+
-      (mine?btn("dialogueModel",label("Hear the model","听示范"),"secondary")+btn("dialogueNext",label("Continue","继续"),"primary"):"")
+      (mine?'<div class="practice-buttons">'+btn("dialogueModel",label("Hear the model","听示范"),"secondary")+btn("dialogueNext",label("Continue","继续"),"primary")+'</div>':"")
     if(!mine){
       const button=dialog().querySelector('[data-action="dialogueStart"]')
       playKorean(text,button,()=>{const token=audioToken;timer=setTimeout(()=>{if(session&&dialog().open&&audioToken===token)advance()},Number(field("delay").value))})

@@ -23,6 +23,12 @@ function teachingBlock(b,i){
 function exchangeRows(block){
   return block.speakers?block.rows.map(([ko,en],i)=>[block.speakers[i],ko,en]):block.rows
 }
+function conversationControls(block,index){
+  const playback=block.rows.length>1
+    ? btn("playExchange",icon("play",16)+"Play all","secondary compact",index,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",index)
+    : ""
+  return '<div class="conversation-controls">'+registerControl(block,index)+playback+'</div>'
+}
 function registerControl(block,index){
   if(!block.register)return ""
   return btn("registerNote",escapeHTML(block.register.level),"root-link",index,'aria-haspopup="dialog"')

@@ -675,3 +675,25 @@ nav{gap:clamp(12px,2vw,28px)}
 .about-features dl>div{border-inline-start:3px solid var(--scene-line);padding-inline-start:1rem}
 .about-features dt{font-weight:700}
 .about-features dd{margin:.25rem 0 0;color:var(--copy);line-height:1.65}
+
+.conversation-controls,.practice-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.conversation-controls{padding:8px 0 16px;border-bottom:1px solid var(--hair)}
+.examples>.conversation-controls{padding:14px 16px}
+.conversation-controls button,.practice-buttons button,.dialogue>.listen{min-height:44px}
+.conversation-controls .text-btn{padding-inline:8px}
+.dialogue{padding-block:20px;gap:clamp(10px,2vw,20px)}
+.dialogue>.listen{min-width:44px;flex-shrink:0}
+.dialogue .korean{margin-bottom:6px}
+.speaking-panel{display:grid;gap:20px}
+.speaking-panel label:not(.dialogue-repeat){display:grid;gap:6px;min-width:0}
+.practice-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.speaking-panel select{min-height:44px}
+.practice-settings .dialogue-repeat{align-self:end;min-height:44px;white-space:normal}
+.practice-turn:empty{display:none}
+.speaking-panel>.practice-buttons{border-top:1px solid var(--hair);padding-top:16px}
+@media(max-width:480px){
+  .conversation-controls{display:grid;grid-template-columns:auto minmax(0,1fr);justify-items:start;gap:8px 12px}
+  .conversation-controls .root-link{grid-column:1/-1}
+  .practice-settings .dialogue-repeat{grid-column:1/-1;min-height:32px}
+  .practice-settings label:has([name="delay"]){grid-column:1/-1}
+}
