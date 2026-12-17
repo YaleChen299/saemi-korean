@@ -162,7 +162,7 @@ function vocabPage(){
     const prev=vocabTrail.at(-1)
     const label=prev.from==="about"?"About this course":prev.from==="lesson"?"Lesson":prev.detail?
       (prev.detail.kind==="family"?prev.detail.key:vocabulary.words.get(prev.detail.key).ko):vocabTabs[vocabTab]
-    return header+btn("wordBack","← Back to "+escapeHTML(label),"text-btn vocab-back")+'<div id="word-detail"></div></section>'
+    return header+btn("wordBack",escapeHTML(lessonTranslation("← Back to {page}").replace("{page}",()=>lessonTranslation(label))),"text-btn vocab-back")+'<div id="word-detail"></div></section>'
   }
   const roots=vocabTab==="roots",local=vocabTab==="local"
   const categories=local?["All",...new Set(lesson.words.map(row=>row[2])),"Saved"]:
@@ -188,7 +188,7 @@ function wordCard(entry,row){
   return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry)+(local?bookmark("w"+local.index,entry.ko):"")+'</div>'+
     '<div class="form-line"><strong>'+escapeHTML(wordMeaning(entry,en))+'</strong>'+wordForm(entry)+'</div>'+origin+
     (row&&note?'<div class="meaning">'+prose(note)+'</div>':"")+guide(entry.ko,current.l)+componentLinks(entry)+
-    btn("wordPage","Examples ("+entry.examples.length+") & origins →","text-btn open-word",entry.key,'aria-label="'+attr(entry.ko+" · "+wordMeaning(entry,en)+" · Examples and origins")+'"')+'</article>'
+    btn("wordPage",escapeHTML(lessonTranslation("Examples ({count}) & origins →").replace("{count}",entry.examples.length)),"text-btn open-word",entry.key,'aria-label="'+attr(entry.ko+" · "+wordMeaning(entry,en)+" · Examples and origins")+'"')+'</article>'
 }
 function familyCard(f){
   const n=f.members.length
@@ -248,10 +248,13 @@ function meaningLink(f){
 function familyPage(f){
   const n=f.members.length
   const label=f.kind==="Borrowings"?"Shared source language":f.kind==="Grammar"?"Shared grammar":"Word family"
+  const siteCount=lessonTranslation(n===1?"{count} word here":"{count} words here").replace("{count}",n)
+  const listCount=learnerCounts[f.key]
+  const listLink=listCount?' · <a href="'+learnerListURL+'" target="_blank" rel="noopener noreferrer">'+
+    escapeHTML(lessonTranslation("{count} words in NIKL levels A and B ↗").replace("{count}",listCount))+'</a>':""
   return tagline(label)+'<div class="form-line"><h2 lang="ko">'+escapeHTML(lessonTranslation(f.key))+'</h2>'+
     f.readings.map(k=>word(k)+listen(k,17)).join(" / ")+'<strong>'+escapeHTML(familyMeaning(f))+'</strong></div>'+
-    '<p class="small">'+n+(n===1?" word here":" words here")+
-    (learnerCounts[f.key]?' · '+learnerCounts[f.key]+' words in <a href="'+learnerListURL+'" target="_blank" rel="noopener noreferrer">NIKL levels A and B ↗</a>':"")+'</p>'+
+    '<p class="small">'+escapeHTML(siteCount)+listLink+'</p>'+
     meaningLink(f)+'<div id="word-list">'+f.members.map(e=>wordCard(e)).join("")+'</div>'
 }
 function dictionaryLink(entry){
