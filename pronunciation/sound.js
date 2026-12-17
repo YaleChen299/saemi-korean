@@ -22,15 +22,23 @@ function setDialoguePlaying(button,playing){
   button.setAttribute("aria-pressed",String(playing))
   button.innerHTML=icon(playing?"close":"play",16)+escapeHTML(lessonTranslation(playing?"Stop dialogue":"Play all"))
 }
+let speakingTurn=null
+function setSpeakingTurn(row){
+  speakingTurn?.removeAttribute("data-speaking")
+  speakingTurn=row
+  speakingTurn?.setAttribute("data-speaking","")
+}
 function playExchange(rows,button){
   if(playingButton===button){stopSound();return}
+  const turns=button.parentElement.querySelectorAll(".dialogue")
   function turn(i){
     if(i===rows.length||!button.isConnected)return
-    playKorean(rows[i][1],button,()=>turn(i+1))
+    playKorean(rows[i][1],button,()=>turn(i+1),turns[i])
   }
   turn(0)
 }
 function stopSound(){
+  setSpeakingTurn(null)
   if(pendingVoiceRetry)synth?.removeEventListener?.("voiceschanged",pendingVoiceRetry)
   pendingVoiceRetry=null
   ++audioToken
@@ -42,7 +50,7 @@ function stopSound(){
   else if(activeAudio)synth?.cancel()
   activeAudio=null
 }
-function playKorean(text,button,onEnded){
+function playKorean(text,button,onEnded,row=null){
   const same=playingButton===button
   stopSound()
   if(same){$("#status").classList.remove("show");return}
@@ -59,6 +67,7 @@ function playKorean(text,button,onEnded){
   function done(){
     if(token!==audioToken)return
     clearTimeout(speechTimer)
+    setSpeakingTurn(null)
     button.classList.remove("playing")
     playingButton=activeAudio=null
     if(onEnded){setDialoguePlaying(button,false);onEnded()}
@@ -107,6 +116,7 @@ function playKorean(text,button,onEnded){
       function tryNext(){
         if(!current())return
         clearTimeout(speechTimer)
+        setSpeakingTurn(null)
         activeAudio=null
         synth.cancel()
         speak()
@@ -117,6 +127,7 @@ function playKorean(text,button,onEnded){
       speechTimer=setTimeout(tryNext,5500)
       msg.onstart=()=>{
         if(!current())return
+        setSpeakingTurn(row)
         clearTimeout(speechTimer)
         speechTimer=setTimeout(unavailable,Math.max(30000,text.length*1100/settings.rate))
       }
@@ -128,7 +139,15 @@ function playKorean(text,button,onEnded){
   const clip=activeAudio=new Audio(src)
   clip.playbackRate=settings.rate
   clip.onended=done
-  clip.play().catch(speak)
+  clip.onplaying=()=>{if(activeAudio===clip)setSpeakingTurn(row)}
+  const fallback=()=>{
+    if(token!==audioToken||activeAudio!==clip)return
+    activeAudio=null
+    setSpeakingTurn(null)
+    speak()
+  }
+  clip.onerror=fallback
+  clip.play().catch(fallback)
 }
 function renderSound(){
   $("#audio").innerHTML=icon("headphones",21)+'<span>Audio</span>'+(settings.rate===1?'':'<b>'+settings.rate+'×</b>')+icon('down',16)

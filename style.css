@@ -483,6 +483,8 @@ nav{gap:clamp(12px,2vw,28px)}
 .annotated-sentence{line-height:1.9}
 .meaning-word .inline-hanja{font-size:.85em;color:var(--muted)}
 .dialogue,.sample,.hear,.boundary,.rule-sample{display:flex;align-items:center;gap:14px;padding:15px 0}
+.dialogue[data-speaking]{background:var(--mint);box-shadow:inset 4px 0 var(--green)}
+.dialogue[data-speaking]>b{outline:2px solid var(--green)}
 .dialogue+.dialogue,.sample+.sample,.hear+.hear{border-top:1px solid var(--hair)}
 .dialogue>b{display:grid;place-items:center;align-self:flex-start;border-radius:50%;height:30px;min-width:30px;background:var(--mint);color:var(--green)}
 .dialogue:nth-child(odd)>b{background:var(--blue-wash);color:var(--blue)}
