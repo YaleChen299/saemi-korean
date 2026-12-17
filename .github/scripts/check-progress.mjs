@@ -5,7 +5,7 @@ import vm from 'node:vm'
 import {gzipSync} from 'node:zlib'
 
 export async function checkProgress(library){
-  const file=new URL('../../progress-links.js',import.meta.url)
+  const file=new URL('../../app/progress-links.js',import.meta.url)
   const location={hash:'',href:'https://example.org/korean/'}
   const emptyDialog={open:false,close(){this.open=false}}
   let message=''

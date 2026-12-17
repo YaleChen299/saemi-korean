@@ -24,7 +24,7 @@ for(const file of scripts.filter(s=>s.startsWith("lessons/"))){
 const lessons=context.window.HARU_LESSONS
 assert.deepEqual(lessons.slice(0,25).map(l=>l.number),Array.from({length:25},(_,i)=>String(i).padStart(2,'0')),"Expected the Hangul introduction followed by Units 01–24")
 const renderer={...context,document:{querySelector:()=>null},lesson:lessons[0]}
-for(const file of ['ui.js','lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'sound.js','sound-rules.js','pronunciation.js','family-readings.js','course.js','word-data.js','word-examples.js','word-families.js','vocabulary.js']){
+for(const file of ['app/ui.js','app/lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'pronunciation/sound.js','pronunciation/sound-rules.js','pronunciation/pronunciation.js','pronunciation/family-readings.js','app/course.js','vocabulary/word-data.js','vocabulary/word-examples.js','vocabulary/word-families.js','vocabulary/vocabulary.js']){
   vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),renderer,{filename:file})
 }
 const {grammarHanja,grammarGloss,lessonGrammar,ruleName,grammarText}=vm.runInNewContext(
