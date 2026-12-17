@@ -26,7 +26,11 @@ In the logo, the square ㅁ in 미 holds a little pool, with a droplet peeking a
 
 Open `index.html` in a browser. Start with the Hangul introduction, or choose **Course** to browse the numbered units. **Vocabulary → Hanja & roots** opens the word families. The top bar switches explanations between English and Simplified Chinese. Progress stays in the browser, and **Transfer progress** lets you take a snapshot to another device.
 
-## Where things live
+## How the site is organized
+
+새미 is a **data-driven static site**. Each lesson describes what to teach, and a shared renderer turns that description into a page. The JavaScript is grouped by feature so that a pronunciation fix can reach every lesson and a new lesson can use familiar controls from its first draft. You can open the site directly from disk without a build step.
+
+### File map
 
 | Path | Contents |
 | --- | --- |
@@ -38,5 +42,11 @@ Open `index.html` in a browser. Start with the Hangul introduction, or choose **
 | `locales/` | Simplified Chinese explanations, feedback and dictionary text |
 | `assets/`, `vendor/` | Illustrations, branding, fonts and the bundled QR code library |
 | `.github/` | Course checks and the GitHub Pages deployment workflow |
+
+### Follow a lesson through the code
+
+1. **Register the content.** `index.html` creates the course list and loads the lesson scripts in numerical order. Each script adds one lesson to the list. For example, Unit 01 opens with a conversation about drinking coffee and reading a book. Its dialogue, section order, quiz answers and explanations all live in [lessons/present.js](lessons/present.js).
+2. **Build the page.** At startup the browser loads all lessons and the Simplified Chinese catalogs, and the vocabulary code builds an index across the course. The app then opens the learner’s saved lesson or starts with Hangul on a first visit. The renderer reads each block’s type, so an `exchange` becomes a dialogue with playable Korean lines wherever it appears. [Shared renderer](app/app.js) · [Course activities](app/course.js) · [Vocabulary index](vocabulary/vocabulary.js)
+3. **Respond to the learner.** When the learner checks a quiz answer, the shared quiz handler compares the choice with the lesson data, displays feedback in the selected language and saves the attempt in this browser. To improve one question, edit its lesson and the corresponding Chinese feedback. To change how every quiz responds to an answer, edit `quizAction` in the shared renderer. [Unit 01 Chinese text](locales/zh-Hans/present.js) · [Quiz handler](app/app.js)
 
 To check an edit, run `node .github/scripts/check.mjs` from the repository root. The same checks run before publication on GitHub Pages.
