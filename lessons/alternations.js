@@ -103,6 +103,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Play clips 1–3 and open their transcripts. Which form of 듣다 is written with ㄹ? Now listen to clip 4: 좋아요 keeps ㅎ in writing. Do you hear it when you say the word?"},
         {"type": "ear", "rows": [["듣다", "listen · dictionary"], ["듣고", "listen and …"], ["들어요", "I listen"], ["좋아요", "it’s good"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "음악을 들어요.", "ask": "What is the speaker doing?", "options": ["Receiving a present.", "Singing a song.", "Listening to music."], "answer": 2, "why": "들어요 is the polite form of 듣다. 음악을 tells you what the person listens to."},
+            {"clip": "오늘은 추워요.", "ask": "What do you learn about today?", "options": ["It is cold.", "It is busy.", "It is hot."], "answer": 0, "why": "추워요 comes from 춥다. The changed stem still means “cold.”"}
+          ]
+        },
+        {
           type: "task",
           followUp: "Put one changed form in a sentence about yourself, then use a regular verb from the same pair in a second sentence.",
           prompt: "Explain the pairs aloud as if helping a classmate. Start with 듣다 and 받다: give both polite forms and say which stem changes before the vowel. Do the same for 춥다 and 입다, then 짓다 and 웃다. Check one pair at a time.",

@@ -66,6 +66,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Play each pair: 1 and 2, 3 and 4, then 5 and 6. In each pair, repeat the number alone and then with its counter. Open the transcript to check what 하나, 둘 and 셋 become before a counter."},
         {"type": "ear", "rows": [["하나", "one"], ["한 잔", "one cup"], ["둘", "two"], ["두 잔", "two cups"], ["셋", "three"], ["세 권", "three volumes"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "커피 두 잔하고 빵 한 개 주세요.", "ask": "Which order should you prepare?", "options": ["One coffee and two buns.", "Two coffees and one bun.", "Two coffees and two buns."], "answer": 1, "why": "Listen for 두 잔 after coffee and 한 개 after bread."},
+            {"clip": "한 잔에 이천 원이에요.", "ask": "What does the price refer to?", "options": ["Two cups together cost 2,000 won.", "One cup costs 1,000 won.", "One cup costs 2,000 won."], "answer": 2, "why": "한 잔에 means per cup; 이천 원 is two thousand won."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Change one quantity. Order again and say the new total without looking at the receipt.",
           prompt: "Take both roles at the bakery. As the customer, order coffee and bread and say how many of each. As the cashier, give the price per cup and per bun, then the total. Check your counters and the numbers you used for won.",

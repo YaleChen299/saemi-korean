@@ -57,6 +57,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 1–4 and identify June and October. Check their spellings against the transcripts. Then play clip 5, 몇 시: listen to how the ㅅ in 시 sounds after 몇."},
         {"type": "ear", "rows": [["오월", "May"], ["유월", "June"], ["구월", "September"], ["시월", "October"], ["몇 시", "what time"], ["끝나요", "finishes"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "오후 두 시 반부터 네 시까지예요.", "ask": "How long should you keep free?", "options": ["One hour.", "Two hours.", "An hour and a half."], "answer": 2, "why": "두 시 반 is 2:30 and 네 시 is 4:00. The interval is ninety minutes."},
+            {"clip": "금요일 오전 세 시가 아니라 오후 세 시예요.", "ask": "Which time should go in the calendar?", "options": ["Friday at 3 p.m.", "Friday at 3 a.m.", "Monday at 3 p.m."], "answer": 0, "why": "Listen to the correction: the day is Friday and the final time is 오후 세 시."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Move the meeting half an hour later but keep the finish time. Say the new start time and duration.",
           prompt: "Invite someone to meet on a weekday. Choose a day and two clock times. Say when to meet, when you will finish, and how much time they should set aside. Use 시 for clock times and 시간 for a duration in hours.",

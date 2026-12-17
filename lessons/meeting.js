@@ -74,6 +74,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Play clips 1 and 2, then open both transcripts. They sound alike: 같이 means “together” and 가치 means “value.” Which fits “let’s go together”? Say 같이 가요. In clips 3 and 4, listen for the words for “closed” and “arrangement.”"},
         {"type": "ear", "rows": [["같이", "together"], ["가치", "value"], ["닫혔어요", "closed"], ["약속", "arrangement"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "네 시에 도서관 앞에서 만나요.", "ask": "Where and when should you meet?", "options": ["At four outside the café.", "At four outside the library.", "At three outside the library."], "answer": 1, "why": "네 시 gives the time; 도서관 앞 gives the place."},
+            {"clip": "세 명이 갈 거예요. 커피 세 잔 주세요.", "ask": "What should the server prepare?", "options": ["Three coffees.", "Two coffees.", "Three waters."], "answer": 0, "why": "명 counts the people and 잔 counts the drinks. Listen for 커피 세 잔 in the order."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Try a new plan aloud: three people, four o’clock, outside the café. Confirm all three details, then order a coffee for each person.",
           prompt: "Start a new conversation. You and one friend planned to meet at three outside a café, but it is closed. Speak both parts in Korean or write four messages: ask about the time, explain the problem, suggest the library entrance, then agree. After you meet, order one coffee each at another shop. Compare your lines with the example below.",

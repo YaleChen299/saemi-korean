@@ -76,6 +76,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2, then 3 and 4. In each pair, which action already happened? Open the transcripts and find ㅆ in 봤어요 and 갔어요. Play the pair again and repeat the past form."},
         {"type": "ear", "rows": [["봐요", "watch"], ["봤어요", "watched"], ["가요", "go"], ["갔어요", "went"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "지금 책을 읽고 있어요.", "ask": "When is the reading happening?", "options": ["It is happening now.", "It finished yesterday.", "It is planned for tomorrow."], "answer": 0, "why": "지금 means now. 읽고 있어요 describes an action in progress."},
+            {"clip": "내일 영화를 볼 거예요.", "ask": "What is the speaker planning?", "options": ["Watch a film today.", "Watch a film tomorrow.", "Read a book tomorrow."], "answer": 1, "why": "내일 means tomorrow; 영화를 볼 거예요 gives the plan to see a film."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Pick a different action and describe it once as a habit and once as a plan.",
           prompt: "Choose one action, such as reading. Say what you did yesterday, what you are doing now and what you plan to do tomorrow. Begin with 어제, 지금 and 내일. Compare the three endings with the example.",

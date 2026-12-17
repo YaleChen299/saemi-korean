@@ -69,6 +69,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2. Which is a reply to “Are you a student?” meaning just “no,” and which means “it isn’t”? Check the transcripts. In clips 3 and 4, listen for the extra 이 after 학생증."},
         {"type": "ear", "rows": [["아니에요", "it isn’t"], ["아니요", "no"], ["학생증", "student card"], ["학생증이", "card + subject"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "가방에 학생증이 없어요.", "ask": "What did the person find out?", "options": ["There is no bag.", "The student ID is in the bag.", "The student ID is missing from the bag."], "answer": 2, "why": "가방에 gives the location. 없어요 says the student ID is absent."},
+            {"clip": "제 책이에요.", "ask": "What does this reply tell you?", "options": ["Who owns the book.", "Where the book is.", "How much the book costs."], "answer": 0, "why": "제 means “my.” The speaker is identifying the book as theirs."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Swap the bag or the object inside it. Ask a new question and answer it with 없어요.",
           prompt: "Pretend you are at the lost-property desk. Say your name and that you are a student. Point to a bag and say it is yours, then ask if there is a book inside. Try all four lines before looking at the example.",

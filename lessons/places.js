@@ -66,6 +66,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2. Which place phrase fits “I am at home” and which fits “I study at home”? Listen for 서, then open the transcripts. Repeat both phrases with their verbs: 있어요 and 공부해요."},
         {"type": "ear", "rows": [["집에", "at home"], ["집에서", "at home, doing something"], ["역으로", "toward the station"], ["옆에", "next to"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "역에서 도서관까지 버스로 가요.", "ask": "Which route are you taking?", "options": ["Walk from the station to the library.", "Take a bus from the station to the library.", "Take a bus from the library to the station."], "answer": 1, "why": "역에서 marks the start, 도서관까지 the endpoint, and 버스로 the transport."},
+            {"clip": "도서관에서 공부해요.", "ask": "What is happening at the library?", "options": ["Meeting a friend.", "Buying a book.", "Studying."], "answer": 2, "why": "에서 marks the library as the site of the action 공부해요."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Choose another destination and a different activity. Give your new route and say what you do there.",
           prompt: "Tell a friend how to get from the station to the library by bus. Name the start, transport and destination in one sentence. In a second sentence, say what you do at the library. Check where you used 에서 in each sentence.",

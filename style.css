@@ -549,9 +549,9 @@ nav{gap:clamp(12px,2vw,28px)}
 .chunks .meaning{color:var(--copy)}
 .practice,.task{border:1px solid var(--hair);border-radius:16px;padding:20px}
 .practice h3,.task h3{margin:20px 0 12px}.task h3:first-child{margin:0}
-.practice fieldset{border:0;margin:0 0 15px;min-width:0;padding:0}
-.practice .chips{margin:6px 0}
-.practice legend{font-weight:700;font-size:.95rem;padding:0}
+.practice fieldset,.listeningQuiz fieldset{border:0;margin:0 0 15px;min-width:0;padding:0}
+.practice .chips,.listeningQuiz .chips{margin:6px 0}
+.practice legend,.listeningQuiz legend{font-weight:700;font-size:.95rem;padding:0}
 .practice button:disabled{opacity:.55}
 .practice-result,.boundary{background:var(--practice);padding:12px 16px;border-radius:12px;margin:14px 0}
 .practice .example{padding:12px 0}

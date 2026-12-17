@@ -70,6 +70,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 1 and 2 before opening their transcripts. Both start with 읽. Which one lets you hear ㄱ at the start of the next syllable? Open the readings to check."},
         {"type": "ear", "rows": [["읽다", "read · dictionary"], ["읽어요", "read · polite"], ["저도", "me too"], ["아침에", "in the morning"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "아침에 물을 마셔요.", "ask": "What does the speaker do in the morning?", "options": ["Reads a book.", "Drinks water.", "Drinks coffee."], "answer": 1, "why": "물을 tells you what the speaker drinks. Listen again for 마셔요 at the end."},
+            {"clip": "아침에 뭐 해요?", "ask": "What information should your reply give?", "options": ["Your name.", "What time it is.", "Something you do in the morning."], "answer": 2, "why": "아침에 sets the time. 뭐 해요 asks what you do."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Change one morning activity. Ask your question again using the new verb.",
           prompt: "Say three lines in Korean: two different things you do in the morning, then a question asking whether a friend does one of them too. If you are studying alone, ask the question aloud. Compare the last line with your first two.",

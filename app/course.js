@@ -32,6 +32,14 @@ function courseBlock(b,i,v){
       soundSample(example)+'</div>').join("")
     case "ear":return b.rows.map(([k,en],j)=>'<div class="hear">'+btn("listenOnly",icon("sound",18)+" "+(j+1),"primary compact","",'data-clip="'+attr(k)+'" aria-label="'+attr(lessonTranslation("Listen to clip {number}").replace("{number}",j+1))+'"')+
       show("Show transcript",'<p>'+word(k)+' · '+escapeHTML(lessonTranslation(en))+'</p>'+guideLine(k,true))+'</div>').join("")
+    case "listeningQuiz":return '<h3>Listening check</h3><p>Listen before choosing an answer. Replay as needed, or open the transcript.</p>'+b.questions.map((q,j)=>{
+      const choice=v?.["choice"+j]
+      const play=btn("listenOnly",icon("sound",18)+" "+lessonTranslation("Play recording {n}").replace("{n}",j+1),"primary compact","",'data-clip="'+attr(q.clip)+'"')
+      return '<fieldset><legend>'+prose(q.ask)+'</legend>'+play+
+        show("Show transcript",'<p lang="ko">'+escapeHTML(q.clip)+'</p>')+
+        '<div class="chips">'+q.options.map((opt,n)=>btn("exercise",escapeHTML(opt),choice===n?"on":"secondary",[i,"choice"+j,n].join(":"),'aria-pressed="'+(choice===n)+'"')).join("")+'</div>'+
+        (choice===undefined?"":'<div class="practice-result" aria-live="polite"><strong>'+lessonTranslation(choice===q.answer?"Correct!":"Listen again and try another answer.")+'</strong><p>'+prose(q.why)+'</p></div>')+'</fieldset>'
+    }).join("")
     case "task":{
       const prompt='<h3>'+(Number(lesson.number)%6===0?"Checkpoint "+(Number(lesson.number)/6):"Your turn")+'</h3><p>'+prose(b.prompt)+'</p>'
       const sample=b.answer.match(/[^.!?]+[.!?]?/g).map((k,j)=>'<div class="sample"><div>'+(b.speakers?'<strong>'+escapeHTML(lessonTranslation(b.speakers[j]))+'</strong> ':"")+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+'<p>'+escapeHTML(b.meaning)+'</p>'

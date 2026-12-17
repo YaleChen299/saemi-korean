@@ -130,7 +130,7 @@ function blockHTML(b,i){
   if(b.text)b={...b,text:lessonTranslation(b.text),title:lessonTranslation(b.title)}
   let v=widgets.get(keyFor(i))
   switch(b.type){
-    case "exchange":case "breakdown":case "practice":case "rules":case "soundOverview":case "soundSteps":case "ear":case "task":return courseBlock(b,i,v)
+    case "exchange":case "breakdown":case "practice":case "rules":case "soundOverview":case "soundSteps":case "ear":case "listeningQuiz":case "task":return courseBlock(b,i,v)
     case "text":return '<p>'+prose(b.text)+'</p>'
     case "subhead":return '<h3>'+prose(b.text)+'</h3>'
     case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+prose(b.text)+'</p>'

@@ -40,6 +40,11 @@ for(const lesson of lessons){
   assert.ok(chinese.titles[lesson.id]?.every(part=>/[\u3400-\u9fff]/u.test(part)), "Missing Chinese course title for "+lesson.id)
   const translations=chinese.lessons[lesson.id]
   for(const section of lesson.sections){
+    for(const block of section.blocks){
+      const labels=block.type==="listeningQuiz"?block.questions.flatMap(q=>[q.ask,...q.options,q.why]):
+        block.type==="task"&&block.followUp?[block.prompt,block.followUp,...(block.speakers||[])]:[]
+      for(const source of labels)assert.ok(translations?.[source]||chinese.shared[source]||chinese.catalog[source],"Missing Chinese activity text: "+source)
+    }
     const teachingText=[section.title,...section.blocks.flatMap(b=>b.text?[b.text,b.title].filter(Boolean):[])]
     for(const source of teachingText)assert.ok(translations?.[source]||chinese.shared[source],
       "Missing Simplified Chinese in "+lesson.id+": "+source)
@@ -92,7 +97,7 @@ for(const [k,keys] of Object.entries({
 }))assert.deepEqual([...read(k).keys],keys,k)
 assert.equal(new Set(lessons.map(l=>l.id)).size,lessons.length,"Lesson IDs must differ")
 assert.equal(new Set(lessons.map(l=>l.number)).size,lessons.length,"Lesson numbers must differ")
-const types="text subhead tip note image examples diagram forms attach builder sounds letters syllables exchange breakdown rules soundOverview soundSteps practice ear task".split(" ")
+const types="text subhead tip note image examples diagram forms attach builder sounds letters syllables exchange breakdown rules soundOverview soundSteps practice ear listeningQuiz task".split(" ")
 function checkLesson(lesson,label=lesson.id){
   assert.ok(lesson.id&&lesson.number&&lesson.title&&/[가-힣]/.test(lesson.korean)&&lesson.sections.length&&lesson.words.length&&lesson.quiz.length)
   let hasGraphic=!!lesson.art
@@ -131,6 +136,13 @@ function checkLesson(lesson,label=lesson.id){
         if(!block.rows.length)assert.ok(['counting','calendar','places','requests','meeting','respect','ability','rules','reschedule','descriptions','relative-time','choices','experience','sound-lab','day-out'].includes(block.kind))
       }
       if(block.type==='task')assert.ok(block.answer&&block.prompt&&block.meaning&&block.criteria.length)
+      if(block.type==='listeningQuiz'){
+        assert.ok(block.questions.length>=2)
+        for(const q of block.questions){
+          assert.ok(/[가-힣]/.test(q.clip)&&q.ask&&q.why)
+          assert.ok(q.options.length>=2&&new Set(q.options).size===q.options.length&&Number.isInteger(q.answer)&&q.options[q.answer])
+        }
+      }
       if(block.type==='ear')assert.ok(block.rows.every(([ko,t])=>ko&&t))
       if(block.type==='sounds')for(const [k,expected] of block.rows)assert.equal(read(k).sound,expected,k)
       if(block.type==='image'){asset(block.src);assert.ok(block.alt);hasGraphic=true}

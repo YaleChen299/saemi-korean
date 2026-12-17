@@ -1,4 +1,8 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Listening check": "听懂了吗？",
+  "Listen before choosing an answer. Replay as needed, or open the transcript.": "先听录音，再选答案。可以重听，也可以展开原文。",
+  "Play recording {n}": "播放第 {n} 段录音",
+  "Listen again and try another answer.": "再听一遍，根据提示重新选。",
   "I’ve tried my own answer. Compare": "我已经自己说过或写过了，看看参考说法",
   "Put the model away and try a new prompt": "收起参考说法，换个情境再说一次",
   "Compare again": "再看参考说法",

@@ -127,6 +127,13 @@ window.HARU_LESSONS.push({
         {type:"tip",title:"Before the quiz",text:"Use the role to choose the pair, then the final sound to choose the form. As you listen, notice whether the particle links to the syllable before it."},
         {type:"forms",head:["Role","Consonant","Vowel"],rows:[["topic","은","밥은","는","차는"],["subject","이","밥이","가","차가"],["object","을","밥을","를","차를"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "개가 고양이를 봐요.", "ask": "Which scene matches the sentence?", "options": ["A dog looks at a cat.", "A cat looks at a dog.", "A cat looks at a book."], "answer": 0, "why": "가 marks the dog as the one looking. 를 marks the cat as the one it sees."},
+            {"clip": "책상 위에 책이 있어요.", "ask": "Where would you reach for the book?", "options": ["Inside a bag.", "Under a desk.", "On top of a desk."], "answer": 2, "why": "Listen for 위에 after 책상. It places the book on the desk."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Swap the cat and the dog. Change their particles so the other animal does the looking.",
           prompt: "A friend asks what the animals are doing. In Korean, say that the cat sees the dog. Then say where the cat is. Pick your own location before comparing.",

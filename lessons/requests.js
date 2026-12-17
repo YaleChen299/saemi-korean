@@ -60,6 +60,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2. Both ask for water. Which one adds 좀 to soften the request, and where does it go? Check the transcript, then use clip 3 to finish the exchange politely."},
         {"type": "ear", "rows": [["물 주세요", "water, please"], ["물 좀 주세요", "could I have water?"], ["감사합니다", "thank you"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "김밥 두 줄 포장해 주세요.", "ask": "What should the server do?", "options": ["Pack two rolls of gimbap to go.", "Serve two rolls to eat here.", "Pack one roll to go."], "answer": 0, "why": "두 줄 gives the quantity. 포장해 주세요 asks for takeaway."},
+            {"clip": "메뉴 좀 보여 주세요.", "ask": "What would you hand the customer?", "options": ["The bill.", "The menu.", "A takeaway bag."], "answer": 1, "why": "메뉴 names the menu. 보여 주세요 asks the server to show it."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Change the drink and its quantity. Give the whole order again as if the server had just arrived.",
           prompt: "Now order a snack and a drink together without using the selectors. Say how many rolls and cups you want, ask to take them away, and thank the server. Check your use of 줄 and 잔 against the example.",

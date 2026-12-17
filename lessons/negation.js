@@ -72,6 +72,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Play clips 1–3. Which two say that something prevented you from going? Which of those two refers to yesterday? Check the transcripts, then compare clips 1 and 4 as two ways to say you do not go."},
         {"type": "ear", "rows": [["안 가요", "not going"], ["못 가요", "can’t go"], ["못 갔어요", "couldn’t go"], ["가지 않아요", "do not go"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "어제 시간이 없어서 못 갔어요.", "ask": "Why did the speaker miss the outing?", "options": ["There was no bus.", "There was no time.", "They preferred to stay home."], "answer": 1, "why": "시간이 없어서 gives the reason. 못 갔어요 says they could not go."},
+            {"clip": "오늘은 안 가요. 내일 갈 거예요.", "ask": "Which day should you expect the speaker?", "options": ["Today only.", "Both days.", "Tomorrow only."], "answer": 2, "why": "안 가요 rules out today. 내일 introduces the new plan."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Change the reason and the day. Tell your friend why you cannot go and suggest another time.",
           prompt: "You missed a library visit yesterday. Leave a four-line message in Korean: introduce yourself as a student, say where you planned to go, explain why you could not go, and give a new day and time. Try 못 갔어요 for the missed visit.",

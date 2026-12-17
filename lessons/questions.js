@@ -80,6 +80,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 1–3. Which form would complete “Who came?” and which would you use for the person you met? Check the transcripts for 누가 and 누구를. Clip 4 gives a place rather than a person."},
         {"type": "ear", "rows": [["누구", "who"], ["누가", "who as subject"], ["누구를", "whom"], ["학교 앞", "in front of school"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "어디에서 샀어요?", "ask": "Which reply answers the question?", "options": ["At a stationery shop.", "Yesterday afternoon.", "A notebook."], "answer": 0, "why": "어디에서 asks for the place where the purchase happened."},
+            {"clip": "이 노트는 얼마예요?", "ask": "Which detail does the customer need?", "options": ["The owner of the notebook.", "The price of this notebook.", "The number of notebooks."], "answer": 1, "why": "이 노트 means this notebook. 얼마 asks for its price here."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Answer your own three questions as the shopper. Invent the item, shop and day.",
           prompt: "A friend went shopping. Ask three short questions in Korean: what did you buy, where did you buy it, and when? Use 샀어요 each time. Check whether changing the question word changes the information you ask for.",
