@@ -68,5 +68,5 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "장소는 같습니다. means “The location is the same.” Pay attention to 같습니다.": "장소는 같습니다 是“地点不变”。같습니다 是 같다 的正式说法。",
   "연락 means “contact” here. Compare 연락드릴게요 (“I’ll get in touch”).": "연락 是“联系”。연락드릴게요 是“我来联系您”，语气谦逊。",
   "연락 · pronunciation, origin and usage": "연락 的读音、词源和用法",
-  "Writing 연락드리다": "练写 연락드리다"
+  "Writing 연락드리다": "연락드리다 的写法"
 })
