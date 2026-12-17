@@ -90,8 +90,11 @@ const unitName=l=>l.number==="00"?lessonTranslation("Intro"):explanationLanguage
 const localRow=entry=>entry.occurrences.find(row=>row.l===lesson)
 const vocabTabs={local:"This lesson",course:"All words",roots:"Hanja & roots"}
 let vocabTab="local",vocabDetail=null
+const wordBatchSize=30
+let wordLimit=wordBatchSize
 const vocabTrail=[]
 function resetVocabulary(tab="local"){
+  wordLimit=wordBatchSize
   vocabTab=tab
   query=category=""
   vocabDetail=null
@@ -99,7 +102,8 @@ function resetVocabulary(tab="local"){
 }
 function followWord(kind,key,trigger){
   // Preserve filters and keyboard position even after several word → root → word hops.
-  vocabTrail.push({detail:vocabDetail,from:mode,top:scrollY,action:trigger.dataset.action,value:key})
+  vocabTrail.push({detail:vocabDetail,from:mode,top:scrollY,action:trigger.dataset.action,value:key,
+    card:trigger.closest(".vocab-entry")?.querySelector(".open-word")?.dataset.value})
   vocabDetail={kind,key}
   view("vocab",section,true)
 }
@@ -109,7 +113,8 @@ function backToWords(){
   mode=previous.from
   render()
   const target=[...study.querySelectorAll("[data-action]")].find(b=>
-    b.dataset.action===previous.action&&b.dataset.value===previous.value)
+    b.dataset.action===previous.action&&b.dataset.value===previous.value&&
+    (!previous.card||b.closest(".vocab-entry")?.querySelector(".open-word")?.dataset.value===previous.card))
   if(target){
     for(let p=target.parentElement;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true
     target.focus({preventScroll:true})
@@ -167,7 +172,8 @@ function vocabPage(){
     "Choose a family to explore related words. Try Common roots to start with characters and roots you’ll see often."
   return header+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
     (roots?"Search 學, 학 or study":"Korean, English or Hanja")+'" aria-label="Search vocabulary"></label>'+
-    '<div class="chips">'+categories.map((c,i)=>btn("filter",escapeHTML(c),(category||"All")===c?"on":"",i?c:"",'aria-pressed="'+((category||"All")===c)+'"')).join("")+'</div><div id="word-list"></div></section>'
+    '<div class="chips">'+categories.map((c,i)=>btn("filter",escapeHTML(c),(category||"All")===c?"on":"",i?c:"",'aria-pressed="'+((category||"All")===c)+'"')).join("")+'</div><div id="word-list"></div>'+
+    (vocabTab==="course"?btn("moreWords","Show more words","secondary","","hidden aria-controls='word-list'"):"")+'</section>'
 }
 function wordMeaning(entry,english=entry.en){
   return lessonLocales[explanationLanguage]?.meanings?.[entry.key]??english
@@ -191,7 +197,7 @@ function familyCard(f){
     '<span>'+escapeHTML(familyMeaning(f))+'</span><span class="small" lang="ko">'+f.members.slice(0,4).map(e=>escapeHTML(e.ko)).join(" · ")+(n>4?" …":"")+'</span>',
     "family-tile",f.key)
 }
-function renderWords(){
+function renderWords(append=false){
   if(vocabDetail){
     const {kind,key}=vocabDetail
     $("#word-detail").innerHTML=kind==="family"?familyPage(vocabulary.families.get(key)):wordPage(vocabulary.words.get(key))
@@ -200,7 +206,9 @@ function renderWords(){
   }
   const term=query.trim().toLowerCase().normalize()
   const wordMatch=e=>e.search.includes(term)||wordMeaning(e).includes(term)
-  let rows,total,unit="words"
+  const listElement=$("#word-list")
+  const start=append?listElement.childElementCount:0
+  let rows,total,matchCount,unit="words"
   if(vocabTab==="roots"){
     total=vocabulary.index.length
     unit="groups"
@@ -213,16 +221,24 @@ function renderWords(){
     const matches=[...vocabulary.words.values()].filter(e=>(!category||category===e.origin||(category==="Extra words"&&e.extra))&&wordMatch(e))
     const rank=e=>e.ko===term?0:e.hanja.includes(term)||e.ko.includes(term)||e.en.toLowerCase().includes(term)?1:2
     if(term)matches.sort((a,b)=>rank(a)-rank(b))
-    rows=matches.map(e=>wordCard(e))
+    matchCount=matches.length
+    rows=matches.slice(start,wordLimit).map(e=>wordCard(e))
+    $('[data-action="moreWords"]').hidden=matchCount<=wordLimit
   }else{
     const list=vocabulary.byLesson.get(lesson.id)
     total=list.length
     rows=list.filter(({entry,index,group})=>wordMatch(entry)&&(!category||
       (category==="Saved"?state.marked.includes("w"+index):category===group))).map(row=>wordCard(row.entry,row))
   }
-  $("#found").textContent=rows.length+" / "+total+" "+unit
-  $("#word-list").innerHTML=rows.join("")||'<p class="empty">'+(category==="Saved"&&!term?"Bookmark vocabulary to see it here.":"No matches. Try another word or filter.")+'</p>'
-  translateView($("#word-list"))
+  $("#found").textContent=(matchCount??rows.length)+" / "+total+" "+unit
+  if(append){
+    listElement.insertAdjacentHTML("beforeend",rows.join(""))
+    for(const card of Array.from(listElement.children).slice(start))translateView(card)
+    listElement.children[start]?.querySelector(".open-word")?.focus()
+  }else{
+    listElement.innerHTML=rows.join("")||'<p class="empty">'+(category==="Saved"&&!term?"Bookmark vocabulary to see it here.":"No matches. Try another word or filter.")+'</p>'
+    translateView(listElement)
+  }
   translateView($("#found"))
 }
 function meaningLink(f){

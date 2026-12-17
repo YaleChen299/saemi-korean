@@ -397,7 +397,8 @@ function handleAction(el){
       const parts=widgets.get(keyFor(i))??getBlock(i).parts.map(p=>p[3])
       parts[j]=!parts[j];widgets.set(keyFor(i),parts);redrawWidget(i,'[data-value="'+value+'"]');break
     }
-    case "filter":category=value;render();break
+    case "moreWords":wordLimit+=wordBatchSize;renderWords(true);break
+    case "filter":category=value;wordLimit=wordBatchSize;render();break
     case "appearance":appearance.panel($("#themePanel").hidden);break
     case "theme":appearance.choose(value);break
     case "audio":soundPanel($("#soundPanel").hidden);break
@@ -408,7 +409,7 @@ function handleAction(el){
     case "pick":case "unpick":case "check":case "previousQ":case "nextQ":case "retry":case "restart":quizAction(action,n);break
   }
 }
-document.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderWords()}})
+document.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;wordLimit=wordBatchSize;renderWords()}})
 document.addEventListener("change",e=>{
   if(e.target.id==="lesson-language"&&Object.hasOwn(lessonLocales,e.target.value)){
     explanationLanguage=e.target.value
