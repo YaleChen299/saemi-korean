@@ -1,4 +1,16 @@
 // Course navigation, graded-quiz-independent practice and optional oral self-checks.
+function wonAmount(won){
+  if(won===0)return "0원"
+  const digits="영일이삼사오육칠팔구"
+  function group(n){
+    return [...String(n)].map((ch,i,all)=>{
+      const unit=["","십","백","천"][all.length-i-1]
+      return ch==="0"?"":(ch==="1"&&unit?"":digits[ch])+unit
+    }).join("")
+  }
+  const high=Math.floor(won/10000),low=won%10000
+  return [high?(high===1?"":group(high))+"만":"",low?group(low):"","원"].filter(Boolean).join(" ")
+}
 function courseIndex(){
   stopSound()
   $("#status").classList.remove("show")
@@ -83,7 +95,7 @@ function practice(b,i,s={}){
   const reveal=(t,label="Reveal answer")=>action("reveal",s.reveal?0:1,s.reveal?"Hide answer":label,"primary compact")+(s.reveal?panel(t):"")
   const table=(headers,rows)=>'<table><thead><tr>'+headers.map(t=>'<th>'+escapeHTML(t)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+prose(t)+'</td>').join("")+'</tr>').join("")+'</tbody></table>'
   const amount=(n,unit)=>["한","두","세"][n]+" "+unit
-  const cost=k=>(k>9?"만 ":"")+["","천","이천","삼천","사천","오천","육천","칠천","팔천","구천"][k%10]+(k%10?" ":"")+"원"
+  const cost=k=>wonAmount(k*1000)
   const money=k=>k?String(k*1000).replace(/000$/,",000")+"원":"0원"
   const x=sel("x"),y=sel("y"),z=sel("z")
   switch(b.kind){
