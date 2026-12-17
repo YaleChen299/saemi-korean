@@ -178,7 +178,7 @@ function previewWord(trigger){
   const note=entry.note||localRow(entry)?.hint||entry.occurrences[0]?.hint
   const example=entry.examples[0]
   trigger.focus({preventScroll:true})
-  modal(entry.ko,'<div class="form-line">'+wordForm(entry)+'<strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+
+  modal(entry.ko,bookmark("v:"+entry.key,entry.ko)+'<div class="form-line">'+wordForm(entry)+'<strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+
     (note&&note!==entry.hanja?'<p>'+escapeHTML(lessonTranslation(note))+'</p>':"")+
     (example?'<p><span lang="ko">'+escapeHTML(example[0])+'</span><br>'+escapeHTML(lessonTranslation(example[1]))+'</p>':"")+
     btn("exploreWord","Explore vocabulary entry","primary",trigger.id))
@@ -215,28 +215,6 @@ function wordPrompt(l){
     '<p>'+prose(entry.note)+'</p>'+componentLinks(entry,true)+'</details>'+
     btn("wordPage","Explore "+escapeHTML(entry.ko)+" →","text-btn",key)+'</div>'
 }
-let reviewCards=[]
-function startWordReview(source){
-  refreshSavedWords()
-  const keys=source==="saved"?[...savedWords]:vocabulary.byLesson.get(lesson.id).map(row=>row.entry.key)
-  reviewCards=[...new Set(keys)]
-  showReviewCard()
-}
-function showReviewCard(revealed=false){
-  stopSound()
-  const entry=vocabulary.words.get(reviewCards[0])
-  if(!entry){
-    modal("Word review",'<p>Review complete.</p>'+btn("close","Done","primary"))
-    $("#dialog .primary").focus()
-    return
-  }
-  const hint=lessonTranslation("Cards left: {n}").replace("{n}",reviewCards.length)
-  const controls=revealed?'<p>'+wordForm(entry)+' <strong>'+escapeHTML(wordMeaning(entry))+'</strong></p>'+
-    '<div class="actions">'+btn("rateCard","Practice again","secondary","again")+btn("rateCard","Got it","primary","known")+'</div>':
-    '<p>Say the meaning aloud, then check your answer.</p>'+btn("revealCard","Show meaning","primary")
-  modal("Word review",'<p class="small">'+escapeHTML(hint)+'</p>'+wordSound(entry)+controls)
-  $("#dialog [data-action="+(revealed?"rateCard":"revealCard")+"]").focus()
-}
 function vocabPage(){
   const tabs=Object.entries(vocabTabs).map(([key,title])=>btn("wordTab",title,key===vocabTab&&!vocabDetail?"selected":"",key,
     'aria-pressed="'+(key===vocabTab&&!vocabDetail)+'"')).join("")
@@ -256,7 +234,7 @@ function vocabPage(){
     "Choose a family to explore related words. Try Common roots to start with characters and roots you’ll see often."
   const review=vocabTab==="local"?btn("reviewWords","Review this lesson","secondary","lesson"):
     vocabTab==="course"&&savedWords.size?btn("reviewWords","Review saved words","secondary","saved"):""
-  return header+review+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
+  return header+review+(!roots?btn("reviewWords","Due cards","text-btn","due"):"")+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
     (roots?"Search 學, 학 or study":"Korean, English or Hanja")+'" aria-label="Search vocabulary"></label>'+
     '<div class="chips">'+categories.map((c,i)=>btn("filter",escapeHTML(c),(category||"All")===c?"on":"",i?c:"",'aria-pressed="'+((category||"All")===c)+'"')).join("")+'</div><div id="word-list"></div>'+
     (vocabTab==="course"?btn("moreWords","Show more words","secondary","","hidden aria-controls='word-list'"):"")+'</section>'

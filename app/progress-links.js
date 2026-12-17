@@ -20,7 +20,8 @@ function progressSnapshot(){
       rows.push([item.id,item.version,saved.section,saved.done,saved.marked,saved.best, saved.criteria||{},quiz])
     }
   }
-  return [lesson.id,rows]
+  const review=wordReview.snapshot()
+  return review.length?[lesson.id,rows,review]:[lesson.id,rows]
 }
 function encodeProgressBytes(bytes){
   return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join("")).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")
@@ -70,8 +71,9 @@ async function decodeProgress(hash){
     bytes=new Uint8Array(await new Blob(chunks).arrayBuffer())
   }
   const snapshot=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes))
-  valid(Array.isArray(snapshot)&&snapshot.length===2)
-  const [last,rows]=snapshot
+  valid(Array.isArray(snapshot)&&(snapshot.length===2||snapshot.length===3))
+  const [last,rows,review]=snapshot
+  if(snapshot.length===3)wordReview.validate(review)
   valid(library.some(l=>l.id===last)&&Array.isArray(rows)&&rows.length<=library.length)
   const lessons=new Map()
   for(const row of rows){
@@ -102,7 +104,7 @@ async function decodeProgress(hash){
     }
     lessons.set(id,{section,done,marked,best,criteria,quiz})
   }
-  return {last,lessons}
+  return {last,lessons,review}
 }
 
 function progressAddress(){
@@ -214,6 +216,7 @@ function importProgress(){
     updates.set(key,JSON.stringify(merged))
   }
   // Keep the disk copy atomic. If storage fails, retain the whole import for this visit.
+  if(pendingProgress.review)updates.set(wordReview.storage,wordReview.merged(pendingProgress.review))
   const backup=new Map()
   let sessionOnly=false
   try{

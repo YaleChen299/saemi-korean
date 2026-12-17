@@ -30,6 +30,7 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "Due cards":"今日复习",
     "Use recorded clips":"启用课程录音",
     "Recorded clips first":"优先播放课程录音",
     "Speaking practice":"口语练习",

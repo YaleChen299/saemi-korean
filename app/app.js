@@ -300,7 +300,7 @@ function sources(){
     '<p class="small">Rubik by Hubert &amp; Fischer · <a href="assets/OFL.txt" target="_blank" rel="noopener">SIL Open Font License</a></p>')
 }
 const quizActions=new Set(["pick","unpick","check","previousQ","nextQ","retry","restart"])
-const progressActions=new Set([...quizActions,"mark","complete","home","allRules","section","mode","importProgress"])
+const progressActions=new Set([...quizActions,"mark","rateCard","complete","home","allRules","section","mode","importProgress"])
 
 // Read, change and write under one shared lock so two tabs cannot save stale copies.
 function withLatestProgress(control,apply){
@@ -382,14 +382,7 @@ function handleAction(el){
       break
     }
     case "wordPage":case "family":followWord(action,value,el);break
-    case "reviewWords":startWordReview(value);break
-    case "revealCard":showReviewCard(true);break
-    case "rateCard":{
-      const key=reviewCards.shift()
-      if(key&&value==="again")reviewCards.push(key)
-      showReviewCard()
-      break
-    }
+    case "reviewWords":case "reviewFace":case "revealCard":case "rateCard":wordReview.act(action,value);break
     case "wordBack":backToWords();break
     case "menu":menu=!menu;el.setAttribute("aria-expanded",menu);el.closest("aside").classList.toggle("expanded",menu);break
     case "section":view("lesson",n);break
@@ -417,7 +410,7 @@ function handleAction(el){
       else if(mode==="lesson")study.querySelector(".heading .mark").outerHTML=bookmark("s"+section,lesson.sections[section].title)
       refreshSavedWords()
   $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
-      if(dialogOpen){savedModal();$("#dialog").scrollTop=scroll}
+      if(dialogOpen){const trigger=document.getElementById($("#dialog [data-action=exploreWord]")?.dataset.value);if(trigger)previewWord(trigger);else savedModal();$("#dialog").scrollTop=scroll}
       else {window.scrollTo(0,top);notify(on?"Bookmark removed":"Saved for review")}
       document.querySelector((dialogOpen?"dialog ":"#study ")+'[data-action="mark"][data-value="'+value+'"]')?.focus({preventScroll:true})
       break
