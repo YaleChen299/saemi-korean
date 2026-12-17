@@ -227,7 +227,7 @@ function singleChoices(q,r){
     const selected=r?r.picked[0]===j:picked[0]===j
     const status=r?(j===q.answer?" correct":selected?" incorrect":""):(selected?" selected":"")
     return '<div class="choice'+status+'">'+btn("pick",'<span class="radio">'+(r&&j===q.answer?icon("check",18):r&&selected?icon("close",18):String.fromCharCode(65+j))+'</span><span>'+escapeHTML(grammarHanja[opt]?grammarText(opt):opt)+'</span>',"",j,'aria-pressed="'+selected+'" '+(r?"disabled":""))+
-      (/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(opt)?listen(opt.replace(/[\[\]]/g,"")):"")+'</div>'
+      ((r||lesson.id!=="hangul")&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(opt)?listen(opt.replace(/[\[\]]/g,"")):"")+'</div>'
   }).join("")+'</div>'
 }
 function tileChoices(q,r){
