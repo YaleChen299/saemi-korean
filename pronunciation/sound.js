@@ -30,7 +30,7 @@ function setSpeakingTurn(row){
 }
 function playExchange(rows,button){
   if(playingButton===button){stopSound();return}
-  const turns=button.parentElement.querySelectorAll(".dialogue")
+  const turns=button.parentElement.querySelectorAll(".dialogue,.example")
   function turn(i){
     if(i===rows.length||!button.isConnected)return
     playKorean(rows[i][1],button,()=>turn(i+1),turns[i])
@@ -140,7 +140,7 @@ function playKorean(text,button,onEnded,row=null){
   if(!src)return speak()
   const clip=activeAudio=new Audio(src)
   clip.playbackRate=settings.rate
-  clip.onended=done
+  clip.onended=()=>{if(activeAudio===clip)done()}
   clip.onplaying=()=>{if(activeAudio===clip)setSpeakingTurn(row)}
   const fallback=()=>{
     if(token!==audioToken||activeAudio!==clip)return
@@ -155,7 +155,7 @@ function renderSound(){
   $("#audio").innerHTML=icon("headphones",21)+'<span>Audio</span>'+(settings.rate===1?'':'<b>'+settings.rate+'×</b>')+icon('down',16)
   const voiceList=voices()
   $("#soundPanel").innerHTML='<strong>Playback speed</strong><div class="rate">'+rates.map(r=>btn("rate",r+"×",settings.rate===r?"on":"",r,"aria-pressed="+(settings.rate===r))).join("")+'</div>'+
-    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">No Korean TTS voice is available yet. Open Help for setup instructions.</p>')+
+    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">No Korean TTS voice is available. Bundled recordings can still play.</p>')+
     btn("recordings",settings.recordings===false?"Use recorded clips":"Recorded clips first","secondary","","aria-pressed="+(settings.recordings!==false))+
     btn("guides",icon(settings.guides?"check":"book",17)+(settings.guides?"Hide sound guides":"Show sound guides"),"text-btn","","aria-pressed="+!!settings.guides)+
     '<div class="spread">'+speakBtn(lesson.korean,icon("sound",18)+"Test audio","text-btn")+btn("help","Help","text-btn")+'</div>'
@@ -170,7 +170,7 @@ function soundPanel(open){
 function audioHelp(){
   $("#status").classList.remove("show")
   modal("Hear the Korean",'<p>Tap Korean text for one word, or the speaker beside an example for the whole sentence. Tap again to stop. Open Audio to adjust the speed.</p>'+
-    '<h3>Read the sound</h3><p>Open Pronunciation or enable Show sound guides under Audio. Brackets show a reading in Hangul. Select a rule label for the explanation in Unit 23. Guides omit pitch and vowel length. Pace and word boundaries can vary by voice.</p><h3>If you hear nothing</h3><p>Open the lesson in Safari, Chrome or Edge with sound enabled. The course uses your device’s Korean speech voice. Some browsers do not offer one.</p>'+
+    '<h3>Read the sound</h3><p>Open Pronunciation or enable Show sound guides under Audio. Brackets show a reading in Hangul. Select a rule label for the explanation in Unit 23. Guides omit pitch and vowel length. Pace and word boundaries can vary by voice.</p><h3>If you hear nothing</h3><p>Bundled recordings play first. For other text, the course tries the selected Korean voice or an available Korean voice on your device. To use device speech for every line, turn off Recorded clips first.</p>'+
     '<p><strong>On a Mac</strong>, search System Settings for “System voice”, open the voice list and download a Korean voice. On a phone, look for speech or text-to-speech in accessibility settings.</p>'+
     '<p>Reopen the page, then try the sound check. Some voices require a connection.</p>'+
     speakBtn(lesson.korean,icon("sound")+"Test Korean audio","primary"))

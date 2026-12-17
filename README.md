@@ -26,6 +26,16 @@ In the logo, the square ㅁ in 미 holds a little pool, with a droplet peeking a
 
 Open `index.html` in a browser. Start with the Hangul introduction, or choose **Course** to browse the numbered units. **Vocabulary → Hanja & roots** opens the word families. The top bar switches explanations between English and Simplified Chinese. Progress stays in the browser, and **Transfer progress** lets you take a snapshot to another device.
 
+### Speaking, writing and recall
+
+In a conversation, **Speaking practice** lets you take either role or shadow both speakers. Choose the first and last lines, set the pause, and turn on repeat to practice a passage. When it’s your turn, say your reply before selecting **Hear the model**. On devices that support microphone recording, **Record and compare** keeps one temporary recording in the practice dialog. Closing the dialog releases it.
+
+**Audio** uses the bundled Korean recordings where available and falls back to Korean text-to-speech. Turn off **Recorded clips first** to hear your chosen device voice throughout. The core pack contains 278 distinct MP3s and is indexed by the written Korean phrase.
+
+**Vocabulary → Due cards** offers up to ten cards from earlier reviews and new bookmarks. Choose Korean → meaning, meaning → Korean, or listen → meaning. **Practice again** returns the card to the current queue. **Got it** schedules the next review after 1, 3, 7, 14, then 30 days. You can practice early without postponing a scheduled review. The progress link and file carry these dates alongside lesson progress.
+
+The first Hangul section includes **Build a syllable**. Pick an initial consonant, vowel and optional final consonant, then play the block. Open **Practice stroke order** to trace the 14 basic consonants and 10 basic vowels one stroke at a time.
+
 ## How the site is organized
 
 새미 is a **data-driven static site**. Each lesson describes what to teach, and a shared renderer turns that description into a page. The JavaScript is grouped by feature so that a pronunciation fix can reach every lesson and a new lesson can use familiar controls from its first draft. You can open the site directly from disk without a build step.
@@ -40,6 +50,7 @@ Open `index.html` in a browser. Start with the Hangul introduction, or choose **
 | `pronunciation/` | Sound rules, reviewed word and phrase readings, and audio playback |
 | `vocabulary/` | Word senses, families, example sentences and the vocabulary browser |
 | `locales/` | Simplified Chinese explanations, feedback and dictionary text |
+| `audio/` | Bundled Korean recordings and the phrase-to-file index |
 | `assets/`, `vendor/` | Illustrations, branding, fonts and the bundled QR code library |
 | `.github/` | Course checks and the GitHub Pages deployment workflow |
 

@@ -2,7 +2,10 @@
 const wordReview=(()=>{
   const intervals=[0,1,3,7,14,30],storage="word-review-v1"
   let queue=[],face="read",source
-  const today=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000}
+  function today(){
+    const d=new Date()
+    return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000
+  }
   const read=()=>loadLocal(storage,{})
   function validate(rows){
     if(!Array.isArray(rows)||rows.length>vocabulary.words.size)throw Error("Invalid review schedule")
@@ -21,12 +24,13 @@ const wordReview=(()=>{
     return JSON.stringify(deck)
   }
   const text=(en,zh)=>escapeHTML(explanationLanguage==="zh-Hans"?zh:en)
+  const dueDay=([level,day])=>day+intervals[level]
   function keys(){
     refreshSavedWords()
     if(source==="lesson")return [...new Set(vocabulary.byLesson.get(lesson.id).map(r=>r.entry.key))]
     if(source==="saved")return [...savedWords]
-    const deck=read(),due=Object.keys(deck).filter(k=>vocabulary.words.has(k)&&deck[k][1]+intervals[deck[k][0]]<=today())
-    return due.sort((a,b)=>deck[a][1]-deck[b][1]).concat([...savedWords].filter(k=>!deck[k])).slice(0,10)
+    const deck=read(),due=Object.keys(deck).filter(k=>vocabulary.words.has(k)&&dueDay(deck[k])<=today())
+    return due.sort((a,b)=>dueDay(deck[a])-dueDay(deck[b])).concat([...savedWords].filter(k=>!deck[k])).slice(0,10)
   }
   function open(which){
     source=which;queue=keys()
@@ -43,7 +47,7 @@ const wordReview=(()=>{
     modal("Word review",'<p>'+escapeHTML(lessonTranslation("Cards left: {n}").replace("{n}",queue.length))+'</p>'+cue+hint+
       (reveal?'<div class="form-line">'+wordSound(entry)+wordForm(entry)+' <strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+guide(entry.ko)+
         btn("rateCard","Practice again","secondary","again")+btn("rateCard","Got it","primary","known"):
-        btn("revealCard","Show meaning","primary")))
+        btn("revealCard",face==="produce"?text("Check the Korean","核对韩语"):"Show meaning","primary")))
     $("#dialog [data-action="+(reveal?"rateCard":"revealCard")+"]").focus()
   }
   function act(action,value){
@@ -53,7 +57,9 @@ const wordReview=(()=>{
     const key=queue.shift()
     if(!key)return
     const deck=read(),again=value==="again"
-    deck[key]=[again?0:Math.min((deck[key]?.[0]||0)+1,intervals.length-1),today()]
+    const prior=deck[key],day=today()
+    if(again)deck[key]=[0,day]
+    else if(!prior||dueDay(prior)<=day)deck[key]=[Math.min((prior?.[0]||0)+1,intervals.length-1),day]
     persist(storage,deck)
     if(again)queue.push(key)
     card()

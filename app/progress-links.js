@@ -200,7 +200,8 @@ async function previewProgress(source){
     if(request!==previewRequest)return
     pendingProgress=decoded
     modal("Import progress?",'<p>Completed sections and bookmarks will be combined. Your highest scores are kept. For lessons in the link, the saved section, self-checks and any included quiz attempt will be restored.</p>'+
-      '<p><span>Lessons in this snapshot</span> · '+pendingProgress.lessons.size+'</p>'+btn("importProgress","Import progress","primary compact"))
+      '<p><span>Lessons in this snapshot</span> · '+pendingProgress.lessons.size+'</p>'+
+      (decoded.review?'<p>'+escapeHTML(lessonTranslation("Scheduled review cards: {n}").replace("{n}",decoded.review.length))+'</p>':"")+btn("importProgress","Import progress","primary compact"))
   }catch{if(request===previewRequest)progressReadFailed()}
 }
 function importProgress(){

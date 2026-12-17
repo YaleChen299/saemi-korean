@@ -1,10 +1,11 @@
 // Optional speaking practice. The active session and microphone recording live only in this dialog.
 const dialoguePractice=(()=>{
-  let timer,session,recorder,trackStream,recordURL
+  let timer,session,recorder,trackStream,recordURL,micRequest=0
   const dialog=()=>$("#dialog")
   const field=name=>dialog().querySelector('[name="'+name+'"]')
   const label=(en,zh)=>escapeHTML(explanationLanguage==="zh-Hans"?zh:en)
   function releaseMic(){
+    micRequest++
     if(recorder?.state==="recording")recorder.stop()
     trackStream?.getTracks().forEach(track=>track.stop())
     trackStream=null
@@ -53,12 +54,12 @@ const dialoguePractice=(()=>{
   }
   async function record(button){
     if(recorder?.state==="recording"){releaseMic();return}
-    halt()
-    const current=session
+    clearTimeout(timer);stopSound()
+    const current=session,request=++micRequest
     button.disabled=true
     try{
       const stream=await navigator.mediaDevices.getUserMedia({audio:true})
-      if(session!==current||!dialog().open){stream.getTracks().forEach(t=>t.stop());return}
+      if(session!==current||request!==micRequest||!dialog().open){stream.getTracks().forEach(t=>t.stop());return}
       trackStream=stream
       const chunks=[],capture=recorder=new MediaRecorder(stream)
       capture.ondataavailable=e=>chunks.push(e.data)
@@ -79,6 +80,7 @@ const dialoguePractice=(()=>{
   window.addEventListener("pagehide",close)
   return {open,act(action,button){
     if(!session)return
+    dialog().querySelector(".recording audio")?.pause()
     if(action==="dialogueRecord")return record(button)
     releaseMic()
     if(action==="dialogueStart"){halt();session.first=Number(field("from").value);session.last=Math.max(session.first,Number(field("to").value));field("to").value=session.last;session.index=session.first;turn()}
