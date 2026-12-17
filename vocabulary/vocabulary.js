@@ -110,6 +110,12 @@ function savedKey(mark,owner){
   if(mark.startsWith("v:"))return mark.slice(2)
   if(mark.startsWith("w"))return vocabulary.byLesson.get(owner.id)[Number(mark.slice(1))]?.entry.key
 }
+function canonicalMarks(marks,owner){
+  return [...new Set(marks.map(mark=>{
+    const key=mark.startsWith("w") && savedKey(mark,owner)
+    return key && vocabulary.words.has(key)?"v:"+key:mark
+  }))]
+}
 function refreshSavedWords(){
   savedWords=new Set()
   for(const owner of library){
@@ -232,9 +238,7 @@ function vocabPage(){
   const help=!roots?"Tap Korean to listen. Open a word for examples, origins and related words.":
     category==="Common roots"?"Each Hanja appears in at least eight words across levels A and B of the NIKL learner list. Each Korean root connects at least four words here.":
     "Choose a family to explore related words. Try Common roots to start with characters and roots you’ll see often."
-  const review=vocabTab==="local"?btn("reviewWords","Review this lesson","secondary","lesson"):
-    vocabTab==="course"&&savedWords.size?btn("reviewWords","Review saved words","secondary","saved"):""
-  return header+review+(!roots?btn("reviewWords","Due cards","text-btn","due"):"")+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
+  return header+wordReview.launchers()+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
     (roots?"Search 學, 학 or study":"Korean, English or Hanja")+'" aria-label="Search vocabulary"></label>'+
     '<div class="chips">'+categories.map((c,i)=>btn("filter",escapeHTML(c),(category||"All")===c?"on":"",i?c:"",'aria-pressed="'+((category||"All")===c)+'"')).join("")+'</div><div id="word-list"></div>'+
     (vocabTab==="course"?btn("moreWords","Show more words","secondary","","hidden aria-controls='word-list'"):"")+'</section>'

@@ -3,7 +3,10 @@ const library=window.HARU_LESSONS
 let lesson,state,items,section,mode,query="",category="",picked=[],menu=false
 const widgets=new Map()
 const idKey=()=>lesson.id+"-v"+lesson.version
-const save=()=>persist(idKey(),state)
+function save(){
+  state.marked=canonicalMarks(state.marked,lesson)
+  persist(idKey(),state)
+}
 const study=$("#study")
 const keyFor=i=>section+"-"+i
 const getBlock=i=>lesson.sections[section].blocks[i]
@@ -79,7 +82,7 @@ function savedModal(){
     const entry=vocabulary.words.get(key)
     entries.push('<div class="saved-row">'+btn("savedWord",wordLabel(entry)+" · "+escapeHTML(wordMeaning(entry)),"text-btn",key)+bookmark("v:"+key,entry.ko)+'</div>')
   }
-  modal("Saved items",entries.length?entries.join(""):'<p>Use the bookmark on a section or vocabulary entry to keep it here for review.</p>'+btn("mode","Browse vocabulary","primary","vocab"))
+  modal("Saved items",(savedWords.size?btn("reviewWords","Review saved words","secondary","saved"):"")+(entries.length?entries.join(""):'<p>Use the bookmark on a section or vocabulary entry to keep it here for review.</p>'+btn("mode","Browse vocabulary","primary","vocab")))
 }
 function meter(n,d){
   return '<div class="meter" role="progressbar" aria-label="Progress" aria-valuemax="'+d+'" aria-valuenow="'+n+'"><div style="width:'+n*100/d+'%"></div></div>'
@@ -93,10 +96,12 @@ function sidebar(){
       return btn("section",'<span class="step">'+(done?icon("check",16):i+1)+'</span>'+escapeHTML(s.label),"step-row"+(i===section?" current":"")+(done?" done":""),i,(i===section?'aria-current="step" ':'')+(done?'aria-label="'+attr(s.label)+' completed"':''))
     }).join("")+'<div class="side-quiz">'+btn("mode",icon("award",22)+(state.quiz?.finished?"Quiz results":state.quiz?.results.length?"Resume quiz":"Lesson quiz"),"","quiz")+'</div></div></aside>'
 }
+let lookupNotes=loadLocal("lookup-notes",false)
 function sectionPage(){
   const s=lesson.sections[section]
   const complete=state.done.includes(section),last=section===lesson.sections.length-1
   return '<div class="columns">'+sidebar()+'<article class="panel lesson"><div class="heading"><h2 lang="'+attr(explanationLanguage)+'">'+escapeHTML(lessonTranslation(s.title))+'</h2>'+bookmark("s"+section,s.title)+'</div>'+
+    btn("lookupNotes",icon("book",16)+escapeHTML(lessonTranslation("Look up words in notes")),"note-lookup","",'aria-pressed="'+lookupNotes+'"')+
     s.blocks.map((b,i)=>'<div class="block '+b.type+'" id="block'+i+'"'+(b.text?' lang="'+attr(explanationLanguage)+'"':'')+'>'+blockHTML(b,i)+'</div>').join("")+
     (section===0?wordPrompt(lesson):"")+
     '<div class="actions">'+(section?btn("section","Previous","secondary",section-1):"")+
@@ -139,15 +144,24 @@ function syllableDiagram(words,idx,i,readChunks){
   return '<div class="diagram-row" aria-live="polite">'+blocks.join(icon("plus",23))+icon("equals",23)+
     roleTile(["whole",ko,en,art,"Word"])+'</div>'+wordChoices(words,idx,i)
 }
+function noteProse(b,i){
+  if(!lookupNotes)return prose(b.text)
+  let index=0
+  return prose(b.text,true,k=>{
+    const key=exampleKey(k,b.text,lesson)
+    return vocabulary.words.has(key)?btn("previewWord",escapeHTML(k),"word meaning-word",key,
+      'lang="ko" aria-haspopup="dialog" id="note-'+i+'-'+index+++'"'):word(k)
+  })
+}
 function blockHTML(b,i){
   if(b.text)b={...b,text:lessonTranslation(b.text),title:lessonTranslation(b.title)}
   let v=widgets.get(keyFor(i))
   switch(b.type){
     case "exchange":case "breakdown":case "practice":case "rules":case "soundOverview":case "soundSteps":case "ear":case "listeningQuiz":case "task":return courseBlock(b,i,v)
-    case "text":return '<p>'+prose(b.text)+'</p>'
+    case "text":return '<p>'+noteProse(b,i)+'</p>'
     case "subhead":return '<h3>'+prose(b.text)+'</h3>'
-    case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+prose(b.text)+'</p>'
-    case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
+    case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+noteProse(b,i)+'</p>'
+    case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+noteProse(b,i)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
     case "examples":return (b.speakers?conversationControls(b,i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j,b.speakers?.[j])).join("")
     case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
@@ -390,6 +404,10 @@ function handleAction(el){
     case "openLesson":start(value);jump(true);break
     case "mode":if(value==="vocab")resetVocabulary();view(value,section,true);break
     case "wordTab":resetVocabulary(value);view("vocab",section,true);break
+    case "lookupNotes":
+      lookupNotes=!lookupNotes;persist("lookup-notes",lookupNotes);render()
+      study.querySelector('[data-action="lookupNotes"]').focus({preventScroll:true})
+      break
     case "previewWord":stopSound();previewWord(el);break
     case "exploreWord":{
       const trigger=document.getElementById(value)

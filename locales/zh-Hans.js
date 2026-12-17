@@ -1,6 +1,8 @@
 // Simplified Chinese teaching copy, grouped by lesson ID and original source text.
 lessonLocales["zh-Hans"] = {
   "catalog": {
+    "Look up words in notes": "点课文里的词查释义",
+    "Download JSON backup": "下载 JSON 备份",
     "Customer": "顾客",
     "Barista": "咖啡师",
     "Visitor": "参观者",

@@ -32,7 +32,7 @@ In a conversation, **Speaking practice** lets you take either role or shadow bot
 
 **Audio** uses the bundled Korean recordings where available and falls back to Korean text-to-speech. Turn off **Recorded clips first** to hear your chosen device voice throughout. The core pack contains 278 distinct MP3s and is indexed by the written Korean phrase.
 
-**Vocabulary → Due cards** offers up to ten cards from earlier reviews and new bookmarks. Choose Korean → meaning, meaning → Korean, or listen → meaning. **Practice again** returns the card to the current queue. **Got it** schedules the next review after 1, 3, 7, 14, then 30 days. You can practice early without postponing a scheduled review. The progress link and file carry these dates alongside lesson progress.
+**Vocabulary → Flashcards → Daily review** offers up to ten cards from earlier reviews and new bookmarks. Choose Korean → meaning, meaning → Korean, or listen and write the Korean before checking its meaning. **Practice again** returns the card to the current queue. **Got it** schedules the next review after 1, 3, 7, 14, then 30 days. You can practice early without postponing a scheduled review. The progress link, QR code and downloadable backups carry the review dates and saved word keys. In a lesson, turn on **Look up words in notes** to open and bookmark entries while you read.
 
 The first Hangul section includes **Build a syllable**. Pick an initial consonant, vowel and optional final consonant, then play the block. Open **Practice stroke order** to trace the 14 basic consonants and 10 basic vowels one stroke at a time.
 

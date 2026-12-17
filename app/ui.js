@@ -42,9 +42,9 @@ function koreanTokens(html,render){
   return html.replace(/([가-힣ㄱ-ㅎㅏ-ㅣ]+)((?:[.,!?;:…。，、！？：；)）\]】》」』”’]|&quot;|&#39;)+)?/gu,(_,k,ending)=>
     ending?'<span class="word-ending">'+render(k)+ending+'</span>':render(k))
 }
-function prose(text,playable=true){
+function prose(text,playable=true,renderWord=word){
   return String(lessonTranslation(text)).split("**").map((part,i)=>{
-    let html = koreanTokens(escapeHTML(part),k=>playable?word(k):'<span lang="ko">'+escapeHTML(k)+'</span>')
+    let html = koreanTokens(escapeHTML(part),k=>playable?renderWord(k):'<span lang="ko">'+escapeHTML(k)+'</span>')
     return i%2 ? "<strong>"+html+"</strong>" : html
   }).join("")
 }

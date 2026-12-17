@@ -17,7 +17,7 @@ function progressSnapshot(){
     const quiz=q?[q.ids.length===item.quiz.flatMap(g=>g.items).length&&q.ids.every((id,i)=>id===i)?null:q.ids,
       q.index,q.finished,q.results.every(r=>r.ok)?q.results.length:q.results.map(r=>r.ok?true:r.picked)]:null
     if(saved.section||saved.done.length||saved.marked.length||quiz||saved.best!=null||Object.keys(saved.criteria||{}).length){
-      rows.push([item.id,item.version,saved.section,saved.done,saved.marked,saved.best, saved.criteria||{},quiz])
+      rows.push([item.id,item.version,saved.section,saved.done,canonicalMarks(saved.marked,item),saved.best, saved.criteria||{},quiz])
     }
   }
   const review=wordReview.snapshot()
@@ -26,8 +26,8 @@ function progressSnapshot(){
 function encodeProgressBytes(bytes){
   return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join("")).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")
 }
-async function progressFragment(){
-  const raw=new TextEncoder().encode(JSON.stringify(progressSnapshot()))
+async function progressFragment(snapshot=progressSnapshot()){
+  const raw=new TextEncoder().encode(JSON.stringify(snapshot))
   if(typeof CompressionStream==="function"&&typeof DecompressionStream==="function"){
     const stream=new Blob([raw]).stream().pipeThrough(new CompressionStream("gzip"))
     const compressed=new Uint8Array(await new Response(stream).arrayBuffer())
@@ -37,8 +37,6 @@ async function progressFragment(){
 }
 async function decodeProgress(hash){
   const valid=condition=>{if(!condition)throw Error("Invalid progress")}
-  const index=(n,size)=>Number.isInteger(n)&&n>=0&&n<size
-  const indices=(list,size)=>Array.isArray(list)&&list.length<=size&&new Set(list).size===list.length&&list.every(n=>index(n,size))
   valid(hash.length<maxProgressSize)
   if(hash.startsWith(legacyMarker))hash=progressMarker+hash.slice(legacyMarker.length)
   const compressed=hash.startsWith(compressedPrefix)
@@ -70,7 +68,12 @@ async function decodeProgress(hash){
     }
     bytes=new Uint8Array(await new Blob(chunks).arrayBuffer())
   }
-  const snapshot=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes))
+  return validateSnapshot(JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes)))
+}
+function validateSnapshot(snapshot){
+  const valid=condition=>{if(!condition)throw Error("Invalid progress")}
+  const index=(n,size)=>Number.isInteger(n)&&n>=0&&n<size
+  const indices=(list,size)=>Array.isArray(list)&&list.length<=size&&new Set(list).size===list.length&&list.every(n=>index(n,size))
   valid(Array.isArray(snapshot)&&(snapshot.length===2||snapshot.length===3))
   const [last,rows,review]=snapshot
   if(snapshot.length===3)wordReview.validate(review)
@@ -136,9 +139,10 @@ function progressQR(link){
 }
 async function showProgressLinks(){
   modal("Transfer progress",'<div id="progress-output" aria-live="polite"></div>'+
-    '<label class="progress-field">Import a progress file<input type="file" id="progress-file" accept=".txt,text/plain"></label>')
+    '<label class="progress-field">Import a progress file<input type="file" id="progress-file" accept=".txt,.json,text/plain,application/json"></label>')
   const out=$("#progress-output")
-  const snapshot=await progressFragment()
+  const data=progressSnapshot()
+  const snapshot=await progressFragment(data)
   if(!out.isConnected)return
   const backup=document.createElement("a")
   backup.download="saemi-progress.txt"
@@ -156,7 +160,11 @@ async function showProgressLinks(){
   }else{
     out.innerHTML="<p>This address is local to this device. Download your progress file, open your published course, and import the file under Transfer progress. You can then share a QR code from that site.</p>"
   }
-  out.append(backup)
+  const json=document.createElement("a")
+  json.download="saemi-progress.json"
+  json.href="data:application/json;charset=utf-8,"+encodeURIComponent(JSON.stringify(data))
+  json.textContent=lessonTranslation("Download JSON backup")
+  out.append(backup,json)
   translateView(out)
 }
 async function copyProgressLink(){
@@ -190,13 +198,13 @@ function progressReadFailed(){
   notify("Couldn't read that progress. Nothing was imported.")
   clearProgressLink()
 }
-async function previewProgress(source){
+async function previewProgress(source,jsonFile=false){
   const request=++previewRequest
   const hash=typeof source==="string"?source:location.hash
   pendingProgress=null
-  if(!isProgressHash(hash))return
+  if(!jsonFile&&!isProgressHash(hash))return
   try{
-    const decoded=await decodeProgress(hash)
+    const decoded=jsonFile?validateSnapshot(JSON.parse(hash)):await decodeProgress(hash)
     if(request!==previewRequest)return
     pendingProgress=decoded
     modal("Import progress?",'<p>Completed sections and bookmarks will be combined. Your highest scores are kept. For lessons in the link, the saved section, self-checks and any included quiz attempt will be restored.</p>'+
@@ -212,7 +220,7 @@ function importProgress(){
     const local=loadLocal(key,{})
     const best=Math.max(local.best??-1,incoming.best??-1)
     const merged={...local,...incoming,best:best<0?null:best,quiz:incoming.quiz??local.quiz??null,
-      done:[...new Set([...(local.done||[]),...incoming.done])],marked:[...new Set([...(local.marked||[]),...incoming.marked])],
+      done:[...new Set([...(local.done||[]),...incoming.done])],marked:canonicalMarks([...(local.marked||[]),...incoming.marked],library.find(l=>l.id===id)),
       criteria:{...local.criteria,...incoming.criteria}}
     updates.set(key,JSON.stringify(merged))
   }
@@ -253,7 +261,8 @@ document.addEventListener("change",async event=>{
     if(file.size>maxProgressSize)throw Error()
     const hash=(await file.text()).trim()
     if(request!==previewRequest)return
-    if(!isProgressHash(hash))throw Error()
-    await previewProgress(hash)
+    const jsonFile=hash.startsWith("[")
+    if(!jsonFile&&!isProgressHash(hash))throw Error()
+    await previewProgress(hash,jsonFile)
   }catch{if(request===previewRequest)progressReadFailed()}
 })
