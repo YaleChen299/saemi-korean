@@ -5,13 +5,13 @@ function courseIndex(){
   const progress=l=>loadLocal(l.id+"-v"+l.version,l===lesson?state:{})
   const units=library.filter(l=>l.number!=="00")
   const done=l=>progress(l).done?.length===l.sections.length
-  const count=units.filter(done).length,next=units.find(l=>!done(l))
+  const count=library.filter(done).length,next=library.find(l=>!done(l))
   const row=l=>{
     const p=progress(l)
     return btn("openLesson",'<b>'+escapeHTML(l.number==="00"?"Intro":l.number)+'</b><span>'+escapeHTML(lessonDisplayTitle(l))+'</span><small>'+(p.done?.length||0)+' / '+l.sections.length+'</small>'+(done(l)?icon("check",16):""),"library-choice"+(lesson===l?" on":""),l.id,lesson===l?'aria-current="page"':'')
   }
   const modules=["Build a sentence","Get through a day","Make plans with others","Describe and tell a story"]
-  modal("Course map",'<div class="spread"><span>Units studied</span><b>'+count+' / '+units.length+'</b></div>'+meter(count,units.length)+
+  modal("Course map",'<div class="spread"><span>Units studied</span><b>'+count+' / '+library.length+'</b></div>'+meter(count,library.length)+
     (next?btn("openLesson",escapeHTML(lessonTranslation("Next unfinished ·"))+" "+next.number+" "+escapeHTML(lessonDisplayTitle(next)),"primary compact",next.id):'<p>All units studied</p>')+
     '<h3>Quick access</h3>'+library.filter(l=>l.number==="00").map(row).join("")+btn("openLesson",icon("sound",18)+"Unit 23 · Sound changes","text-btn","sound-lab")+
     units.map((l,i)=>(i%6===0?'<h3>'+(modules[i/6]||"More lessons")+'</h3>':"")+row(l)).join(""))
