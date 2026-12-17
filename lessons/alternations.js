@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A cold walk in the park",
       blocks: [
+        {"type": "bridge", "text": "You know 어요. Why does it give 들어요 with 듣다 but 받아요 with 받다? Compare two verbs with the same final letter."},
         {type: "text", text: "B talks about listening to music and feeling cold. Listen for 들어요 and 추워요. Later you will work back from these everyday forms to 듣다 and 춥다."},
         {
           type: "exchange",
           rows: [["A", "매일 공원에서 걸어요?", "Do you walk in the park every day?"], ["B", "네, 음악도 들어요.", "Yes, I listen to music too."], ["A", "오늘은 추워요?", "Is it cold today?"], ["B", "네, 조금 추워요.", "Yes, a little."]]
         },
-        {"type": "breakdown", "line": "네, 음악도 들어요.", "parts": ["네 · yes", "음악 + 도 · music too", "듣 + 어요 → 들어요 · listen"]},
+        {"type": "breakdown", "chunks": [["Response", 1], ["Added item", 1], ["Predicate", 1]], "line": "네, 음악도 들어요.", "parts": ["네 · yes", "음악 + 도 · music too", "듣 + 어요 → 들어요 · listen"]},
         {"type": "tip", "title": "In conversation", "text": "Learn each dictionary form with a diagnostic partner, such as 듣다 and 들어요. A final letter alone can mislead you."}
       ]
     },
@@ -49,7 +50,8 @@ window.HARU_LESSONS.push({
             ["지어요.", "I build it."],
             ["웃어요.", "I smile."]
           ]
-        }
+        },
+        {"type": "repair", "ask": "Use 듣다 to say what you listen to.", "answer": "음악을 들어요.", "why": "Learn 듣다 with 들어요. For comparison, 받다 keeps its ㄷ in 받아요."}
       ]
     },
     {
@@ -74,7 +76,9 @@ window.HARU_LESSONS.push({
             ["삽니다.", "I live there (formal)."]
           ]
         },
-        {"type": "note", "title": "Word origins", "text": "音樂 means music. 音 is sound. Compare the 音 in 발음 (發音), pronunciation."}
+        {"type": "note", "title": "Word origins", "text": "音樂 means music. 音 is sound. Compare the 音 in 발음 (發音), pronunciation."},
+        {"type": "soundFocus", "words": ["듣다", "들어요"]},
+        {"type": "contrast", "chinese": "听音乐 uses the same written verb as 听. Learn the Korean dictionary and speaking forms together: 듣다, 들어요.", "japanese": "If 音便 helps you remember that forms change, still learn which Korean verbs alternate. 입다 gives 입어요."}
       ]
     },
     {
@@ -109,6 +113,7 @@ window.HARU_LESSONS.push({
             {"clip": "오늘은 추워요.", "ask": "What do you learn about today?", "options": ["It is cold.", "It is busy.", "It is hot."], "answer": 0, "why": "추워요 comes from 춥다. The changed stem still means “cold.”"}
           ]
         },
+        {"type": "frame", "line": "매일 ___에서 걸어요. ___도 들어요.", "prompt": "Describe a walk and what you listen to. Add a third line using a regular verb."},
         {
           type: "task",
           followUp: "Put one changed form in a sentence about yourself, then use a regular verb from the same pair in a second sentence.",
@@ -116,7 +121,8 @@ window.HARU_LESSONS.push({
           answer: "듣다 → 들어요, 받다 → 받아요. 춥다 → 추워요, 입다 → 입어요. 짓다 → 지어요, 웃다 → 웃어요.",
           meaning: "Compare listen with receive, be cold with wear, and build with smile.",
           criteria: ["Can you point to the vowel ending and name the stem that stays regular in each pair?"]
-        }
+        },
+        {"type": "bridge", "text": "Take those verbs with you to a lost-property desk. Can you identify what belongs to you?", "next": true}
       ]
     }
   ],

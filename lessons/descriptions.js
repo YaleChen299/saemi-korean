@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "On the lost-property shelf",
       blocks: [
+        {"type": "bridge", "text": "Several bags look alike. Describe yours precisely enough that someone else can pick it out."},
         {type: "text", text: "Listen to the lost-property conversation. Which two features let you pick out the bag before anyone points to it?"},
         {
           type: "exchange",
           rows: [["A", "어떤 가방을 찾아요?", "What kind of bag are you looking for?"], ["B", "작은 검은색 가방이요.", "A small black bag."], ["A", "저기 있는 가방이에요?", "Is it the bag over there?"], ["B", "네, 맞아요.", "Yes, that’s right."]]
         },
-        {"type": "breakdown", "line": "어떤 가방을 찾아요?", "parts": ["어떤 · what kind of", "가방 + 을 · bag, object", "찾 + 아요 · are you looking for"]},
+        {"type": "breakdown", "chunks": [["Description", 1], ["Object", 1], ["Predicate", 1]], "line": "어떤 가방을 찾아요?", "parts": ["어떤 · what kind of", "가방 + 을 · bag, object", "찾 + 아요 · are you looking for"]},
         {"type": "tip", "title": "In conversation", "text": "As in Japanese, the modifier comes before the noun. In Korean, check both the predicate class and its time."}
       ]
     },
@@ -48,7 +49,8 @@ window.HARU_LESSONS.push({
             ["맛있는 빵.", "Delicious bread."],
             ["재미없는 영화.", "A boring film."]
           ]
-        }
+        },
+        {"type": "repair", "ask": "Ask for the small bag. How does 작다 fit before 가방?", "answer": "작은 가방 주세요.", "why": "작아요 can finish a sentence. 작은 goes directly before the thing it describes."}
       ]
     },
     {
@@ -60,7 +62,9 @@ window.HARU_LESSONS.push({
           text: "With an ongoing or habitual action, use 는 before the noun. Drop ㄹ in 만들다 → 만드는. Move the shared noun outside its clause. The markers left behind tell you whether it was the doer or the object."
         },
         {"type": "examples", "rows": [["사람이 책을 읽어요.", "A person reads a book."], ["책을 읽는 사람.", "The person reading a book."], ["제가 읽는 책.", "The book I’m reading."], ["빵을 만드는 사람.", "A person making bread."]]},
-        {"type": "note", "title": "Word origins", "text": "검은색 combines 검은, the descriptive form of 검다 “to be black,” with 色 “color.” This is a mixed native and Sino-Korean word."}
+        {"type": "note", "title": "Word origins", "text": "검은색 combines 검은, the descriptive form of 검다 “to be black,” with 色 “color.” This is a mixed native and Sino-Korean word."},
+        {"type": "soundFocus", "words": ["작은"]},
+        {"type": "contrast", "chinese": "Compare 小包 and 在那里的包. Korean puts both descriptions first: 작은 가방 and 저기 있는 가방.", "japanese": "小さいかばん and 작은 가방 have the same order. Learn the Korean pair 작아요 and 작은 so you can both identify and describe it."}
       ]
     },
     {
@@ -81,6 +85,7 @@ window.HARU_LESSONS.push({
             {"clip": "책을 읽는 사람이 제 친구예요.", "ask": "Which person is the speaker’s friend?", "options": ["The person reading a book.", "The person buying a book.", "The person writing a book."], "answer": 0, "why": "책을 읽는 describes 사람. The clue that identifies the friend is the action of reading."}
           ]
         },
+        {"type": "frame", "line": "___색 ___을/를 찾고 있어요.", "prompt": "Describe your own bag with size and colour. Let a partner choose between two objects."},
         {
           type: "task",
           followUp: "Pick a different object and a different action. Give two clues that would distinguish it from another object of the same color.",
@@ -88,7 +93,8 @@ window.HARU_LESSONS.push({
           answer: "작은 검은색 가방이에요. 제가 찾는 가방이에요.",
           meaning: "It’s the small black bag. It’s the bag I’m looking for.",
           criteria: ["Did you use a quality and an action to identify one item?"]
-        }
+        },
+        {"type": "bridge", "text": "You can describe a bag by its appearance. Next, identify a book by something you did with it.", "next": true}
       ]
     }
   ],

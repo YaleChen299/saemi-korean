@@ -97,7 +97,7 @@ for(const [k,keys] of Object.entries({
 }))assert.deepEqual([...read(k).keys],keys,k)
 assert.equal(new Set(lessons.map(l=>l.id)).size,lessons.length,"Lesson IDs must differ")
 assert.equal(new Set(lessons.map(l=>l.number)).size,lessons.length,"Lesson numbers must differ")
-const types="text subhead tip note image examples diagram forms attach builder sounds letters composer syllables exchange breakdown rules soundOverview soundSteps practice ear listeningQuiz task".split(" ")
+const types="bridge repair contrast soundFocus frame text subhead tip note image examples diagram forms attach builder sounds letters composer syllables exchange breakdown rules soundOverview soundSteps practice ear listeningQuiz task".split(" ")
 function checkLesson(lesson,label=lesson.id){
   assert.ok(lesson.id&&lesson.number&&lesson.title&&/[가-힣]/.test(lesson.korean)&&lesson.sections.length&&lesson.words.length&&lesson.quiz.length)
   let hasGraphic=!!lesson.art

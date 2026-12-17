@@ -20,6 +20,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "An autumn photo album",
       blocks: [
+        {"type": "bridge", "text": "A hiking photo can start two different conversations: what happened on that trip, and whether you’ve ever tried hiking."},
         {type: "text", text: "Has the speaker hiked in Korea? Listen for the answer and the advice that follows. When will the speaker check the weather?"},
         {
           type: "exchange",
@@ -30,7 +31,7 @@ window.HARU_LESSONS.push({
             ["B", "좋아요. 가기 전에 날씨를 확인할게요.", "Good idea. I’ll check the weather before going."]
           ]
         },
-        {"type": "breakdown", "line": "한국에서 등산해 본 적이 있어요?", "parts": ["한국 + 에서 · in Korea", "등산하 + 여 → 등산해 · hike", "보 + ㄴ · having tried", "적 + 이 · occasion, subject", "있어요 · have you ever"]},
+        {"type": "breakdown", "chunks": [["Location", 1], ["Past experience", 4]], "line": "한국에서 등산해 본 적이 있어요?", "parts": ["한국 + 에서 · in Korea", "등산하 + 여 → 등산해 · hike", "보 + ㄴ · having tried", "적 + 이 · occasion, subject", "있어요 · have you ever"]},
         {"type": "tip", "title": "In conversation", "text": "한번 can soften a suggestion. Write 한 번 for a literal count of one time."}
       ]
     },
@@ -39,7 +40,8 @@ window.HARU_LESSONS.push({
       title: "Look or try?",
       blocks: [
         {"type": "text", "text": "보다 on its own means see or watch. After an action in 아 or 어 form it can mean “try.” Use 보세요 to suggest an experiment. The past form 봤어요 reports a trial."},
-        {"type": "examples", "rows": [["영화를 봐요.", "I watch a film."], ["먹어 보세요.", "Try eating it."], ["먹어 봤어요.", "I’ve tried eating it."], ["입어 보세요.", "Try it on."], ["한번 해 보세요.", "Give it a try."]]}
+        {"type": "examples", "rows": [["영화를 봐요.", "I watch a film."], ["먹어 보세요.", "Try eating it."], ["먹어 봤어요.", "I’ve tried eating it."], ["입어 보세요.", "Try it on."], ["한번 해 보세요.", "Give it a try."]]},
+        {"type": "repair", "ask": "Ask about someone’s hiking experience without naming a particular trip.", "answer": "등산해 본 적이 있어요?", "why": "본 적이 있어요 asks whether the experience has occurred at least once."}
       ]
     },
     {
@@ -54,7 +56,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["어제 갔어요.", "I went yesterday."], ["가 본 적이 있어요?", "Have you ever been?"], ["가기 전에 날씨를 확인해요.", "I check the weather before going."], ["등산한 후에 쉬어요.", "I rest after hiking."], ["한 번 갔어요.", "I went once."]]
         },
-        {"type": "note", "title": "Word origins", "text": "등산 (登山) is literally “ascend” plus “mountain.” Add 하다 to name the activity as a verb."}
+        {"type": "note", "title": "Word origins", "text": "등산 (登山) is literally “ascend” plus “mountain.” Add 하다 to name the activity as a verb."},
+        {"type": "soundFocus", "words": ["먹어 봤어요"]},
+        {"type": "contrast", "chinese": "试试看 invites an attempt. 以前试过 asks about experience. Compare 해 보세요 and 해 본 적이 있어요? in those two situations.", "japanese": "Compare やってみる with 해 보다 and したことがある with 한 적이 있다. One invites a try; the other describes an experience."}
       ]
     },
     {
@@ -75,6 +79,7 @@ window.HARU_LESSONS.push({
             {"clip": "등산하기 전에 날씨를 확인하고 등산한 후에 쉬어요.", "ask": "When does the speaker check the weather?", "options": ["Before the hike.", "While resting afterwards.", "After reaching the top."], "answer": 0, "why": "전에 puts the weather check before hiking. 후에 introduces the rest afterwards."}
           ]
         },
+        {"type": "frame", "line": "___해 본 적이 있어요. 다음에는 ___고 싶어요.", "prompt": "Describe one experience, then name something new you want to try."},
         {
           type: "task",
           followUp: "Give the opposite answer this time. Change your follow-up so it makes sense for this friend.",
@@ -82,7 +87,8 @@ window.HARU_LESSONS.push({
           answer: "한국에서 등산해 본 적이 있어요? 아직 없어요. 그럼 가을에 한번 가 보세요. 가기 전에 날씨를 확인하세요.",
           meaning: "Have you hiked in Korea? Not yet. Then try going in autumn. Check the weather before you go.",
           criteria: ["Did your follow-up fit the answer and specify when to check the weather?"]
-        }
+        },
+        {"type": "bridge", "text": "You’ve heard these endings in conversation. Next, predict what happens where their sounds meet.", "next": true}
       ]
     }
   ],

@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the climbing gym",
       blocks: [
+        {"type": "bridge", "text": "You know how to swim but can’t go today. Distinguish your skill, your wish and the obstacle in your schedule."},
         {type: "text", text: "Listen for two separate answers: which sport does the speaker want to learn, and why can’t they go today?"},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "오늘은 수업이 있어서 못 가요.", "I have class today, so I can’t go."]
           ]
         },
-        {"type": "breakdown", "line": "클라이밍을 배우고 싶어요.", "parts": ["클라이밍 + 을 · climbing, object", "배우 + 고 · learn", "싶어요 · I want to"]},
+        {"type": "breakdown", "chunks": [["Object", 1], ["Wish", 2]], "line": "클라이밍을 배우고 싶어요.", "parts": ["클라이밍 + 을 · climbing, object", "배우 + 고 · learn", "싶어요 · I want to"]},
         {"type": "tip", "title": "In conversation", "text": "Learn 수업이 있어서 as a chunk meaning “because I have class.” Unit 16 takes it apart."}
       ]
     },
@@ -38,7 +39,8 @@ window.HARU_LESSONS.push({
       title: "Whose wish?",
       blocks: [
         {"type": "text", "text": "Attach 고 싶어요 to the action stem to express your own desire. With a questioning tone you can ask a listener about theirs. Use 고 싶어 해요 to report the wish someone else shows."},
-        {"type": "examples", "rows": [["수영을 배우고 싶어요.", "I want to learn to swim."], ["수영을 배우고 싶어요?", "Do you want to learn to swim?"], ["친구가 수영을 배우고 싶어 해요.", "My friend wants to learn to swim."]]}
+        {"type": "examples", "rows": [["수영을 배우고 싶어요.", "I want to learn to swim."], ["수영을 배우고 싶어요?", "Do you want to learn to swim?"], ["친구가 수영을 배우고 싶어 해요.", "My friend wants to learn to swim."]]},
+        {"type": "repair", "ask": "Describe the wish your friend has shown you.", "answer": "친구가 수영을 배우고 싶어 해요.", "why": "For your own wish, say 배우고 싶어요. Here you are reporting your friend’s wish from the outside."}
       ]
     },
     {
@@ -50,7 +52,9 @@ window.HARU_LESSONS.push({
           text: "Put ㄹ after a vowel, keep an existing ㄹ or add 을 after another consonant. Leave spaces around 수. 있어요 makes the action possible and 없어요 rules it out. 잘해요 says someone is good at it. A schedule conflict can block even a skilled person."
         },
         {"type": "examples", "rows": [["갈 수 있어요.", "I can go."], ["먹을 수 없어요.", "I can’t eat it."], ["만들 수 있어요.", "I can make it."], ["수영을 잘해요.", "I swim well."], ["오늘은 못 가요.", "I can’t go today."]]},
-        {"type": "note", "title": "Word origins", "text": "수영 (水泳) joins 水 “water” and 泳 “swim.” Korean also borrows sports terms, as in 클라이밍 from English."}
+        {"type": "note", "title": "Word origins", "text": "수영 (水泳) joins 水 “water” and 泳 “swim.” Korean also borrows sports terms, as in 클라이밍 from English."},
+        {"type": "soundFocus", "words": ["할 수"]},
+        {"type": "contrast", "chinese": "会游泳 and 今天能去 are different kinds of 能. Add context when using 수 있어요 for skill or opportunity.", "japanese": "Compare 泳ぎたい with 수영하고 싶어요. When reporting a wish someone shows, compare たがっている with 싶어 해요."}
       ]
     },
     {
@@ -71,6 +75,7 @@ window.HARU_LESSONS.push({
             {"clip": "클라이밍을 배우고 싶어요. 수영은 이미 할 수 있어요.", "ask": "Which class would help the speaker learn the skill they want?", "options": ["Swimming.", "Climbing.", "Both are new to the speaker."], "answer": 1, "why": "배우고 싶어요 follows climbing. 이미 means already: swimming is a skill they have."}
           ]
         },
+        {"type": "frame", "line": "___고 싶어요. ___을/를 할 수 있어요. 오늘은 ___.", "prompt": "Name a hobby you want to learn, one you already do, and whether you can go today."},
         {
           type: "task",
           followUp: "This time you are free. Accept the invitation and suggest doing something you already know how to do.",
@@ -78,7 +83,8 @@ window.HARU_LESSONS.push({
           answer: "클라이밍을 배우고 싶어요. 수영을 할 수 있어요. 오늘은 수업이 있어서 못 가요.",
           meaning: "I want to learn climbing. I can swim. I can’t join today because I have class.",
           criteria: ["Did you separate a skill from a temporary obstacle?"]
-        }
+        },
+        {"type": "bridge", "text": "Turn your wish into an invitation. Decide together who will arrange it.", "next": true}
       ]
     }
   ],

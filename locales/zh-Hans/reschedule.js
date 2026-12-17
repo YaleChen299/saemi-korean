@@ -70,3 +70,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "연락 · pronunciation, origin and usage": "연락 的读音、词源和用法",
   "Writing 연락드리다": "연락드리다 的写法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["reschedule"], {
+  "First negotiate a change with a classmate. Once you agree, send the professor a clear notice with the new time.": "先和同学商量怎么改。定下来以后，再发一条正式通知，把新时间告诉教授。",
+  "You can identify which details changed. Next, identify a particular object by describing it.": "能说清楚安排改了哪里以后，再练习凭描述找出指定的东西。",
+  "Compare 改到星期六 with 토요일로 바꿔요. 로 follows the new day.": "汉语说“改到星期六”，韩语说 토요일로 바꿔요。로 标出改到哪一天。",
+  "ご連絡します and 연락드리겠습니다 both suit a respectful offer to contact someone. Name the recipient with 께.": "郑重表示“我会联系您”时，可以对照 ご連絡します 和 연락드리겠습니다。说明联系谁时，受尊敬的人后面接 께。",
+  "The new time is settled. Send the professor a notice about the start time.": "时间已经定了。请正式通知教授活动几点开始。",
+  "A question such as 바꿀까요? would reopen the decision. 시작합니다 reports what was agreed.": "바꿀까요? 是在重新征求意见；시작합니다 则是在通知对方已经商定的安排。",
+  "Ask a classmate first. Then announce the agreed plan, including one detail that stays the same.": "先征求同学的意见，再宣布商定的安排，并指出一项照旧的细节。"
+})

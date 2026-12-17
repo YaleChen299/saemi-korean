@@ -72,3 +72,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "Existence and location": "存在和地点",
   "Transport and direction": "运输和方向"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["places"], {
+  "Knowing the station name gets you only halfway there. Say which side of it to meet on and how to get there.": "光知道车站的名字还不够。说清楚在车站哪一侧碰面，以及怎么去。",
+  "You’ve found your way to the café. Next, place an order.": "已经找到咖啡店了。下一课开口点单。",
+  "车站前面 and 역 앞 both put the landmark first. Add 에 or 에서 according to what happens there.": "“车站前面”和 역 앞 都先说参照物，再说方位。地点后接 에 还是 에서，要看后面的动作。",
+  "電車で gives you a useful cue for 지하철로. For walking, learn the whole expression 걸어서 가요.": "坐车的 で 可以帮你记 지하철로；步行则整句记 걸어서 가요。",
+  "Say you travel by subway. Which form attaches after 철?": "说“坐地铁去”。철 后面该接哪种形式？",
+  "Use 로 after ㄹ. Compare 버스로 and 책으로.": "ㄹ 后面接 로。可以对照 버스로 和 책으로。",
+  "Pick a landmark, a meeting spot and a way to get there. Give the directions without pointing.": "选一个地标、碰面地点和交通方式。不用手指，只用韩语说清楚。"
+})

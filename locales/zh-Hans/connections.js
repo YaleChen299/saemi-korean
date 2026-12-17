@@ -78,3 +78,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "가서 means “go and …” here. Compare 와서 (“come and …”).": "가서 是“去了以后……”，와서 是“来了以后……”。",
   "피곤하다 · pronunciation, origin and usage": "피곤하다 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["connections"], {
+  "Two events can happen in order, or one can explain the other. Choose the link before joining the sentences.": "两件事可能有先后，也可能有因果。先想清楚关系，再把两句连起来。",
+  "You can join a reason to an action. Next, say what is allowed if a condition holds.": "你已经能把理由和行动连在一起。下一课说说在什么条件下可以做什么。",
+  "因为……所以…… marks a reason in Chinese. In Korean the connector sits at the end of the reason clause.": "汉语可以把“因为”放在理由前面。韩语连接两句时，把连接词尾放在理由这一小句的末尾。",
+  "Compare 忙しくて行けなかった with 바빠서 못 갔어요. Hear the past ending on the final Korean verb.": "比较 忙しくて行けなかった 和 바빠서 못 갔어요，听听韩语过去式落在哪个动词上。",
+  "Give a reason and then suggest going together.": "先说理由，再提议一起去。",
+  "Here 같이 가요 is an invitation. Use 있으니까 to lead into it.": "这里 같이 가요 是提议，前面用 있으니까 引出理由。",
+  "Explain yesterday’s absence and give a reason for a new invitation today.": "解释昨天为什么没能去，再说一个理由，邀请对方今天一起去。"
+})

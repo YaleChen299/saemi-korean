@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the stationery shop",
       blocks: [
+        {"type": "bridge", "text": "A notebook sits beside you and a bag sits across the shop. Point to each without moving either object."},
         {type: "text", text: "A notices something B bought. Listen for two different questions. Which answer names an object, and which names a place?"},
         {
           type: "exchange",
           rows: [["A", "이건 뭐예요?", "What’s this?"], ["B", "제 노트예요.", "It’s my notebook."], ["A", "어디에서 샀어요?", "Where did you buy it?"], ["B", "학교 앞 문구점에서 샀어요.", "I bought it at the stationery store in front of the school."]]
         },
-        {"type": "breakdown", "line": "어디에서 샀어요?", "parts": ["어디 + 에서 · at what place", "사 + 았어요 · bought"]},
+        {"type": "breakdown", "chunks": [["Activity site", 1], ["Past predicate", 1]], "line": "어디에서 샀어요?", "parts": ["어디 + 에서 · at what place", "사 + 았어요 · bought"]},
         {"type": "tip", "title": "In conversation", "text": "Like Japanese こ・そ・あ, these words depend on viewpoint. 그 can also recall something out of sight."}
       ]
     },
@@ -36,7 +37,8 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Keep the predicate and replace the missing information. Ask 언제 for time, 왜 for a reason, 어떻게 for method and 어디 for place. A subject 누구 + 가 contracts to 누가. The object 누구를 stays intact."
         },
-        {"type": "examples", "rows": [["누가 왔어요?", "Who came?"], ["누구를 만났어요?", "Who did you meet?"], ["뭐 샀어요?", "What did you buy?"], ["언제 샀어요?", "When did you buy it?"], ["어떻게 가요?", "How do you get there?"]]}
+        {"type": "examples", "rows": [["누가 왔어요?", "Who came?"], ["누구를 만났어요?", "Who did you meet?"], ["뭐 샀어요?", "What did you buy?"], ["언제 샀어요?", "When did you buy it?"], ["어떻게 가요?", "How do you get there?"]]},
+        {"type": "repair", "ask": "Ask who bought the coffee. How do 누구 and 가 combine?", "answer": "누가 커피를 샀어요?", "why": "Use 누가 for the subject of this question."}
       ]
     },
     {
@@ -51,7 +53,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["이 책이요.", "This book, please."], ["이걸 주세요.", "I’ll take this one."], ["여기 있어요.", "It’s here."], ["거기 있어요.", "It’s there by you."], ["저기 있어요.", "It’s over there."], ["얼마예요?", "How much is it?"]]
         },
-        {"type": "note", "title": "Word origins", "text": "문구점 ends with 店, a shop. 文具 refers to stationery. The same 店 appears in 서점 (書店), a bookstore."}
+        {"type": "note", "title": "Word origins", "text": "문구점 ends with 店, a shop. 文具 refers to stationery. The same 店 appears in 서점 (書店), a bookstore."},
+        {"type": "soundFocus", "words": ["학교"]},
+        {"type": "contrast", "chinese": "那 can point near the listener or further away. Choose 그거 for the one by your partner and 저거 for the one away from both of you.", "japanese": "これ・それ・あれ give a starting point for 이거・그거・저거. Move the object and ask the question again."}
       ]
     },
     {
@@ -86,6 +90,7 @@ window.HARU_LESSONS.push({
             {"clip": "이 노트는 얼마예요?", "ask": "Which detail does the customer need?", "options": ["The owner of the notebook.", "The price of this notebook.", "The number of notebooks."], "answer": 1, "why": "이 노트 means this notebook. 얼마 asks for its price here."}
           ]
         },
+        {"type": "frame", "line": "이건 뭐예요? 저건 누구 거예요?", "prompt": "Point to two real things at different distances and answer as your partner."},
         {
           type: "task",
           followUp: "Answer your own three questions as the shopper. Invent the item, shop and day.",
@@ -93,7 +98,8 @@ window.HARU_LESSONS.push({
           answer: "뭐 샀어요? 어디에서 샀어요? 언제 샀어요?",
           meaning: "What did you buy? Where did you buy it? When did you buy it?",
           criteria: ["Did you keep the purchase fixed while asking for three different facts?"]
-        }
+        },
+        {"type": "bridge", "text": "You can point to the item you want. Next, tell the shopkeeper how many.", "next": true}
       ]
     }
   ],

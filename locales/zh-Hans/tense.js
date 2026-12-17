@@ -80,3 +80,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "요약 · pronunciation, origin and usage": "요약 的读音、词源和用法",
   "Activities in progress": "进行中的活动"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["tense"], {
+  "Yesterday’s entry, the work on your desk and tomorrow’s plan can all use 읽다. Listen for what changes at the end.": "昨天读过的、眼下正在读的、明天打算读的，都能用 읽다。听听句末怎样变。",
+  "You’ve changed endings to tell time. Next, see what happens to the stem before an ending.": "你已经用词尾表达了时间。下一课看看接上词尾时词干也可能怎样变化。",
+  "In 昨天看书了, 昨天 locates the event. In a Korean diary entry, use 어제 and mark the completed action with 읽었어요.": "写日记时，“昨天”对应 어제，已经读完这件事则用过去式 읽었어요 表达。",
+  "For 読んでいます, try 읽고 있어요. Compare 앉아 있어요 for someone who is already seated.": "“正在读”可以用 読んでいます 对照 읽고 있어요。“已经坐着”则说 앉아 있어요。",
+  "Write tomorrow’s reading plan. Where is the space before 거예요?": "写下明天的读书计划。거예요 前在哪里留空格？",
+  "읽을 describes the intended action. Leave a space before 거예요.": "읽을 表示打算做的动作，与后面的 거예요 分写。",
+  "Use one real activity in three time frames. Let your endings tell the listener which is which.": "用同一项活动说出过去、现在和计划，让听的人从词尾分辨时间。"
+})

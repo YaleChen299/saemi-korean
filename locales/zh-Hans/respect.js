@@ -69,3 +69,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "갑니다 means “I go · formal” here. Compare 가십니다 (“goes · respectful and formal”).": "갑니다 是正式说法。가십니다 多了敬语成分 -시-，用来尊敬做这个动作的人。",
   "연구실 · pronunciation, origin and usage": "연구실 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["respect"], {
+  "You’re speaking to a classmate about a professor. Then you make the same announcement to an audience. Which part of the verb changes each time?": "先跟同学谈到教授，再把同一件事正式通知大家。两次分别要改动词的哪一部分？",
+  "You can identify who’s acting and who’s listening. Next, say whose wish you’re describing.": "你已经能分清谁在做、谁在听。下一课再说清楚这是谁的愿望。",
+  "您 signals respect for the listener. In 교수님이 오세요, 시 also tells you whom the speaker is talking about.": "“您”是对听话人的敬称。교수님이 오세요 里的 시 则表示对所谈论的教授的敬意。",
+  "Compare いらっしゃる with 계시다 for a respected person’s location. For your own location, use 있다.": "说受尊敬的人在哪儿时，可以对照 いらっしゃる 和 계시다。说自己在哪里，用 있다。",
+  "You are in the library. Choose a polite verb for your own location.": "你本人在图书馆。怎样礼貌地说出自己在哪儿？",
+  "When the professor is there, say 교수님은 도서관에 계세요. The person whose location you describe has changed.": "换成“教授在图书馆”，可以说 교수님은 도서관에 계세요。变化的是你谈论的人。",
+  "Give both locations to a friend, then make a formal announcement about the professor.": "先把两个地点告诉朋友，再正式通知大家教授在哪里。"
+})

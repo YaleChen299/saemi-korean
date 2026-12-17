@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A walk across campus",
       blocks: [
+        {"type": "bridge", "text": "Knowing the station name gets you only halfway there. Say which side of it to meet on and how to get there."},
         {type: "text", text: "Someone is giving directions. Listen once for where they are now, then again for where they are going and how they will get there."},
         {
           type: "exchange",
           rows: [["A", "지금 어디에 있어요?", "Where are you now?"], ["B", "역 앞에 있어요.", "I’m in front of the station."], ["A", "도서관에 어떻게 가요?", "How do you get to the library?"], ["B", "버스로 가요.", "I go by bus."]]
         },
-        {"type": "breakdown", "line": "역 앞에 있어요.", "parts": ["역 · station", "앞 + 에 · in front of", "있어요 · am located"]},
+        {"type": "breakdown", "chunks": [["Location", 2], ["Predicate", 1]], "line": "역 앞에 있어요.", "parts": ["역 · station", "앞 + 에 · in front of", "있어요 · am located"]},
         {"type": "tip", "title": "In conversation", "text": "Japanese に and で can help distinguish existence from action."}
       ]
     },
@@ -36,7 +37,8 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Start with the landmark and follow it with 앞 (front), 뒤 (back), 옆 (side), 안 (inside), 위 (above) or 아래 (below). 에 marks both a destination with 가다 and a location with 있다. 에서 can locate an activity."
         },
-        {"type": "examples", "rows": [["은행 옆에 있어요.", "It’s next to the bank."], ["학교에 가요.", "I go to school."], ["학교에 있어요.", "I’m at school."], ["학교에서 공부해요.", "I study at school."]]}
+        {"type": "examples", "rows": [["은행 옆에 있어요.", "It’s next to the bank."], ["학교에 가요.", "I go to school."], ["학교에 있어요.", "I’m at school."], ["학교에서 공부해요.", "I study at school."]]},
+        {"type": "repair", "ask": "Say you travel by subway. Which form attaches after 철?", "answer": "지하철로 가요.", "why": "Use 로 after ㄹ. Compare 버스로 and 책으로."}
       ]
     },
     {
@@ -48,7 +50,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["집에서 학교까지 걸어요.", "I walk from home to school."], ["역으로 가요.", "I head toward the station."], ["지하철로 가요.", "I take the subway."], ["집에 있어요.", "I’m at home."], ["집에서 공부해요.", "I study at home."]]
         },
-        {"type": "note", "title": "Word origins", "text": "地下鐵 combines 地 “ground,” 下 “below” and 鐵 “iron.” The last element evokes the railway."}
+        {"type": "note", "title": "Word origins", "text": "地下鐵 combines 地 “ground,” 下 “below” and 鐵 “iron.” The last element evokes the railway."},
+        {"type": "soundFocus", "words": ["지하철로"]},
+        {"type": "contrast", "chinese": "车站前面 and 역 앞 both put the landmark first. Add 에 or 에서 according to what happens there.", "japanese": "電車で gives you a useful cue for 지하철로. For walking, learn the whole expression 걸어서 가요."}
       ]
     },
     {
@@ -72,6 +76,7 @@ window.HARU_LESSONS.push({
             {"clip": "도서관에서 공부해요.", "ask": "What is happening at the library?", "options": ["Meeting a friend.", "Buying a book.", "Studying."], "answer": 2, "why": "에서 marks the library as the site of the action 공부해요."}
           ]
         },
+        {"type": "frame", "line": "___ 앞에서 만나요. ___로 가요.", "prompt": "Pick a landmark, a meeting spot and a way to get there. Give the directions without pointing."},
         {
           type: "task",
           followUp: "Choose another destination and a different activity. Give your new route and say what you do there.",
@@ -79,7 +84,8 @@ window.HARU_LESSONS.push({
           answer: "역에서 버스로 도서관에 가요. 도서관에서 책을 읽어요.",
           meaning: "I take a bus from the station to the library. I read there.",
           criteria: ["Can you point out the start, means, destination and activity site?"]
-        }
+        },
+        {"type": "bridge", "text": "You’ve found your way to the café. Next, place an order.", "next": true}
       ]
     }
   ],

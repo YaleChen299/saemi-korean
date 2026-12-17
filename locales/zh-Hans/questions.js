@@ -90,3 +90,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "누구 means “who” here. Compare 누가 (“who as subject”).": "누구 是“谁”，作主语时用 누가，如 누가 왔어요（谁来了）。",
   "문구점 · pronunciation, origin and usage": "문구점 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["questions"], {
+  "A notebook sits beside you and a bag sits across the shop. Point to each without moving either object.": "笔记本就在手边，包在商店另一头。站在原地，分别指给对方看。",
+  "You can point to the item you want. Next, tell the shopkeeper how many.": "会指出想买哪样东西了。下一课告诉店员你要多少。",
+  "那 can point near the listener or further away. Choose 그거 for the one by your partner and 저거 for the one away from both of you.": "汉语都可以说“那个”。对方手边的是 그거，离双方都远的是 저거。",
+  "これ・それ・あれ give a starting point for 이거・그거・저거. Move the object and ask the question again.": "可以用 これ・それ・あれ 对照 이거・그거・저거。换个位置，再问一次。",
+  "Ask who bought the coffee. How do 누구 and 가 combine?": "问“谁买了咖啡？”누구 和 가 合起来怎么说？",
+  "Use 누가 for the subject of this question.": "这句里“谁”是主语，要用 누가。",
+  "Point to two real things at different distances and answer as your partner.": "指着两件远近不同的实物提问，再换成对方的身份回答。"
+})

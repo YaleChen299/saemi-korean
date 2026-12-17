@@ -19,9 +19,10 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the lost-property desk",
       blocks: [
+        {"type": "bridge", "text": "A bag has been found. First identify its owner, then check what is inside."},
         {type: "text", text: "At the lost-property desk, someone asks two questions: whose is it, and is there a student ID in the bag? Find the reply to each before opening the translation."},
         {"type": "exchange", "rows": [["A", "이거 누구 거예요?", "Whose is this?"], ["B", "제 거예요.", "It’s mine."], ["A", "가방에 학생증이 있어요?", "Is there a student ID in the bag?"], ["B", "아니요, 없어요.", "No, there isn’t."]]},
-        {"type": "breakdown", "line": "가방에 학생증이 있어요?", "parts": ["가방 + 에 · in the bag", "학생증 + 이 · the ID, subject", "있어요 · is it there?"]},
+        {"type": "breakdown", "chunks": [["Location", 1], ["Subject", 1], ["Predicate", 1]], "line": "가방에 학생증이 있어요?", "parts": ["가방 + 에 · in the bag", "학생증 + 이 · the ID, subject", "있어요 · is it there?"]},
         {"type": "tip", "title": "In conversation", "text": "저 is useful in polite self-introductions."}
       ]
     },
@@ -30,7 +31,8 @@ window.HARU_LESSONS.push({
       title: "Name or deny",
       blocks: [
         {"type": "text", "text": "Attach 이에요 directly after a final consonant and 예요 after a vowel. To deny an identity, mark the noun with 이 or 가 and write 아니에요 as a separate word."},
-        {"type": "examples", "rows": [["학생이에요.", "I’m a student."], ["의사예요.", "I’m a doctor."], ["학생이 아니에요.", "I’m not a student."], ["의사가 아니에요.", "I’m not a doctor."]]}
+        {"type": "examples", "rows": [["학생이에요.", "I’m a student."], ["의사예요.", "I’m a doctor."], ["학생이 아니에요.", "I’m not a student."], ["의사가 아니에요.", "I’m not a doctor."]]},
+        {"type": "repair", "ask": "Deny being a student. What follows 학생?", "answer": "저는 학생이 아니에요.", "why": "In this full form 학생 takes 이 before 아니에요. Use 없어요 when something is missing."}
       ]
     },
     {
@@ -42,7 +44,9 @@ window.HARU_LESSONS.push({
           text: "Use 있어요 for presence and 없어요 for absence. A place marked with 에 locates the item. A person as topic can make the same structure express possession. The possessive 저의 shortens to 제. Learn 누구 거예요? as a whole."
         },
         {"type": "examples", "rows": [["가방에 책이 있어요.", "There’s a book in the bag."], ["저는 책이 있어요.", "I have a book."], ["제 책이에요.", "It’s my book."], ["누구 거예요?", "Whose is it?"]]},
-        {"type": "note", "title": "Word origins", "text": "학생증 adds 證 “certificate” to 學生 “student.” That last syllable changes the person into the document that identifies them."}
+        {"type": "note", "title": "Word origins", "text": "학생증 adds 證 “certificate” to 學生 “student.” That last syllable changes the person into the document that identifies them."},
+        {"type": "soundFocus", "words": ["학생증"]},
+        {"type": "contrast", "chinese": "是 and 有 ask different questions. 학생이에요 identifies someone. 학생증이 있어요 says they have a student ID.", "japanese": "これ、誰のですか and 이거 누구 거예요? both ask who owns something. Reply with 제 거예요."}
       ]
     },
     {
@@ -75,6 +79,7 @@ window.HARU_LESSONS.push({
             {"clip": "제 책이에요.", "ask": "What does this reply tell you?", "options": ["Who owns the book.", "Where the book is.", "How much the book costs."], "answer": 0, "why": "제 means “my.” The speaker is identifying the book as theirs."}
           ]
         },
+        {"type": "frame", "line": "이거는 제 ___이에요 / 예요. 가방에 ___이/가 있어요.", "prompt": "Identify an object you own, then say what is inside your bag."},
         {
           type: "task",
           followUp: "Swap the bag or the object inside it. Ask a new question and answer it with 없어요.",
@@ -82,7 +87,8 @@ window.HARU_LESSONS.push({
           answer: "저는 유나예요. 학생이에요. 제 가방이에요. 가방에 책이 있어요?",
           meaning: "I’m Yuna. I’m a student. It’s my bag. Is there a book in it?",
           criteria: ["Did you attach the identity ending and mark the thing whose presence you asked about?"]
-        }
+        },
+        {"type": "bridge", "text": "You can deny an identity. Next, explain a choice or an obstacle.", "next": true}
       ]
     }
   ],

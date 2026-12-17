@@ -81,3 +81,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "수업 · pronunciation, origin and usage": "수업 的读音、词源和用法",
   "Reading month names": "读取月份名称"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["calendar"], {
+  "Read one timetable twice: tell a friend when class starts, then tell them how long it lasts.": "看同一张时间表说两遍：先说几点开课，再说一共上多久。",
+  "You have a meeting time. Next, choose a place and explain the route.": "约好了时间，下一课再定地点、说路线。",
+  "两点三十分 maps to 두 시 삼십 분. Switch number systems between the hour and minutes.": "“两点三十分”是 두 시 삼십 분。小时用固有数词，分钟换汉字数词。",
+  "から and まで can mark the ends of a class period. For these Korean times, use 부터 and 까지.": "日语 から、まで 表示起止。用韩语报这段上课时间时，说 부터、까지。",
+  "Your class is tomorrow. Put 내일 into a natural invitation.": "想约对方明天见。怎样把 내일 放进邀请里？",
+  "Use 내일 directly. A clock time takes 에, as in 두 시에 만나요.": "내일 直接用。换成具体钟点时要加 에，比如 두 시에 만나요。",
+  "Give a real time span. Have a friend ask you for the starting time alone.": "报一个真实的时间段，再让对方单独问你几点开始。"
+})

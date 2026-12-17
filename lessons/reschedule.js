@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A campus workshop",
       blocks: [
+        {"type": "bridge", "text": "First negotiate a change with a classmate. Once you agree, send the professor a clear notice with the new time."},
         {type: "text", text: "Find the reason Friday is impossible. Then listen for three details: the replacement day, who will contact the professor and whether the room changes."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "감사합니다. 장소는 같아요.", "Thank you. The venue is the same."]
           ]
         },
-        {"type": "breakdown", "line": "네, 제가 교수님께 연락드릴게요.", "parts": ["네 · yes", "제가 · I, the volunteer", "교수님 + 께 · to the professor", "연락드리 + ㄹ게요 · I’ll get in touch respectfully"]},
+        {"type": "breakdown", "chunks": [["Response", 1], ["Volunteer", 1], ["Recipient", 1], ["Promise", 1]], "line": "네, 제가 교수님께 연락드릴게요.", "parts": ["네 · yes", "제가 · I, the volunteer", "교수님 + 께 · to the professor", "연락드리 + ㄹ게요 · I’ll get in touch respectfully"]},
         {"type": "tip", "title": "In conversation", "text": "친구한테 연락해요 is fine for a friend. With a professor as recipient, try 교수님께 연락드려요."}
       ]
     },
@@ -44,7 +45,8 @@ window.HARU_LESSONS.push({
         {
           type: "examples",
           rows: [["금요일에는 수업이 있어요.", "I have class on Friday."], ["토요일로 바꿀까요?", "Shall we change it to Saturday?"], ["토요일에 시간이 있어요?", "Are you free on Saturday?"], ["학생증을 가져가야 해요?", "Do I have to bring an ID?"]]
-        }
+        },
+        {"type": "repair", "ask": "The new time is settled. Send the professor a notice about the start time.", "answer": "모임은 토요일 오후 세 시에 시작합니다.", "why": "A question such as 바꿀까요? would reopen the decision. 시작합니다 reports what was agreed."}
       ]
     },
     {
@@ -56,7 +58,9 @@ window.HARU_LESSONS.push({
           text: "Volunteer with ㄹ게요. Respect the professor as the recipient with 께 and 드리다. When you address the professor, report the confirmed time and place using formal endings. Keep the facts fixed."
         },
         {"type": "examples", "rows": [["친구한테 연락해요.", "I contact a friend."], ["교수님께 연락드려요.", "I contact the professor."], ["제가 연락드릴게요.", "I’ll get in touch."], ["장소는 같습니다.", "The location is the same."]]},
-        {"type": "note", "title": "Word origins", "text": "연락 (連絡) means contact. Add 드리다 for a humble way of contacting someone. The two ㄹ sounds in [열락] are a pronunciation change."}
+        {"type": "note", "title": "Word origins", "text": "연락 (連絡) means contact. Add 드리다 for a humble way of contacting someone. The two ㄹ sounds in [열락] are a pronunciation change."},
+        {"type": "soundFocus", "words": ["연락"]},
+        {"type": "contrast", "chinese": "Compare 改到星期六 with 토요일로 바꿔요. 로 follows the new day.", "japanese": "ご連絡します and 연락드리겠습니다 both suit a respectful offer to contact someone. Name the recipient with 께."}
       ]
     },
     {
@@ -80,6 +84,7 @@ window.HARU_LESSONS.push({
             {"clip": "제가 교수님께 연락드릴게요. 친구한테는 알려 주세요.", "ask": "Who will contact the professor?", "options": ["The listener.", "The friend.", "The speaker."], "answer": 2, "why": "제가 … 연락드릴게요 is a promise by the speaker. The request in the next sentence concerns the friend."}
           ]
         },
+        {"type": "frame", "line": "___로 바꿀까요? 모임은 ___에 시작합니다.", "prompt": "Ask a classmate first. Then announce the agreed plan, including one detail that stays the same."},
         {
           type: "task",
           followUp: "This time the day stays the same but the room changes. Tell a classmate, then give the professor the update.",
@@ -87,7 +92,8 @@ window.HARU_LESSONS.push({
           answer: "금요일에는 수업이 있어서 못 가요. 토요일로 바꿀까요? 네, 제가 교수님께 연락드릴게요. 교수님, 모임은 토요일 오후 세 시에 시작합니다. 장소는 같습니다.",
           meaning: "I have class on Friday. Shall we switch to Saturday? Yes, I’ll contact the professor. Professor, the meeting starts on Saturday at 3 p.m. The venue is unchanged.",
           criteria: ["I gave a reason.", "I confirmed the revised time.", "I kept the venue fixed.", "I honored the recipient and switched styles."]
-        }
+        },
+        {"type": "bridge", "text": "You can identify which details changed. Next, identify a particular object by describing it.", "next": true}
       ]
     }
   ],

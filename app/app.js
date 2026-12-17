@@ -143,7 +143,8 @@ function blockHTML(b,i){
     case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+prose(b.text)+'</p>'
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
-    case "examples":return b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
+    case "examples":return (b.speakers?registerControl(b)+btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
+    case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
     case "composer":return hangulComposer.html()
     case "syllables":return syllableDiagram(b.words,v??0,i)
     case "letters":return b.rows.map(([letter,ko,hint])=>
@@ -345,12 +346,14 @@ document.addEventListener("click",event=>{
 function handleAction(el){
   const {action,value=''}=el.dataset
   const n=Number(value), [i,j]=value.split("-").map(Number)
-  if(action==="rolePlay"){dialoguePractice.open(getBlock(n).rows);return}
+  if(action==="rolePlay"){dialoguePractice.open(exchangeRows(getBlock(n)));return}
   if(action.startsWith("dialogue")){dialoguePractice.act(action,el);return}
   if(action==="rule"){showRule(value);return}
   if(action==="say"){playKorean(value,el);return}
   if(["mode","section","close","openLesson"].includes(action))$("#dialog").close()
   switch(action){
+    case "registerNote":showRegister(value);break
+    case "compareLanguage":persist("compare-language",value.split("-")[1]);redrawWidget(i,'[data-value="'+value+'"]');break
     case "drawStrokes":hangulComposer.draw(el.closest(".composer"));break
     case "dismiss":$("#status").classList.remove("show");break
     case "home":view("lesson",0,true);break
@@ -366,7 +369,7 @@ function handleAction(el){
     case "importProgress":importProgress();break
     case "library":courseIndex();break
     case "exercise":exerciseAction(value);break
-    case "playExchange":playExchange(getBlock(n).rows,el);break
+    case "playExchange":playExchange(exchangeRows(getBlock(n)),el);break
     case "listenOnly":$("#status").classList.remove("show");playKorean(el.dataset.clip,el);break
     case "recordings":settings.recordings=settings.recordings===false;persist("audio",settings);stopSound();renderSound();break
     case "guides":

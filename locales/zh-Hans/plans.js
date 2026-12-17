@@ -78,3 +78,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "Volunteering and commitments": "志愿服务和承诺",
   "Suggestions": "建议"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["plans"], {
+  "Buying a ticket can be a suggestion, a plan or a promise. Listen for who gets to decide.": "买票可以是提议、计划，也可以是承诺。听听这件事是谁决定的。",
+  "You’ve made a promise. Next, connect it to the reason behind it.": "已经作出了承诺。下一课把自己的理由也连起来说。",
+  "一起去好吗 invites a decision; 我来订票吧 offers to take responsibility. Compare 갈까요? and 예매할게요.": "“一起去好吗？”是在征求意见，“我来订票吧”是自己揽下这件事。分别对照 갈까요? 和 예매할게요。",
+  "行きましょうか invites a response, like 같이 갈까요? Follow your suggestion with a separate promise using 할게요.": "行きましょうか 和 같이 갈까요? 都在等对方表态。提议之后，再用 할게요 说自己愿意做什么。",
+  "Volunteer to book the tickets yourself.": "主动提出由你来订票。",
+  "제가 and 할게요 put the commitment on you. To describe a friend’s plan, use 예매할 거예요.": "제가 和 할게요 表示这件事由你来做。说朋友的打算，可以用 예매할 거예요。",
+  "Invite a friend out and take responsibility for one part of the plan.": "邀请朋友出门，再主动承担其中一项安排。"
+})

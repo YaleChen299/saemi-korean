@@ -19,9 +19,10 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A morning at the desk",
       blocks: [
+        {"type": "bridge", "text": "You can greet a classmate. When they ask about your morning, how will you turn 마시다 and 읽다 into a reply?"},
         {type: "text", text: "Listen to the morning conversation. What two things does B do? Find the verb at the end of each answer and repeat it with 요."},
         {"type": "exchange", "rows": [["A", "아침에 뭐 해요?", "What do you do in the morning?"], ["B", "커피를 마셔요. 책도 읽어요.", "I drink coffee. I read books too."], ["A", "저도 책을 읽어요.", "I read books too."]]},
-        {"type": "breakdown", "line": "아침에 뭐 해요?", "parts": ["아침 + 에 · in the morning", "뭐 · what", "하 + 여요 → 해요 · do, politely"]},
+        {"type": "breakdown", "chunks": [["Time", 1], ["Question word", 1], ["Predicate", 1]], "line": "아침에 뭐 해요?", "parts": ["아침 + 에 · in the morning", "뭐 · what", "하 + 여요 → 해요 · do, politely"]},
         {"type": "tip", "title": "In conversation", "text": "Use 해요체 in everyday polite conversation. 바빠요 already describes a state and needs no extra verb for “am.”"}
       ]
     },
@@ -30,7 +31,8 @@ window.HARU_LESSONS.push({
       title: "Choose the ending",
       blocks: [
         {"type": "text", "text": "Drop the dictionary ending 다. In 읽다, the stem is 읽. Look inside its last block for the vowel. With ㅏ or ㅗ, use 아요. With most other vowels, use 어요. Learn 하다 → 해요 as a unit."},
-        {"type": "examples", "rows": [["앉아요.", "Sit down. / I sit."], ["먹어요.", "I eat."], ["책을 읽어요.", "I read a book."], ["공부해요.", "I study."]]}
+        {"type": "examples", "rows": [["앉아요.", "Sit down. / I sit."], ["먹어요.", "I eat."], ["책을 읽어요.", "I read a book."], ["공부해요.", "I study."]]},
+        {"type": "repair", "ask": "Turn 마시다 into a polite reply about coffee.", "answer": "커피를 마셔요.", "why": "Remove 다 first. 시 and 어 combine to give 셔."}
       ]
     },
     {
@@ -42,7 +44,9 @@ window.HARU_LESSONS.push({
           text: "After a vowel the sounds can merge. 가 + 아요 gives 가요. 오 + 아요 gives 와요. In 읽어요, a consonant keeps the vowels apart. A final ㅡ often drops. Look back to choose 아 or 어. With no earlier vowel, use 어. Save 르 for Unit 04."
         },
         {"type": "examples", "rows": [["영화를 봐요.", "I watch a movie."], ["커피를 마셔요.", "I drink coffee."], ["써요.", "I write."], ["바빠요.", "I’m busy."], ["예뻐요.", "It’s pretty."]]},
-        {"type": "note", "title": "Word origins", "text": "工夫 means study in Korean. Add 하다 to make 공부하다. Japanese 工夫 often refers to ingenuity, so use the Korean context."}
+        {"type": "note", "title": "Word origins", "text": "工夫 means study in Korean. Add 하다 to make 공부하다. Japanese 工夫 often refers to ingenuity, so use the Korean context."},
+        {"type": "soundFocus", "words": ["읽다", "읽어요"]},
+        {"type": "contrast", "chinese": "In 我喝咖啡 the drink comes last. In 커피를 마셔요, name the drink before the action.", "japanese": "Japanese 飲みます and Korean 마셔요 can both address a new classmate politely. For the Korean ending, look at the stem vowel."}
       ]
     },
     {
@@ -76,6 +80,7 @@ window.HARU_LESSONS.push({
             {"clip": "아침에 뭐 해요?", "ask": "What information should your reply give?", "options": ["Your name.", "What time it is.", "Something you do in the morning."], "answer": 2, "why": "아침에 sets the time. 뭐 해요 asks what you do."}
           ]
         },
+        {"type": "frame", "line": "아침에 ___을/를 마셔요.", "prompt": "Name your own drink. Ask your partner the same thing, then add one other morning activity."},
         {
           type: "task",
           followUp: "Change one morning activity. Ask your question again using the new verb.",
@@ -83,7 +88,8 @@ window.HARU_LESSONS.push({
           answer: "아침에 커피를 마셔요. 책도 읽어요. 커피를 마셔요?",
           meaning: "I drink coffee and read books in the morning. Do you drink coffee?",
           criteria: ["Did both statements end politely and did the last line sound like a question?"]
-        }
+        },
+        {"type": "bridge", "text": "Keep your morning verbs. Next, use particles to show who does each action.", "next": true}
       ]
     }
   ],

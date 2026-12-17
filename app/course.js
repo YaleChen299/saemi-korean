@@ -32,11 +32,11 @@ function courseIndex(){
 function courseBlock(b,i,v){
   const show=(label,inside)=>'<details><summary>'+escapeHTML(label)+icon("down",16)+'</summary>'+inside+'</details>'
   switch(b.type){
-    case "exchange":return sceneStrip()+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map(([who,k,en],rowIndex)=>
+    case "exchange":return sceneStrip()+registerControl(b)+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map(([who,k,en],rowIndex)=>
       '<div class="dialogue"><b>'+who+'</b><div><div class="korean">'+prose(k)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")
     case "breakdown":{
       const exchange=lesson.sections.flatMap(s=>s.blocks).filter(block=>block.type==="exchange").flatMap(block=>block.rows).find(([,ko])=>ko===b.line)
-      return '<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
+      return chunkReader(b)+'<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
       '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'+sentence(b.line)+sentenceMeaning(b.line,exchange?.[2],"breakdown-"+i,lesson,!!exchange)+guide(b.line)
     }
     case "rules":return soundGuide()

@@ -171,3 +171,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "Polite introductions with 이에요 and 예요": "이에요和예요的有礼貌的介绍",
   "Standard pronunciation, rule 13": "标准发音，规则13"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["hangul"], {
+  "Read 하루 one square at a time. You’ll use the same skill to tell a classmate your name.": "把 하루 拆成两个方块来读。等会儿介绍自己时，也用这个办法读名字。",
+  "You can introduce yourself. Next, tell your classmate what you do in the morning.": "能介绍自己以后，再试着告诉同学你早上做什么。",
+  "雨 in 우산 (雨傘) and 牛 in 우유 (牛乳) both read 우. What each word means depends on the character.": "우산（雨傘）和 우유（牛乳）都有 우，但一个是“雨”，一个是“牛”。认词时要看它对应哪个汉字。",
+  "Think of です when introducing yourself. The last sound of your Korean name determines whether to use 이에요 or 예요.": "日语介绍自己时可以用 です。换成韩语，要先看名字最后有没有收音，再选 이에요 或 예요。",
+  "Introduce Minjun. Which ending follows 준?": "介绍民俊时，준 后面接哪个词尾？",
+  "준 ends in ㄴ. Compare 유나예요, where 나 ends in a vowel.": "준 有收音 ㄴ，所以接 이에요；유나 的 나 以元音结尾，接 예요。",
+  "Say your name, then introduce someone whose name ends differently.": "先介绍自己，再选一个末尾发音不同的名字，替对方做自我介绍。"
+})

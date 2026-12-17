@@ -74,3 +74,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "먹어 means “eat” here. Compare 먹어 봤어요 (“tried eating”).": "먹어 是 먹다（吃）的活用形式。먹어 봤어요 指“尝过了”。",
   "경험 · pronunciation, origin and usage": "경험 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["experience"], {
+  "A hiking photo can start two different conversations: what happened on that trip, and whether you’ve ever tried hiking.": "一张登山照可以引出两个不同的话题：那次旅行发生了什么，以及你以前有没有登过山。",
+  "You’ve heard these endings in conversation. Next, predict what happens where their sounds meet.": "你已经在对话里听过这些词尾。下一课预测两个音相遇时会怎样读。",
+  "试试看 invites an attempt. 以前试过 asks about experience. Compare 해 보세요 and 해 본 적이 있어요? in those two situations.": "“试试看”是在鼓励对方尝试，“以前试过吗？”是在问经历。分别用 해 보세요 和 해 본 적이 있어요?。",
+  "Compare やってみる with 해 보다 and したことがある with 한 적이 있다. One invites a try; the other describes an experience.": "やってみる 可以对照 해 보다，したことがある 对照 한 적이 있다。一个说尝试，一个说经历。",
+  "Ask about someone’s hiking experience without naming a particular trip.": "不指定哪一次旅行，问对方以前有没有登过山。",
+  "본 적이 있어요 asks whether the experience has occurred at least once.": "본 적이 있어요 问的是过去有没有过这种经历。",
+  "Describe one experience, then name something new you want to try.": "先说一种亲身经历，再说一件还想尝试的事。"
+})

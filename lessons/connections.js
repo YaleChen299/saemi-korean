@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A rainy study day",
       blocks: [
+        {"type": "bridge", "text": "Two events can happen in order, or one can explain the other. Choose the link before joining the sentences."},
         {type: "text", text: "Why did the speaker miss yesterday’s outing? What makes today different? Listen for the reason before each main verb."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "오늘은 시간이 있으니까 같이 가요.", "I have time today, so let’s go together."]
           ]
         },
-        {"type": "breakdown", "line": "일이 많아서 못 갔어요.", "parts": ["일 + 이 · work, subject", "많 + 아서 · because there was a lot", "못 · could not", "가 + 았어요 · went"]},
+        {"type": "breakdown", "chunks": [["Reason", 2], ["Result", 2]], "line": "일이 많아서 못 갔어요.", "parts": ["일 + 이 · work, subject", "많 + 아서 · because there was a lot", "못 · could not", "가 + 았어요 · went"]},
         {"type": "tip", "title": "In conversation", "text": "The person waiting asks why you didn’t come. You can reply that you couldn’t go. The viewpoint changes."}
       ]
     },
@@ -41,7 +42,8 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Attach 고 to a stem to link events. In this example only the final predicate marks past time. With 지만 you lead the listener to expect a contrast. Try switching the link and notice how the same facts feel different."
         },
-        {"type": "examples", "rows": [["커피를 마시고 책을 읽었어요.", "I drank coffee and read a book."], ["비싸지만 맛있어요.", "It’s expensive but delicious."], ["싸지만 멀어요.", "It’s cheap but far away."]]}
+        {"type": "examples", "rows": [["커피를 마시고 책을 읽었어요.", "I drank coffee and read a book."], ["비싸지만 맛있어요.", "It’s expensive but delicious."], ["싸지만 멀어요.", "It’s cheap but far away."]]},
+        {"type": "repair", "ask": "Give a reason and then suggest going together.", "answer": "시간이 있으니까 같이 가요.", "why": "Here 같이 가요 is an invitation. Use 있으니까 to lead into it."}
       ]
     },
     {
@@ -53,7 +55,9 @@ window.HARU_LESSONS.push({
           text: "Reuse the vowel choices from Unit 01 before 서. 가서 can set up the location for the next action. 피곤해서 gives a cause. To give a reason for a suggestion or instruction, try 니까 after a vowel or 으니까 after most consonants."
         },
         {"type": "examples", "rows": [["카페에 가서 공부해요.", "I go to the café and study there."], ["피곤해서 쉬어요.", "I rest because I’m tired."], ["비가 오니까 우산을 가져가세요.", "It’s raining, so take an umbrella."]]},
-        {"type": "note", "title": "Word origins", "text": "피곤하다 combines 疲困 “fatigue” with 하다. Replace 하다 with 해서 to give tiredness as a reason."}
+        {"type": "note", "title": "Word origins", "text": "피곤하다 combines 疲困 “fatigue” with 하다. Replace 하다 with 해서 to give tiredness as a reason."},
+        {"type": "soundFocus", "words": ["많아서"]},
+        {"type": "contrast", "chinese": "因为……所以…… marks a reason in Chinese. In Korean the connector sits at the end of the reason clause.", "japanese": "Compare 忙しくて行けなかった with 바빠서 못 갔어요. Hear the past ending on the final Korean verb."}
       ]
     },
     {
@@ -86,6 +90,7 @@ window.HARU_LESSONS.push({
             {"clip": "오늘은 시간이 있으니까 같이 공부해요.", "ask": "What is the speaker proposing?", "options": ["Study together today.", "Explain why yesterday was busy.", "Study alone tomorrow."], "answer": 0, "why": "시간이 있으니까 gives a reason for the invitation. 같이 공부해요 is what the speaker wants to do together."}
           ]
         },
+        {"type": "frame", "line": "어제 ___아서/어서 못 갔어요. 오늘은 ___니까 같이 가요.", "prompt": "Explain yesterday’s absence and give a reason for a new invitation today."},
         {
           type: "task",
           followUp: "You now have little time. Change the final suggestion and its reason so they fit the new situation.",
@@ -93,7 +98,8 @@ window.HARU_LESSONS.push({
           answer: "비가 와서 카페에 갔어요. 비싸지만 조용해요. 시간이 있으니까 같이 공부해요.",
           meaning: "I went to the café because it rained. It’s expensive but quiet. Since we have time, let’s study together.",
           criteria: ["Which ending supplies a reason for a past action and which supports a proposal?"]
-        }
+        },
+        {"type": "bridge", "text": "You can join a reason to an action. Next, say what is allowed if a condition holds.", "next": true}
       ]
     }
   ],

@@ -67,3 +67,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "옆에 means “next to” here. Compare 입장료 (“admission”).": "옆에 表示“在旁边”，说的是位置。입장료 是“入场费”，说的是费用。",
   "입장료 · pronunciation, origin and usage": "입장료 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["day-out"], {
+  "The tickets you planned to buy are gone. Use what you know to keep the outing possible for both people and stay within budget.": "原计划买的票卖完了。怎样改行程，既让两个人都能参加，又不超预算？",
+  "Return to a word family from your outing and use a different member in a new sentence. Save the words you want to recall tomorrow.": "回顾今天行程中碰到的一个词族，换一个同族词造句。把明天还想复习的词收藏起来。",
+  "Use the characters in 전시회 (展示會) and 예산 (豫算) to read the plan. When you speak, attach Korean particles to the venue and cost.": "先从 전시회（展示會）和 예산（豫算）认出行程内容，再用韩语的助词和数词把地点、费用说清楚。",
+  "行きたい展示会 and 가고 싶은 전시회 both identify a show through a wish. Add the sold-out news as the main statement.": "行きたい展示会 和 가고 싶은 전시회 都能说明是哪场想去的展览。然后再用主句说票已经卖完了。",
+  "The first show sold out. Suggest an alternative and let your partner decide.": "第一场票已售罄。换一个选择，征求同伴意见。",
+  "갈까요 invites a decision. After your partner agrees, offer to book with 예매할게요.": "갈까요 是在征求意见。等对方同意后，再用 예매할게요 主动揽下订票的事。",
+  "Act out six turns: a setback, an alternative, a comparison, a promise, an order and a total. Give the professor one formal update.": "演一段六轮对话：遇到变故、提议备选方案、比较、承诺、点单、结账。最后再正式通知教授一句。"
+})

@@ -78,3 +78,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "가까워요 means “is close” here. Compare 가까운 (“nearby”).": "가까워요 表示“离得近”。修饰名词时用 가까운，如 가까운 가게（附近的店）。",
   "가깝다 · pronunciation, origin and usage": "가깝다 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["choices"], {
+  "A friend asks which of two cafés is quieter. Make the comparison clear even if you mention the louder café first.": "朋友想知道两家咖啡店哪家更安静。即使先提吵的那家，也要让对方听懂你推荐谁。",
+  "You’ve compared places you could go. Next, ask whether your partner has tried one already.": "比较了可以去的地方，下一课问问同伴以前有没有去过。",
+  "In A 比 B 安静, 比 comes before B. Korean puts 보다 after B: A가 B보다 조용해요.": "“A 比 B 安静”的“比”放在 B 前面，韩语的 보다 却接在 B 后面：A가 B보다 조용해요。",
+  "Japanese より follows the comparison standard too. Locate より or 보다 before deciding which café wins.": "日语 より 也跟在参照对象后面。先找到 より 或 보다，再判断哪家更符合要求。",
+  "Namu is quieter. Put 보다 on the comparison café.": "木咖啡更安静。把 보다 放在用来作比较的那家店后面。",
+  "별 카페 is the reference point. Moving 보다 to 나무 카페 would change the comparison.": "별 카페 是比较的参照。把 보다 移到 나무 카페 后面，比较关系就变了。",
+  "Compare two places you know. Then change the criterion from price to distance or noise.": "比较两个你熟悉的地方。先比价格，再改比距离或安静程度。"
+})

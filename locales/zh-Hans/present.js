@@ -91,3 +91,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "표준 발음법 · Standard pronunciation rules, Part 2": "표준 발음법 · 标准发音规则，第2编.",
   "Polite verbs and vowel changes": "口头动词和元音变化"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["present"], {
+  "You can greet a classmate. When they ask about your morning, how will you turn 마시다 and 읽다 into a reply?": "同学问你早上做什么。你认识 마시다 和 읽다，怎样把它们用在回答里？",
+  "Keep your morning verbs. Next, use particles to show who does each action.": "记住刚才说早晨活动用到的动词。下一课加上助词，说明是谁在做这些事。",
+  "In 我喝咖啡 the drink comes last. In 커피를 마셔요, name the drink before the action.": "汉语说“我喝咖啡”。韩语先说喝的东西，再说动作：커피를 마셔요。",
+  "Japanese 飲みます and Korean 마셔요 can both address a new classmate politely. For the Korean ending, look at the stem vowel.": "对刚认识的同学说话，可以用日语 飲みます 或韩语 마셔요。选韩语词尾时要看词干元音。",
+  "Turn 마시다 into a polite reply about coffee.": "用 마시다 回答你喝什么。",
+  "Remove 다 first. 시 and 어 combine to give 셔.": "先去掉 다。시 和 어 合起来成为 셔。",
+  "Name your own drink. Ask your partner the same thing, then add one other morning activity.": "说说你早上喝什么，再问对方。最后补充一件你早上做的事。"
+})

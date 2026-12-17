@@ -77,3 +77,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "학생 · pronunciation, origin and usage": "학생 的读音、词源和用法",
   "Expressing possession": "表示拥有"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["identity"], {
+  "A bag has been found. First identify its owner, then check what is inside.": "有人捡到一个包。先确认是谁的，再问里面有什么。",
+  "You can deny an identity. Next, explain a choice or an obstacle.": "你已经会说“我不是……”。下一课说说为什么没做成某件事。",
+  "是 and 有 ask different questions. 학생이에요 identifies someone. 학생증이 있어요 says they have a student ID.": "“是”和“有”问的是两回事。학생이에요 说明身份；학생증이 있어요 表示有学生证。",
+  "これ、誰のですか and 이거 누구 거예요? both ask who owns something. Reply with 제 거예요.": "これ、誰のですか 和 이거 누구 거예요? 都是在问东西是谁的。回答“我的”可以说 제 거예요。",
+  "Deny being a student. What follows 학생?": "说“我不是学生”。학생 后面接什么？",
+  "In this full form 학생 takes 이 before 아니에요. Use 없어요 when something is missing.": "这个完整句式在 학생 后接 이，再说 아니에요。要说“没有某件东西”，用 없어요。",
+  "Identify an object you own, then say what is inside your bag.": "说出一样属于你的东西，再说包里装着什么。"
+})

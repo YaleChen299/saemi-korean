@@ -19,9 +19,10 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Inside the study planner",
       blocks: [
+        {"type": "bridge", "text": "Yesterday’s entry, the work on your desk and tomorrow’s plan can all use 읽다. Listen for what changes at the end."},
         {type: "text", text: "Find two actions in the conversation: what did B finish yesterday, and what is B doing now? Check the time words first, then look at the verb endings."},
         {"type": "exchange", "rows": [["A", "어제 뭐 했어요?", "What did you do yesterday?"], ["B", "논문을 읽었어요.", "I read a paper."], ["A", "지금은요?", "And now?"], ["B", "지금은 요약을 쓰고 있어요.", "I’m writing a summary now."]]},
-        {"type": "breakdown", "line": "지금은 요약을 쓰고 있어요.", "parts": ["지금 + 은 · as for now", "요약 + 을 · summary, object", "쓰 + 고 · write, linking to 있어요", "있어요 · marks an ongoing action"]},
+        {"type": "breakdown", "chunks": [["Time", 1], ["Object", 1], ["Action in progress", 2]], "line": "지금은 요약을 쓰고 있어요.", "parts": ["지금 + 은 · as for now", "요약 + 을 · summary, object", "쓰 + 고 · write, linking to 있어요", "있어요 · marks an ongoing action"]},
         {"type": "tip", "title": "In conversation", "text": "내일 만나요 can confirm an appointment on tomorrow’s calendar. 내일 만날 거예요 makes the plan explicit."}
       ]
     },
@@ -33,7 +34,8 @@ window.HARU_LESSONS.push({
         {
           type: "examples",
           rows: [["어제 책을 읽었어요.", "I read a book yesterday."], ["학교에 갔어요.", "I went to school."], ["친구가 왔어요.", "A friend came."], ["영화를 봤어요.", "I saw a film."], ["어제 공부했어요.", "I studied yesterday."]]
-        }
+        },
+        {"type": "repair", "ask": "Write tomorrow’s reading plan. Where is the space before 거예요?", "answer": "내일 책을 읽을 거예요.", "why": "읽을 describes the intended action. Leave a space before 거예요."}
       ]
     },
     {
@@ -48,7 +50,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["매일 읽어요.", "I read every day."], ["지금 읽고 있어요.", "I’m reading now."], ["내일 먹을 거예요.", "I’ll eat it tomorrow."], ["내일 만나요.", "See you tomorrow."], ["내일 만날 거예요.", "We’re going to meet tomorrow."]]
         },
-        {"type": "note", "title": "Word origins", "text": "每日 combines 每 “every” with 日 “day.” The same 日 appears in 來日, literally the coming day."}
+        {"type": "note", "title": "Word origins", "text": "每日 combines 每 “every” with 日 “day.” The same 日 appears in 來日, literally the coming day."},
+        {"type": "soundFocus", "words": ["읽었어요"]},
+        {"type": "contrast", "chinese": "In 昨天看书了, 昨天 locates the event. In a Korean diary entry, use 어제 and mark the completed action with 읽었어요.", "japanese": "For 読んでいます, try 읽고 있어요. Compare 앉아 있어요 for someone who is already seated."}
       ]
     },
     {
@@ -82,6 +86,7 @@ window.HARU_LESSONS.push({
             {"clip": "내일 영화를 볼 거예요.", "ask": "What is the speaker planning?", "options": ["Watch a film today.", "Watch a film tomorrow.", "Read a book tomorrow."], "answer": 1, "why": "내일 means tomorrow; 영화를 볼 거예요 gives the plan to see a film."}
           ]
         },
+        {"type": "frame", "line": "어제는 ___. 지금은 ___. 내일은 ___.", "prompt": "Use one real activity in three time frames. Let your endings tell the listener which is which."},
         {
           type: "task",
           followUp: "Pick a different action and describe it once as a habit and once as a plan.",
@@ -89,7 +94,8 @@ window.HARU_LESSONS.push({
           answer: "어제 책을 읽었어요. 지금 책을 읽고 있어요. 내일도 읽을 거예요.",
           meaning: "I read yesterday, I’m reading now and I’ll read tomorrow too.",
           criteria: ["Did you keep the same action and change its time frame?"]
-        }
+        },
+        {"type": "bridge", "text": "You’ve changed endings to tell time. Next, see what happens to the stem before an ending.", "next": true}
       ]
     }
   ],

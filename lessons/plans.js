@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Outside the cinema",
       blocks: [
+        {"type": "bridge", "text": "Buying a ticket can be a suggestion, a plan or a promise. Listen for who gets to decide."},
         {type: "text", text: "Who suggests the film, who suggests a time, and who takes responsibility for the tickets? Listen for the ending on the last line."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "좋아요. 제가 예매할게요.", "Sounds good. I’ll book the tickets."]
           ]
         },
-        {"type": "breakdown", "line": "제가 예매할게요.", "parts": ["저 + 가 → 제가 · I, the volunteer", "예매하 + ㄹ게요 · I’ll book the tickets"]},
+        {"type": "breakdown", "chunks": [["Volunteer", 1], ["Promise", 1]], "line": "제가 예매할게요.", "parts": ["저 + 가 → 제가 · I, the volunteer", "예매하 + ㄹ게요 · I’ll book the tickets"]},
         {"type": "tip", "title": "In conversation", "text": "With a new acquaintance, a proposal such as 같이 갈까요? often gives more room to respond than asking directly what the other person wants."}
       ]
     },
@@ -38,7 +39,8 @@ window.HARU_LESSONS.push({
       title: "A plan or a question?",
       blocks: [
         {"type": "text", "text": "Use ㄹ or 을 거예요 for a plan or prediction. A question ending in ㄹ까요 or 을까요 can invite a joint decision. With the weather it asks for a judgment. Let the context tell you which."},
-        {"type": "examples", "rows": [["내일 갈 거예요.", "I plan to go tomorrow."], ["내일 비가 올 거예요.", "It’ll rain tomorrow."], ["같이 갈까요?", "Shall we go together?"], ["비가 올까요?", "Do you think it will rain?"]]}
+        {"type": "examples", "rows": [["내일 갈 거예요.", "I plan to go tomorrow."], ["내일 비가 올 거예요.", "It’ll rain tomorrow."], ["같이 갈까요?", "Shall we go together?"], ["비가 올까요?", "Do you think it will rain?"]]},
+        {"type": "repair", "ask": "Volunteer to book the tickets yourself.", "answer": "제가 표를 예매할게요.", "why": "제가 and 할게요 put the commitment on you. To describe a friend’s plan, use 예매할 거예요."}
       ]
     },
     {
@@ -50,7 +52,9 @@ window.HARU_LESSONS.push({
           text: "Ask a familiar peer about their preference with ㄹ래요 or 을래요. To volunteer in response to a need, use ㄹ게요 or 을게요. Promise something you can control. Use 예매 for advance ticket purchases and 예약 for a reservation."
         },
         {"type": "examples", "rows": [["뭐 먹을래요?", "What would you like to eat?"], ["저는 김밥을 먹을래요.", "I’d like gimbap."], ["제가 예약할게요.", "I’ll make the reservation."], ["제가 예매할게요.", "I’ll buy the tickets in advance."]]},
-        {"type": "note", "title": "Word origins", "text": "예매 (豫買) combines “in advance” and “buy.” Compare 예약 (豫約), arranging something in advance."}
+        {"type": "note", "title": "Word origins", "text": "예매 (豫買) combines “in advance” and “buy.” Compare 예약 (豫約), arranging something in advance."},
+        {"type": "soundFocus", "words": ["갈게요"]},
+        {"type": "contrast", "chinese": "一起去好吗 invites a decision; 我来订票吧 offers to take responsibility. Compare 갈까요? and 예매할게요.", "japanese": "行きましょうか invites a response, like 같이 갈까요? Follow your suggestion with a separate promise using 할게요."}
       ]
     },
     {
@@ -83,6 +87,7 @@ window.HARU_LESSONS.push({
             {"clip": "세 시는 어려워요. 네 시에 만날까요?", "ask": "What reply would accept the suggested time?", "options": ["“See you at four.”", "“See you at three.”", "“Let’s decide on a place.”"], "answer": 0, "why": "Three is difficult for the speaker. The suggestion ends with 네 시에 만날까요?"}
           ]
         },
+        {"type": "frame", "line": "___에 갈까요? 제가 ___할게요.", "prompt": "Invite a friend out and take responsibility for one part of the plan."},
         {
           type: "task",
           followUp: "Your friend has already bought the tickets. Suggest a meeting place and offer to do something else.",
@@ -90,7 +95,8 @@ window.HARU_LESSONS.push({
           answer: "같이 영화 볼까요? 네, 네 시는 어때요? 좋아요. 제가 예매할게요.",
           meaning: "Shall we see a film together? Sure, how about four? Sounds good. I’ll get the tickets.",
           criteria: ["Did the listener have a chance to choose before someone made a commitment?"]
-        }
+        },
+        {"type": "bridge", "text": "You’ve made a promise. Next, connect it to the reason behind it.", "next": true}
       ]
     }
   ],

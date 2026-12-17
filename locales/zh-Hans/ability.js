@@ -75,3 +75,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "연습 · pronunciation, origin and usage": "연습 的读音、词源和用法",
   "Expressing wishes": "表示希望"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["ability"], {
+  "You know how to swim but can’t go today. Distinguish your skill, your wish and the obstacle in your schedule.": "你会游泳，可今天去不了。把自己的本领、愿望和今天的阻碍分别说清楚。",
+  "Turn your wish into an invitation. Decide together who will arrange it.": "把愿望变成邀请，再商量谁来安排。",
+  "会游泳 and 今天能去 are different kinds of 能. Add context when using 수 있어요 for skill or opportunity.": "“会游泳”和“今天能去”是两种不同的“能”。用 수 있어요 时，用上下文说明是本领还是条件允许。",
+  "Compare 泳ぎたい with 수영하고 싶어요. When reporting a wish someone shows, compare たがっている with 싶어 해요.": "泳ぎたい 可以对照 수영하고 싶어요。说别人表现出的愿望，可以比较 たがっている 和 싶어 해요。",
+  "Describe the wish your friend has shown you.": "朋友表现出想学游泳的意愿。怎样向别人转述？",
+  "For your own wish, say 배우고 싶어요. Here you are reporting your friend’s wish from the outside.": "自己的愿望说 배우고 싶어요。这里你是在描述朋友表现出来的意愿。",
+  "Name a hobby you want to learn, one you already do, and whether you can go today.": "各说一种想学的和已经会的爱好，再说今天去不去得了。"
+})

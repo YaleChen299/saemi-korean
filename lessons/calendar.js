@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Friday’s timetable",
       blocks: [
+        {"type": "bridge", "text": "Read one timetable twice: tell a friend when class starts, then tell them how long it lasts."},
         {type: "text", text: "You want to attend this class. Listen for when it starts and ends. How much time would you need to keep free that afternoon?"},
         {
           type: "exchange",
           rows: [["A", "수업이 몇 시에 시작해요?", "What time does class start?"], ["B", "오후 두 시 반에 시작해요.", "It starts at 2:30 p.m."], ["A", "몇 시에 끝나요?", "When does it finish?"], ["B", "네 시에 끝나요.", "It finishes at four."]]
         },
-        {"type": "breakdown", "line": "오후 두 시 반에 시작해요.", "parts": ["오후 · in the afternoon", "두 · two", "시 · o’clock", "반 + 에 · at half past", "시작 + 해요 · starts"]},
+        {"type": "breakdown", "chunks": [["Time", 4], ["Predicate", 1]], "line": "오후 두 시 반에 시작해요.", "parts": ["오후 · in the afternoon", "두 · two", "시 · o’clock", "반 + 에 · at half past", "시작 + 해요 · starts"]},
         {"type": "tip", "title": "In conversation", "text": "“Next Friday” can be ambiguous. Confirm a date as well as a time of day."}
       ]
     },
@@ -33,7 +34,8 @@ window.HARU_LESSONS.push({
       title: "Set the clock",
       blocks: [
         {"type": "text", "text": "Read year, month, then day. June and October are 유월 and 시월. Use native numbers for the hour, Sino-Korean for minutes. 반 adds half an hour. 오전 is before noon and 오후 is after noon."},
-        {"type": "examples", "rows": [["유월 오일.", "June 5."], ["시월 이일.", "October 2."], ["오후 세 시 이십 분.", "3:20 p.m."], ["두 분이 오세요.", "Two guests are coming."], ["이 분 걸려요.", "It takes two minutes."]]}
+        {"type": "examples", "rows": [["유월 오일.", "June 5."], ["시월 이일.", "October 2."], ["오후 세 시 이십 분.", "3:20 p.m."], ["두 분이 오세요.", "Two guests are coming."], ["이 분 걸려요.", "It takes two minutes."]]},
+        {"type": "repair", "ask": "Your class is tomorrow. Put 내일 into a natural invitation.", "answer": "내일 만나요.", "why": "Use 내일 directly. A clock time takes 에, as in 두 시에 만나요."}
       ]
     },
     {
@@ -42,7 +44,9 @@ window.HARU_LESSONS.push({
       blocks: [
         {"type": "text", "text": "세 시 is three o’clock. 세 시간 is three hours. Attach 에 to a specific time or weekday. 오늘 and 내일 normally stand alone. Use 부터 for the beginning and 까지 for the end."},
         {"type": "examples", "rows": [["월요일에 만나요.", "Let’s meet on Monday."], ["내일 만나요.", "See you tomorrow."], ["두 시부터 네 시까지예요.", "It’s from two to four."], ["두 시간이에요.", "It’s two hours."]]},
-        {"type": "note", "title": "Word origins", "text": "오전 (午前) and 오후 (午後) share 午 “noon.” 前 means before and 後 means after."}
+        {"type": "note", "title": "Word origins", "text": "오전 (午前) and 오후 (午後) share 午 “noon.” 前 means before and 後 means after."},
+        {"type": "soundFocus", "words": ["끝나요"]},
+        {"type": "contrast", "chinese": "两点三十分 maps to 두 시 삼십 분. Switch number systems between the hour and minutes.", "japanese": "から and まで can mark the ends of a class period. For these Korean times, use 부터 and 까지."}
       ]
     },
     {
@@ -63,6 +67,7 @@ window.HARU_LESSONS.push({
             {"clip": "금요일 오전 세 시가 아니라 오후 세 시예요.", "ask": "Which time should go in the calendar?", "options": ["Friday at 3 p.m.", "Friday at 3 a.m.", "Monday at 3 p.m."], "answer": 0, "why": "Listen to the correction: the day is Friday and the final time is 오후 세 시."}
           ]
         },
+        {"type": "frame", "line": "___요일 ___ 시부터 ___ 시까지 수업이 있어요.", "prompt": "Give a real time span. Have a friend ask you for the starting time alone."},
         {
           type: "task",
           followUp: "Move the meeting half an hour later but keep the finish time. Say the new start time and duration.",
@@ -70,7 +75,8 @@ window.HARU_LESSONS.push({
           answer: "금요일 오후 두 시 반에 만나요. 네 시까지예요. 한 시간 반이에요.",
           meaning: "Let’s meet at 2:30 p.m. on Friday. We’ll finish at four. It’s an hour and a half.",
           criteria: ["Did you specify a weekday, part of day, two clock times and the interval?"]
-        }
+        },
+        {"type": "bridge", "text": "You have a meeting time. Next, choose a place and explain the route.", "next": true}
       ]
     }
   ],

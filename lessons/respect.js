@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "In a professor’s office",
       blocks: [
+        {"type": "bridge", "text": "You’re speaking to a classmate about a professor. Then you make the same announcement to an audience. Which part of the verb changes each time?"},
         {type: "text", text: "Find out where the professor is and where Minji is. Listen for the two ways of saying someone is in a place."},
         {
           type: "exchange",
           rows: [["A", "교수님은 지금 어디에 계세요?", "Where is the professor now?"], ["B", "연구실에 계세요.", "In the office."], ["A", "민지 씨도 연구실에 있어요?", "Is Minji in the office too?"], ["B", "아니요, 도서관에 있어요.", "No, she’s in the library."]]
         },
-        {"type": "breakdown", "line": "연구실에 계세요.", "parts": ["연구실 + 에 · in the office", "계시 + 어요 · is there, respectfully"]},
+        {"type": "breakdown", "chunks": [["Location", 1], ["Honorific predicate", 1]], "line": "연구실에 계세요.", "parts": ["연구실 + 에 · in the office", "계시 + 어요 · is there, respectfully"]},
         {"type": "tip", "title": "In conversation", "text": "In a first meeting, a title such as 교수님 is useful when the relationship is clear."}
       ]
     },
@@ -45,7 +46,8 @@ window.HARU_LESSONS.push({
             ["선생님께서 읽으세요.", "The teacher is reading."],
             ["선생님께서 읽으십니다.", "The teacher is reading (formal)."]
           ]
-        }
+        },
+        {"type": "repair", "ask": "You are in the library. Choose a polite verb for your own location.", "answer": "저는 도서관에 있어요.", "why": "When the professor is there, say 교수님은 도서관에 계세요. The person whose location you describe has changed."}
       ]
     },
     {
@@ -57,7 +59,9 @@ window.HARU_LESSONS.push({
           text: "Use 계시다 for a respected person’s presence and 드시다 for their eating or drinking. Use 드리다 when you give to someone you honor. In context, 세요 can describe a respected person or politely ask someone to act."
         },
         {"type": "examples", "rows": [["교수님이 계세요.", "The professor is here."], ["선생님이 물을 드세요.", "The teacher drinks water."], ["물을 드세요.", "Please have some water."], ["교수님께 책을 드려요.", "I give the professor a book."]]},
-        {"type": "note", "title": "Word origins", "text": "교수님 combines 敎授 “professor” with the respectful suffix 님. Notice the same suffix on 선생님."}
+        {"type": "note", "title": "Word origins", "text": "교수님 combines 敎授 “professor” with the respectful suffix 님. Notice the same suffix on 선생님."},
+        {"type": "soundFocus", "words": ["갑니다"]},
+        {"type": "contrast", "chinese": "您 signals respect for the listener. In 교수님이 오세요, 시 also tells you whom the speaker is talking about.", "japanese": "Compare いらっしゃる with 계시다 for a respected person’s location. For your own location, use 있다."}
       ]
     },
     {
@@ -78,6 +82,7 @@ window.HARU_LESSONS.push({
             {"clip": "제가 선생님께 책을 드렸어요.", "ask": "Who received the book?", "options": ["The speaker.", "A classmate.", "The teacher."], "answer": 2, "why": "제가 identifies the giver; 선생님께 identifies the recipient. 드렸어요 shows respect for the recipient."}
           ]
         },
+        {"type": "frame", "line": "저는 ___에 있어요. 교수님은 ___에 계세요.", "prompt": "Give both locations to a friend, then make a formal announcement about the professor."},
         {
           type: "task",
           followUp: "Imagine you and the professor are leaving. Tell a friend who is going, then announce both departures formally.",
@@ -85,7 +90,8 @@ window.HARU_LESSONS.push({
           answer: "제가 왔어요. 선생님이 오셨어요. 제가 왔습니다. 선생님께서 오셨습니다.",
           meaning: "I arrived. The teacher arrived. The last two lines give the same news formally.",
           criteria: ["Did you use subject honorification only for the teacher and formal endings for both announcements?"]
-        }
+        },
+        {"type": "bridge", "text": "You can identify who’s acting and who’s listening. Next, say whose wish you’re describing.", "next": true}
       ]
     }
   ],

@@ -71,3 +71,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "한국어 · pronunciation, origin and usage": "한국어 的读音、词源和用法",
   "Why 읽는 sounds like 잉는": "为什么읽는听起来像잉는"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["relative-time"], {
+  "Three books sit on your shelf. Distinguish the one you finished, the one you’re reading and the one you’ll read next.": "书架上有三本书。分清哪本读完了、哪本正在读、哪本接下来要读。",
+  "You can identify two choices precisely. Next, explain which one suits you better.": "你已经能说清楚两个选项各是什么。下一课比较哪一个更合适。",
+  "昨天买的书 keeps 书 at the end. Korean also ends the phrase with 책 and marks the earlier purchase on 산.": "“昨天买的书”把“书”放在最后。韩语也是 어제 산 책，已经买过体现在 산 上。",
+  "Compare 昨日買った本 with 어제 산 책. The time of buying can differ from the time of the sentence’s main action.": "比较 昨日買った本 和 어제 산 책。买书是什么时候，和主句动作是什么时候，可以不一样。",
+  "Name a book you finished reading yesterday.": "指出昨天已经读过的那本书。",
+  "읽은 locates the reading before now. 지금 읽는 책 identifies the book in progress.": "읽은 表示已经读过。换成 지금 읽는 책，就是眼下正在读的那本。",
+  "Choose a past event to identify a book, then say what you will do with it tomorrow.": "先用过去的事说明是哪本书，再说你明天打算用它做什么。"
+})

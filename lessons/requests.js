@@ -19,12 +19,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the takeaway counter",
       blocks: [
+        {"type": "bridge", "text": "At a café you may want a thing or you may need the server to do something. Listen for what comes before 주세요."},
         {type: "text", text: "At this counter, the customer asks for the menu, orders food, and asks for takeaway. Find the Korean request for each step. Which two ask the server to do something?"},
         {
           type: "exchange",
           rows: [["A", "저기요, 메뉴 좀 보여 주세요.", "Excuse me, could I see the menu?"], ["B", "네, 여기 있어요.", "Sure, here you are."], ["A", "김밥 두 줄 주세요. 포장해 주세요.", "Two rolls of gimbap, please. Please pack them to go."]]
         },
-        {"type": "breakdown", "line": "김밥 두 줄 주세요.", "parts": ["김밥 · rice rolls", "두 · two", "줄 · roll counter", "주 + 세요 · please give me"]},
+        {"type": "breakdown", "chunks": [["Item", 1], ["Quantity", 2], ["Request", 1]], "line": "김밥 두 줄 주세요.", "parts": ["김밥 · rice rolls", "두 · two", "줄 · roll counter", "주 + 세요 · please give me"]},
         {"type": "tip", "title": "In conversation", "text": "저기요 can attract attention politely in a café."}
       ]
     },
@@ -36,7 +37,8 @@ window.HARU_LESSONS.push({
         {
           type: "examples",
           rows: [["물 주세요.", "Water, please."], ["물 한 잔 주세요.", "One glass of water, please."], ["열어 주세요.", "Please open it."], ["메뉴를 보여 주세요.", "Please show me the menu."], ["설명해 주세요.", "Please explain it."]]
-        }
+        },
+        {"type": "repair", "ask": "Ask the server to show you the menu.", "answer": "메뉴 좀 보여 주세요.", "why": "메뉴 주세요 asks for the menu. 보여 주세요 names the action you want."}
       ]
     },
     {
@@ -45,7 +47,9 @@ window.HARU_LESSONS.push({
       blocks: [
         {"type": "text", "text": "A recipient can take 한테 or 에게. Compare a destination marked with 에. Start a request with 저기요 to catch someone’s attention. Use 좀 to soften the request and close with 감사합니다."},
         {"type": "examples", "rows": [["친구한테 사진을 보내요.", "I send a photo to a friend."], ["친구에게 보내요.", "I send it to a friend."], ["학교에 가요.", "I go to school."], ["포장해 주세요.", "Please pack it to go."]]},
-        {"type": "note", "title": "Word origins", "text": "김 is a sheet of seaweed and 밥 is cooked rice. Together 김밥 names the dish. 줄 counts the long rolls."}
+        {"type": "note", "title": "Word origins", "text": "김 is a sheet of seaweed and 밥 is cooked rice. Together 김밥 names the dish. 줄 counts the long rolls."},
+        {"type": "soundFocus", "words": ["김밥"]},
+        {"type": "contrast", "chinese": "In 给我看一下菜单, 一下 softens the request. Try 좀 in 메뉴 좀 보여 주세요.", "japanese": "Compare 水をください and 見せてください with 물 주세요 and 보여 주세요. The second request needs a verb."}
       ]
     },
     {
@@ -66,6 +70,7 @@ window.HARU_LESSONS.push({
             {"clip": "메뉴 좀 보여 주세요.", "ask": "What would you hand the customer?", "options": ["The bill.", "The menu.", "A takeaway bag."], "answer": 1, "why": "메뉴 names the menu. 보여 주세요 asks the server to show it."}
           ]
         },
+        {"type": "frame", "line": "___ 한 잔 주세요. ___해 주세요.", "prompt": "Order a drink, then ask the server to do one more thing for you."},
         {
           type: "task",
           followUp: "Change the drink and its quantity. Give the whole order again as if the server had just arrived.",
@@ -73,7 +78,8 @@ window.HARU_LESSONS.push({
           answer: "김밥 두 줄하고 물 한 잔 주세요. 포장해 주세요. 감사합니다.",
           meaning: "Please give me two rolls of gimbap and a glass of water. To go, please. Thank you.",
           criteria: ["Did you choose different counters for the food and drink and end politely?"]
-        }
+        },
+        {"type": "bridge", "text": "You can order for yourself. Next, confirm the meeting details and order for everyone.", "next": true}
       ]
     }
   ],

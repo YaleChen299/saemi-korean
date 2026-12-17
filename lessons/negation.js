@@ -19,9 +19,10 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Two events, one evening",
       blocks: [
+        {"type": "bridge", "text": "Two people missed the same meeting. One stayed home by choice; the other had no time. Make the difference audible."},
         {type: "text", text: "Did B choose to miss the gathering, or was something in the way? Listen to the last two replies and identify the obstacle."},
         {"type": "exchange", "rows": [["A", "어제 모임에 갔어요?", "Did you go to the gathering yesterday?"], ["B", "아니요, 못 갔어요.", "No, I couldn’t go."], ["A", "왜요?", "Why?"], ["B", "시간이 없었어요.", "I didn’t have time."]]},
-        {"type": "breakdown", "line": "시간이 없었어요.", "parts": ["시간 + 이 · time, subject", "없 + 었어요 · there was none"]},
+        {"type": "breakdown", "chunks": [["Subject", 1], ["Past predicate", 1]], "line": "시간이 없었어요.", "parts": ["시간 + 이 · time, subject", "없 + 었어요 · there was none"]},
         {"type": "tip", "title": "In conversation", "text": "안 can simply report that an event did not happen."}
       ]
     },
@@ -33,7 +34,8 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Put 안 or 못 immediately before a simple verb. 안 denies that the action happens. 못 draws attention to a barrier. With an action like 공부하다, put the short negative between the noun and 해요. With a description like 피곤하다, keep it together and say 안 피곤해요."
         },
-        {"type": "examples", "rows": [["오늘 안 가요.", "I’m not going today."], ["오늘 못 가요.", "I can’t go today."], ["공부 안 해요.", "I don’t study."], ["공부 못 해요.", "I can’t study."]]}
+        {"type": "examples", "rows": [["오늘 안 가요.", "I’m not going today."], ["오늘 못 가요.", "I can’t go today."], ["공부 안 해요.", "I don’t study."], ["공부 못 해요.", "I can’t study."]]},
+        {"type": "repair", "ask": "Your bus left before you arrived. Explain why you couldn’t go.", "answer": "버스를 놓쳐서 못 갔어요.", "why": "못 makes the obstacle explicit. 안 갔어요 simply says you didn’t go."}
       ]
     },
     {
@@ -45,7 +47,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["가지 않아요.", "I don’t go."], ["가지 못해요.", "I can’t go."], ["가지 못했어요.", "I couldn’t go."], ["공부하지 않아요.", "I don’t study."], ["학생이 아니에요.", "I’m not a student."], ["시간이 없어요.", "I don’t have time."]]
         },
-        {"type": "note", "title": "Word origins", "text": "모임 comes from 모이다 “to gather.” The ending ㅁ turns an action into a noun, much as it does in 받침."}
+        {"type": "note", "title": "Word origins", "text": "모임 comes from 모이다 “to gather.” The ending ㅁ turns an action into a noun, much as it does in 받침."},
+        {"type": "soundFocus", "words": ["못 갔어요"]},
+        {"type": "contrast", "chinese": "Chinese 没去 reports an outcome; 没能去 adds the obstacle. Compare 안 갔어요 and 못 갔어요.", "japanese": "Compare 行かなかった and 行けなかった. In Korean, keep the past ending on 갔어요 and change 안 to 못."}
       ]
     },
     {
@@ -78,6 +82,7 @@ window.HARU_LESSONS.push({
             {"clip": "오늘은 안 가요. 내일 갈 거예요.", "ask": "Which day should you expect the speaker?", "options": ["Today only.", "Both days.", "Tomorrow only."], "answer": 2, "why": "안 가요 rules out today. 내일 introduces the new plan."}
           ]
         },
+        {"type": "frame", "line": "어제 ___ 안 했어요. ___ 때문에 못 갔어요.", "prompt": "Tell a classmate one choice and one obstacle. Answer their follow-up about yesterday."},
         {
           type: "task",
           followUp: "Change the reason and the day. Tell your friend why you cannot go and suggest another time.",
@@ -85,7 +90,8 @@ window.HARU_LESSONS.push({
           answer: "저는 학생이에요. 어제 도서관에 갈 계획이었어요. 시간이 없어서 못 갔어요. 내일 세 시에 갈 거예요.",
           meaning: "I’m a student. I planned to go to the library yesterday. I couldn’t go because I didn’t have time. I’ll go tomorrow at three. Learn 갈 계획이었어요 as “I planned to go.”",
           criteria: ["I gave my role with a polite ending.", "I marked the destination and topic.", "I distinguished yesterday from tomorrow.", "I explained why I couldn’t go."]
-        }
+        },
+        {"type": "bridge", "text": "You’ve explained why a plan fell through. Next, ask the questions that uncover the missing details.", "next": true}
       ]
     }
   ],

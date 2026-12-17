@@ -483,7 +483,7 @@ nav{gap:clamp(12px,2vw,28px)}
 .annotated-sentence{line-height:1.9}
 .meaning-word .inline-hanja{font-size:.85em;color:var(--muted)}
 .dialogue,.sample,.hear,.boundary,.rule-sample{display:flex;align-items:center;gap:14px;padding:15px 0}
-.dialogue[data-speaking]{background:var(--mint);box-shadow:inset 4px 0 var(--green)}
+.dialogue[data-speaking],.example[data-speaking]{background:var(--mint);box-shadow:inset 4px 0 var(--green)}
 .dialogue[data-speaking]>b{outline:2px solid var(--green)}
 .dialogue+.dialogue,.sample+.sample,.hear+.hear{border-top:1px solid var(--hair)}
 .dialogue>b{display:grid;place-items:center;align-self:flex-start;border-radius:50%;height:30px;min-width:30px;background:var(--mint);color:var(--green)}
@@ -657,3 +657,11 @@ nav{gap:clamp(12px,2vw,28px)}
 .stroke-guide path.past{opacity:.22}
 .stroke-guide text{font-size:10px;fill:var(--muted)}
 @media(prefers-reduced-motion:no-preference){.stroke-guide .ink{stroke-dasharray:1;animation:draw-letter .55s linear backwards}@keyframes draw-letter{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}
+
+.block.bridge{border-inline-start:3px solid var(--green);padding:.25rem 1rem;background:var(--mint);border-radius:6px}
+.block.repair,.block.soundFocus{padding:.75rem 1rem;border:1px solid var(--hair);border-radius:12px}
+.recording audio{max-width:100%}
+
+.role-chunks{display:flex;gap:6px;flex-wrap:wrap}
+.chunk{display:grid;gap:3px;padding:.45rem .65rem;border-radius:9px;background:var(--mint)}
+.chunk-1{background:var(--blue-wash)}.chunk-2{border:1px solid var(--hair)}

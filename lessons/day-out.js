@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Your two-person day pass",
       blocks: [
+        {"type": "bridge", "text": "The tickets you planned to buy are gone. Use what you know to keep the outing possible for both people and stay within budget."},
         {type: "text", text: "The friends lose their first choice of exhibition. Find their alternative and listen for who offers to book it."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "제가 표를 예매할게요.", "I’ll book the tickets."]
           ]
         },
-        {"type": "breakdown", "line": "제가 표를 예매할게요.", "parts": ["제가 · I, the volunteer", "표 + 를 · tickets, object", "예매하 + ㄹ게요 · I’ll book in advance"]},
+        {"type": "breakdown", "chunks": [["Volunteer", 1], ["Object", 1], ["Promise", 1]], "line": "제가 표를 예매할게요.", "parts": ["제가 · I, the volunteer", "표 + 를 · tickets, object", "예매하 + ㄹ게요 · I’ll book in advance"]},
         {"type": "tip", "title": "In conversation", "text": "Keep the plan friendly and the order polite. At the counter you can omit the subject when it’s clear who is ordering."}
       ]
     },
@@ -41,7 +42,8 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Two people share 18,000 won and prefer photography. A photo exhibition starts at two. A painting exhibition starts at three beside the library. Both last an hour. The café closes at five. Ask about photography inside, choose between a bus and walking, then offer to book."
         },
-        {"type": "examples", "rows": [["사진을 찍어도 돼요?", "May I take photos?"], ["역 앞에서 만날까요?", "Shall we meet outside the station?"], ["버스가 더 빨라요.", "The bus is faster."], ["제가 표를 예매할게요.", "I’ll book the tickets."]]}
+        {"type": "examples", "rows": [["사진을 찍어도 돼요?", "May I take photos?"], ["역 앞에서 만날까요?", "Shall we meet outside the station?"], ["버스가 더 빨라요.", "The bus is faster."], ["제가 표를 예매할게요.", "I’ll book the tickets."]]},
+        {"type": "repair", "ask": "The first show sold out. Suggest an alternative and let your partner decide.", "answer": "그럼 다른 전시회에 갈까요?", "why": "갈까요 invites a decision. After your partner agrees, offer to book with 예매할게요."}
       ]
     },
     {
@@ -56,7 +58,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["표가 매진됐어요.", "The tickets have sold out."], ["세 시에 갈까요?", "Shall we go at three?"], ["커피 두 잔 주세요.", "Two coffees, please."], ["사진은 안 찍어도 돼요.", "You don’t have to take pictures."]]
         },
-        {"type": "note", "title": "Word origins", "text": "입장료 (入場料) combines 入場 “entry” and 料 “fee.” A ticket 표 is what you receive after paying the fee."}
+        {"type": "note", "title": "Word origins", "text": "입장료 (入場料) combines 入場 “entry” and 料 “fee.” A ticket 표 is what you receive after paying the fee."},
+        {"type": "soundFocus", "words": ["예매할게요"]},
+        {"type": "contrast", "chinese": "Use the characters in 전시회 (展示會) and 예산 (豫算) to read the plan. When you speak, attach Korean particles to the venue and cost.", "japanese": "行きたい展示会 and 가고 싶은 전시회 both identify a show through a wish. Add the sold-out news as the main statement."}
       ]
     },
     {
@@ -80,6 +84,7 @@ window.HARU_LESSONS.push({
             {"clip": "두 시 반에 역 앞에서 만나요. 표는 제가 예매할게요.", "ask": "What does the listener need to do?", "options": ["Book the tickets and meet inside the gallery.", "Meet at the station at three.", "Meet outside the station at two thirty; the speaker will book."], "answer": 2, "why": "두 시 반에 역 앞에서 gives the meeting time and place. 제가 예매할게요 assigns the tickets to the speaker."}
           ]
         },
+        {"type": "frame", "line": "그럼 ___에 갈까요? 제가 ___할게요. 모두 ___ 원이에요.", "prompt": "Act out six turns: a setback, an alternative, a comparison, a promise, an order and a total. Give the professor one formal update."},
         {
           type: "task",
           followUp: "One friend now wants water instead of coffee. Confirm the new order in Korean and tell the server how many cups of each drink you need.",
@@ -93,7 +98,8 @@ window.HARU_LESSONS.push({
             "I can read the changed time and price clearly.",
             "I gave a reason and proposed an alternative."
           ]
-        }
+        },
+        {"type": "bridge", "text": "Return to a word family from your outing and use a different member in a new sentence. Save the words you want to recall tomorrow.", "next": true}
       ]
     }
   ],

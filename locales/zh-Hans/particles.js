@@ -185,3 +185,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "The origin of the word for bag": "包词的来源",
   "Two ways to express a preference": "两种表达偏好的方式"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["particles"], {
+  "Who sees whom? Follow the particles when the cat and dog change places in the sentence.": "谁看见了谁？猫和狗在句中换了位置，留意它们后面的助词。",
+  "You can mark who did what. Next, say when it happened.": "现在能说明谁做什么了。下一课说清楚事情是什么时候发生的。",
+  "In 猫看狗, swapping the nouns changes who sees whom. In Korean, first find the noun carrying 를 or 을.": "汉语的“猫看狗”一换词序，意思就变了。读韩语时，先找带 을 或 를 的名词，看看谁是宾语。",
+  "Japanese を often helps you spot the job of 을/를. Learn 커피를 좋아해요 as a whole phrase alongside コーヒーが好きです.": "日语 を 常能帮你理解 을/를，但“喜欢咖啡”要整句记：コーヒーが好きです，韩语说 커피를 좋아해요。",
+  "Say you study at the library. Which particle marks the place where you study?": "说“我在图书馆学习”。学习发生的地点后面接哪个助词？",
+  "Use 에서 for the activity site. Compare 도서관에 가요 for the destination.": "学习发生在图书馆，用 에서。要说“去图书馆”，目的地后接 에。",
+  "Choose a place and something you read there. Add a second object with 도.": "自选地点和读物，再用 도 补充另一种读物。"
+})

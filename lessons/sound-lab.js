@@ -20,12 +20,13 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A flower by the soup bowl",
       blocks: [
+        {"type": "bridge", "text": "The spelling 꽃 stays on the page. Predict what your ear will hear at a pause, before a particle and inside a compound."},
         {type: "text", text: "Listen to the conversation for two things: what the soup is like and what part of the flower catches the speaker’s eye. Then replay the words 국물 and 꽃잎 in context."},
         {
           type: "exchange",
           rows: [["A", "국물이 어때요?", "How’s the broth?"], ["B", "국물이 맛있어요.", "The broth is delicious."], ["A", "저 꽃이 보여요?", "Can you see that flower?"], ["B", "네, 꽃잎이 예뻐요.", "Yes, the petals are pretty."]]
         },
-        {"type": "breakdown", "line": "네, 꽃잎이 예뻐요.", "parts": ["네 · yes", "꽃 + 잎 + 이 · petal, subject", "예쁘 + 어요 · is pretty"]},
+        {"type": "breakdown", "chunks": [["Response", 1], ["Subject", 1], ["Predicate", 1]], "line": "네, 꽃잎이 예뻐요.", "parts": ["네 · yes", "꽃 + 잎 + 이 · petal, subject", "예쁘 + 어요 · is pretty"]},
         {type:"tip", title:"Listen for one difference", text:"In 꽃이 and 꽃잎이, the spelling starts with 꽃 both times. Listen for the difference between [꼬치] and [꼰니피]. What follows the flower in each word?"},
         {type:"text", text:"A sound that can distinguish words is an **음운 (音韻)**. When its environment changes what you hear, ask two questions. What happened to the sound? Which neighboring sound or word part explains it?"}
       ]
@@ -80,7 +81,8 @@ window.HARU_LESSONS.push({
             ["palatal","The resulting ㅌ becomes ㅊ before the suffix vowel ㅣ."]
           ]]
         ]},
-        {type:"note", title:"Word origins", text:"In 연음 (連音), 連 means connect and 音 means sound. In 비음화 (鼻音化), 鼻 means nose, 音 means sound and 化 means becoming. Compare 유음화 (流音化) and 구개음화 (口蓋音化). Look for 化 in Hanja & roots."}
+        {type:"note", title:"Word origins", text:"In 연음 (連音), 連 means connect and 音 means sound. In 비음화 (鼻音化), 鼻 means nose, 音 means sound and 化 means becoming. Compare 유음화 (流音化) and 구개음화 (口蓋音化). Look for 化 in Hanja & roots."},
+        {"type": "repair", "ask": "Compare the flower with its petal. Which word has the inserted nasal?", "answer": "꽃잎", "why": "꽃이 links into the particle 이. In 꽃잎, a different boundary leads to the reading [꼰닙]."}
       ]
     },
     {
@@ -97,7 +99,8 @@ window.HARU_LESSONS.push({
           ["갈 수 있어요.", "I can go. After the modifier ending ㄹ, the ㅅ in 수 becomes tense. The ㅆ in 있어요 links to 어."],
           ["옷이 작아요.", "The clothes are small. Before the particle 이, listen for the original ㅅ."],
           ["옷 안", "Inside the garment. Before the content word 안, the representative ㄷ sound links."]
-        ]}
+        ]},
+        {"type": "contrast", "chinese": "你好 shows how neighbours can affect pronunciation. For 국물, check the consonants touching at the boundary, rather than looking for a tone change.", "japanese": "A familiar word may sound different inside a compound in Japanese too. Predict each Korean example from its particular boundary and rule."}
       ]
     },
     {
@@ -119,7 +122,8 @@ window.HARU_LESSONS.push({
           ["꽃잎","Consider only the new ㄴ before 잎.","insert","The extra ㄴ appears at a compound boundary. It then triggers nasal assimilation."],
           ["닫히다","Focus on the first step, ㄷ and ㅎ becoming ㅌ.","air","Two sounds yield one aspirated consonant. Palatalization then changes ㅌ to ㅊ."],
           ["읽어요","Both consonants of ㄺ are still audible. What happens to ㄱ?","split","The ㄹ stays in the first syllable and the ㄱ begins the next one."]
-        ]}
+        ]},
+        {"type": "soundFocus", "words": ["꽃", "꽃이", "꽃잎"]}
       ]
     },
     {
@@ -155,6 +159,7 @@ window.HARU_LESSONS.push({
             {"clip": "국물이 뜨거워요.", "ask": "What is the speaker warning you about?", "options": ["The soup is cold.", "The broth is hot.", "The rice is hot."], "answer": 1, "why": "[궁물] is 국물, the liquid part of soup. 뜨거워요 tells you it is hot."}
           ]
         },
+        {"type": "frame", "line": "꽃 → 꽃이 → 꽃잎 → 꽃잎이", "prompt": "Predict each reading aloud. Explain one boundary, then check it against the guide."},
         {
           type: "task",
           followUp: "Use 꽃잎이 in a new sentence about a flower. Say the whole sentence, then explain which sound links to 이.",
@@ -162,7 +167,8 @@ window.HARU_LESSONS.push({
           answer: "수업이 끝났어요. 수업 + 이 → 수업이 [수어비]. 꽃 + 이 → 꽃이 [꼬치]. 꽃 + 잎 → 꽃잎 [꼰닙].",
           meaning: "“Class has ended.” In 수업이 and 꽃이, the final consonant links to 이 (§13). In 꽃잎, ㄴ insertion adds a sound (§29); final neutralization and nasal assimilation replace sounds (§§9, 18).",
           criteria: ["Did you identify the boundary, preserve the spelling and justify the bracketed reading?", "Can you name the group for each sound change and explain which sound simply moves?"]
-        }
+        },
+        {"type": "bridge", "text": "Use the sound rules during your final outing. Listen for what changed, then repair the plan aloud.", "next": true}
       ]
     }
   ],

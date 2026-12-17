@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Three cafés on one street",
       blocks: [
+        {"type": "bridge", "text": "A friend asks which of two cafés is quieter. Make the comparison clear even if you mention the louder café first."},
         {type: "text", text: "Listen for two different recommendations. Which café is quieter, and which costs less? The same café need not win both comparisons."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "별 카페가 더 싸요.", "Byeol Café is cheaper."]
           ]
         },
-        {"type": "breakdown", "line": "별 카페가 더 싸요.", "parts": ["별 · Byeol, star", "카페 + 가 · café, subject", "더 · more", "싸 + 요 · cheap"]},
+        {"type": "breakdown", "chunks": [["Subject", 2], ["Degree", 1], ["Predicate", 1]], "line": "별 카페가 더 싸요.", "parts": ["별 · Byeol, star", "카페 + 가 · café, subject", "더 · more", "싸 + 요 · cheap"]},
         {"type": "tip", "title": "In conversation", "text": "Use 어느 to choose among specific cafés and 어떤 to ask what kind you want."}
       ]
     },
@@ -44,7 +45,8 @@ window.HARU_LESSONS.push({
         {
           type: "examples",
           rows: [["나무 카페가 별 카페보다 더 조용해요.", "Namu is quieter than Byeol."], ["별 카페보다 나무 카페가 더 조용해요.", "Compared with Byeol, Namu is quieter."], ["세 곳 중에 별 카페가 제일 싸요.", "Byeol is the cheapest of the three."]]
-        }
+        },
+        {"type": "repair", "ask": "Namu is quieter. Put 보다 on the comparison café.", "answer": "나무 카페가 별 카페보다 더 조용해요.", "why": "별 카페 is the reference point. Moving 보다 to 나무 카페 would change the comparison."}
       ]
     },
     {
@@ -59,7 +61,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["커피도 마셔요.", "I drink coffee too."], ["커피만 마셔요.", "I only drink coffee."], ["현금밖에 없어요.", "I have only cash."], ["커피나 차를 주세요.", "Coffee or tea, please."], ["빵이나 과일을 먹어요.", "I eat bread or fruit."]]
         },
-        {"type": "note", "title": "Word origins", "text": "현금 (現金) joins 現 “present” and 金 “money” in the sense of funds available on the spot. Compare 가격 (價格), the price of something."}
+        {"type": "note", "title": "Word origins", "text": "현금 (現金) joins 現 “present” and 金 “money” in the sense of funds available on the spot. Compare 가격 (價格), the price of something."},
+        {"type": "soundFocus", "words": ["가격은"]},
+        {"type": "contrast", "chinese": "In A 比 B 安静, 比 comes before B. Korean puts 보다 after B: A가 B보다 조용해요.", "japanese": "Japanese より follows the comparison standard too. Locate より or 보다 before deciding which café wins."}
       ]
     },
     {
@@ -83,6 +87,7 @@ window.HARU_LESSONS.push({
             {"clip": "봄 카페는 걸어서 이 분이에요. 나무 카페는 팔 분 걸려요.", "ask": "Which café has the shorter walk?", "options": ["Namu, by two minutes.", "Namu, by six minutes.", "Bom, by six minutes."], "answer": 2, "why": "Bom takes two minutes and Namu takes eight. Listen for 분, the unit of time."}
           ]
         },
+        {"type": "frame", "line": "___가 ___보다 더 ___.", "prompt": "Compare two places you know. Then change the criterion from price to distance or noise."},
         {
           type: "task",
           followUp: "A friend has only a few minutes to walk. Recommend a café based on distance and compare it with a second café.",
@@ -90,7 +95,8 @@ window.HARU_LESSONS.push({
           answer: "나무 카페가 별 카페보다 더 조용해요. 별 카페가 나무 카페보다 더 싸요.",
           meaning: "Namu is quieter than Byeol. Byeol is cheaper than Namu.",
           criteria: ["Does 보다 follow the reference café in each comparison?"]
-        }
+        },
+        {"type": "bridge", "text": "You’ve compared places you could go. Next, ask whether your partner has tried one already.", "next": true}
       ]
     }
   ],

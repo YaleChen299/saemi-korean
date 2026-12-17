@@ -75,3 +75,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "물 주세요 means “water, please” here. Compare 물 좀 주세요 (“could I have water?”).": "물 주세요 是“请给我水”。加上 좀，说成 물 좀 주세요，语气更委婉。",
   "김밥 · pronunciation, origin and usage": "김밥 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["requests"], {
+  "At a café you may want a thing or you may need the server to do something. Listen for what comes before 주세요.": "在咖啡店，有时你要一样东西，有时你请店员帮个忙。听听 주세요 前面接了什么。",
+  "You can order for yourself. Next, confirm the meeting details and order for everyone.": "已经会给自己点单了。下一课核对碰面安排，再替大家点。",
+  "In 给我看一下菜单, 一下 softens the request. Try 좀 in 메뉴 좀 보여 주세요.": "“给我看一下菜单”里的“一下”让口气缓和一些。韩语这里可以用 좀。",
+  "Compare 水をください and 見せてください with 물 주세요 and 보여 주세요. The second request needs a verb.": "比较 水をください 和 見せてください，再看 물 주세요 和 보여 주세요；后一种请求需要动词。",
+  "Ask the server to show you the menu.": "请店员把菜单拿给你看看。",
+  "메뉴 주세요 asks for the menu. 보여 주세요 names the action you want.": "메뉴 주세요 是要菜单；보여 주세요 则说清楚了想请对方做的动作。",
+  "Order a drink, then ask the server to do one more thing for you.": "先点一杯饮料，再用一句话请店员帮忙。"
+})

@@ -80,3 +80,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "하나 means “one” here. Compare 한 잔 (“one cup”).": "单独数“一”说 하나，接量词时用 한，所以“一杯”是 한 잔。",
   "권 · pronunciation, origin and usage": "권 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["counting"], {
+  "Order a quantity, then read the price. Two cups and two thousand won use different words for two.": "先报数量，再读价钱。“两杯”和“两千韩元”里的“两”，韩语用词不同。",
+  "Keep both number systems handy. Next, use them to read the same clock.": "记住这两套数词。下一课报时间时，两套都用得上。",
+  "Compare 两杯咖啡 with 커피 두 잔. Say the item first in your Korean order.": "汉语说“两杯咖啡”，韩语点单先说咖啡，再报数量：커피 두 잔。",
+  "コーヒー二杯 puts the item first too. Listen for 두 잔 when you place the Korean order.": "コーヒー二杯 也把物品放在前面。换成韩语，数量部分说 두 잔。",
+  "Order two coffees using the cup counter.": "用量词 잔 点两杯咖啡。",
+  "둘 becomes 두 before 잔. To name the price, switch to 이천 원.": "둘 在 잔 前变成 두。说“两千韩元”时换成 이천 원。",
+  "Make a small receipt. Order the items aloud, then tell your partner the total in won.": "自己列一张小票，按数量点单，再用韩元报总价。"
+})

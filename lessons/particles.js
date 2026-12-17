@@ -11,6 +11,7 @@ window.HARU_LESSONS.push({
     {
       label: "Word order", title: "Korean word order",
       blocks: [
+        {"type": "bridge", "text": "Who sees whom? Follow the particles when the cat and dog change places in the sentence."},
         {type:"text", text:"Who sees whom? In 고양이가 개를 봐요, find 가 on the cat and 를 on the dog. Swap the first two tiles and ask the same question again. The verb stays at the end."},
         {type:"diagram", parts:[
           ["subject","고양이가","the cat","cat"], ["object","개를","the dog","dog"], ["verb","봐요","sees","eyes"]
@@ -63,7 +64,8 @@ window.HARU_LESSONS.push({
         {type:"text",text:"은/는 sets up a topic or a contrast. It can also mark something you would otherwise label as the object."},
         {type:"examples",rows:[["커피는 마셔요.","Coffee, I do drink. (Other drinks, perhaps not.)",["topic","verb"]]]},
         {type:"tip",title:"A useful test",text:"Ask which question the sentence answers. “Who did it?” often calls for 이/가. “What about X?” invites 은/는. Familiarity is a clue, never a mechanical rule."},
-        {type:"note",title:"How can a topic and a subject coexist?",text:"In 저는 수학이 좋아요, 저 frames the statement from my perspective. 수학 is the subject of 좋다. The natural English translation is “I like math.”"}
+        {type:"note",title:"How can a topic and a subject coexist?",text:"In 저는 수학이 좋아요, 저 frames the statement from my perspective. 수학 is the subject of 좋다. The natural English translation is “I like math.”"},
+        {"type": "contrast", "chinese": "In 猫看狗, swapping the nouns changes who sees whom. In Korean, first find the noun carrying 를 or 을.", "japanese": "Japanese を often helps you spot the job of 을/를. Learn 커피를 좋아해요 as a whole phrase alongside コーヒーが好きです."}
       ]
     },
     {
@@ -90,7 +92,8 @@ window.HARU_LESSONS.push({
           ["이게 좋아요.","I like this one.  ·  이것이 becomes 이게.",["subject","verb"]],
           ["이걸 주세요.","Please give me this one.  ·  이것을 becomes 이걸.",["object","verb"]]
         ]},
-        {type:"tip",title:"At a café",text:"Point to the menu and say 이걸 주세요. The polite ending makes this a handy request even if you don’t know the name of the drink."}
+        {type:"tip",title:"At a café",text:"Point to the menu and say 이걸 주세요. The polite ending makes this a handy request even if you don’t know the name of the drink."},
+        {"type": "repair", "ask": "Say you study at the library. Which particle marks the place where you study?", "answer": "도서관에서 공부해요.", "why": "Use 에서 for the activity site. Compare 도서관에 가요 for the destination."}
       ]
     },
     {
@@ -108,7 +111,8 @@ window.HARU_LESSONS.push({
         ]},
         {type:"text",text:"Use 에 for where something exists, and 에서 for where an activity happens. The position of the verb stays stable as the sentence grows."},
         {type:"note",title:"How does 읽다 become 읽어요?",text:"Remove the dictionary ending 다. The last vowel in the stem 읽 is ㅣ, so the polite present ending here is 어요. When speaking, 읽어요 sounds like 일거요."},
-        {type:"tip",title:"Try a translation",text:"Build “Today I read a research paper diligently at the library.” Say it before playing the audio, then remove the topic and listen again."}
+        {type:"tip",title:"Try a translation",text:"Build “Today I read a research paper diligently at the library.” Say it before playing the audio, then remove the topic and listen again."},
+        {"type": "soundFocus", "words": ["책을", "책도"]}
       ]
     },
     {
@@ -133,6 +137,7 @@ window.HARU_LESSONS.push({
             {"clip": "책상 위에 책이 있어요.", "ask": "Where would you reach for the book?", "options": ["Inside a bag.", "Under a desk.", "On top of a desk."], "answer": 2, "why": "Listen for 위에 after 책상. It places the book on the desk."}
           ]
         },
+        {"type": "frame", "line": "저는 ___에서 ___을/를 읽어요.", "prompt": "Choose a place and something you read there. Add a second object with 도."},
         {
           type: "task",
           followUp: "Swap the cat and the dog. Change their particles so the other animal does the looking.",
@@ -140,7 +145,8 @@ window.HARU_LESSONS.push({
           answer: "고양이가 개를 봐요. 고양이가 책상 아래에 있어요.",
           meaning: "The cat sees the dog. The cat is under the desk.",
           criteria: ["Did 가 mark the animal looking and 를 the animal it sees?"]
-        }
+        },
+        {"type": "bridge", "text": "You can mark who did what. Next, say when it happened.", "next": true}
       ]
     }
   ],

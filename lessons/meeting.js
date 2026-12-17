@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A last-minute message",
       blocks: [
+        {"type": "bridge", "text": "The café is closed. Your friend needs to know which details have changed and which still stand."},
         {type: "text", text: "Two classmates need a new place to meet. Before opening the translations, find the time they keep and the place they choose. Listen for 그럼 when one friend suggests a solution."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "좋아요. 이따 봐요.", "Sounds good. See you later."]
           ]
         },
-        {"type": "breakdown", "line": "그럼 도서관 앞에서 만나요.", "parts": ["그럼 · in that case", "도서관 · library", "앞 + 에서 · out front, meeting site", "만나 + 요 · let’s meet"]},
+        {"type": "breakdown", "chunks": [["Change of plan", 1], ["Meeting place", 2], ["Predicate", 1]], "line": "그럼 도서관 앞에서 만나요.", "parts": ["그럼 · in that case", "도서관 · library", "앞 + 에서 · out front, meeting site", "만나 + 요 · let’s meet"]},
         {"type": "tip", "title": "In conversation", "text": "A short confirmation like 세 시에 도서관 앞에서요? is natural when checking two details."}
       ]
     },
@@ -44,7 +45,8 @@ window.HARU_LESSONS.push({
         {
           type: "examples",
           rows: [["누가 가요?", "Who’s going?"], ["누구하고 가요?", "Who are you going with?"], ["친구랑 가요.", "I’m going with a friend."], ["동생이랑 가요.", "I’m going with my younger sibling."], ["몇 명이에요?", "How many people are there?"]]
-        }
+        },
+        {"type": "repair", "ask": "You will see your friend tomorrow. How do you say goodbye?", "answer": "내일 봐요.", "why": "이따 봐요 points to later today. Use 내일 when the plan is for tomorrow."}
       ]
     },
     {
@@ -59,7 +61,9 @@ window.HARU_LESSONS.push({
           type: "examples",
           rows: [["카페에 가요.", "I’m going to the café."], ["세 시에 도서관 앞에서요?", "At three in front of the library?"], ["같이 가요.", "Let’s go together."], ["가치가 있어요.", "It has value."], ["커피 두 잔 주세요.", "Two coffees, please."]]
         },
-        {"type": "note", "title": "Word origins", "text": "그럼 is a shortened 그러면. The conditional 면 helps explain the meaning “if so” or “in that case.”"}
+        {"type": "note", "title": "Word origins", "text": "그럼 is a shortened 그러면. The conditional 면 helps explain the meaning “if so” or “in that case.”"},
+        {"type": "soundFocus", "words": ["같이"]},
+        {"type": "contrast", "chinese": "待会儿见 is a good cue for 이따 봐요. To propose a new plan after hearing bad news, start with 그럼.", "japanese": "それなら helps convey the turn in 그럼 도서관 앞에서 만나요. Listen for the new location after 그럼."}
       ]
     },
     {
@@ -80,6 +84,7 @@ window.HARU_LESSONS.push({
             {"clip": "세 명이 갈 거예요. 커피 세 잔 주세요.", "ask": "What should the server prepare?", "options": ["Three coffees.", "Two coffees.", "Three waters."], "answer": 0, "why": "명 counts the people and 잔 counts the drinks. Listen for 커피 세 잔 in the order."}
           ]
         },
+        {"type": "frame", "line": "그럼 ___ 시에 ___ 앞에서 만나요. ___ 명이에요.", "prompt": "Confirm the time, venue and headcount. Your partner should be able to order one drink per person."},
         {
           type: "task",
           followUp: "Try a new plan aloud: three people, four o’clock, outside the café. Confirm all three details, then order a coffee for each person.",
@@ -88,7 +93,8 @@ window.HARU_LESSONS.push({
           answer: "오늘 세 시에 만나요? 네, 그런데 카페가 닫혔어요. 그럼 도서관 앞에서 만나요. 좋아요. 커피 두 잔 주세요.",
           meaning: "You: Are we meeting at three today? Friend: Yes, but the café is closed. You: Then let’s meet in front of the library. Friend: Sounds good. At the other shop: Two coffees, please.",
           criteria: ["I kept the meeting time.", "I confirmed the new place.", "I ordered the correct quantity.", "I explained the change."]
-        }
+        },
+        {"type": "bridge", "text": "You agreed on a plan with a friend. Next, change how you speak when a professor enters the conversation.", "next": true}
       ]
     }
   ],

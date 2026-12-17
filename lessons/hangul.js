@@ -10,6 +10,7 @@ window.HARU_LESSONS.push({
     {
       label:"Your first word", title:"Read your first word",
       blocks:[
+        {"type": "bridge", "text": "Read 하루 one square at a time. You’ll use the same skill to tell a classmate your name."},
         {type:"text",text:"The word 하루 means “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?"},
         {type:"syllables",words:[
           ["하루","a day","ha ru","day"],["나무","tree","na mu","tree"],["바다","sea","ba da","sea"]
@@ -36,7 +37,8 @@ window.HARU_LESSONS.push({
         {type:"tip",title:"Spot the extra stroke",text:"Play 아 and 야, then 우 and 유. A second short stroke adds a “y” sound in these pairs."},
         {type:"subhead",text:"Read a whole word"},
         {type:"text",text:"Try 우유. Both blocks start with silent ㅇ. Say 우 and 유 in two beats and you’ve just said **milk**."},
-        {type:"note",title:"What about the vowels in a greeting?",text:"You’ll also see ㅔ in 세 and ㅖ in 예. Tap 에, then 예 to hear the difference. You can learn the remaining vowel combinations as you meet them."}
+        {type:"note",title:"What about the vowels in a greeting?",text:"You’ll also see ㅔ in 세 and ㅖ in 예. Tap 에, then 예 to hear the difference. You can learn the remaining vowel combinations as you meet them."},
+        {"type": "contrast", "chinese": "雨 in 우산 (雨傘) and 牛 in 우유 (牛乳) both read 우. What each word means depends on the character.", "japanese": "Think of です when introducing yourself. The last sound of your Korean name determines whether to use 이에요 or 예요."}
       ]
     },
     {
@@ -65,7 +67,8 @@ window.HARU_LESSONS.push({
         {type:"tip",title:"Is the bottom letter a vowel?",text:"Look at 무 and 물. In 무 the bottom letter is ㅜ, a vowel. Only 물 has a final consonant, the ㄹ below ㅜ."},
         {type:"subhead",text:"Why call it 받침?"},
         {type:"text",text:"받치다 means “to support from below.” Adding ㅁ to the stem 받치 gives the noun 받침. Think of the final consonant as the support under the rest of the block."},
-        {type:"note",title:"What do the two halves of 우산 mean?",text:"Some Korean words come from Chinese roots. The characters used to write those roots are called 한자 (Hanja). In 우산 (雨傘), 우 (雨) means rain and 산 (傘) means umbrella. In Vocabulary, search for 雨 to find this entry."}
+        {type:"note",title:"What do the two halves of 우산 mean?",text:"Some Korean words come from Chinese roots. The characters used to write those roots are called 한자 (Hanja). In 우산 (雨傘), 우 (雨) means rain and 산 (傘) means umbrella. In Vocabulary, search for 雨 to find this entry."},
+        {"type": "soundFocus", "words": ["이름은"]}
       ]
     },
     {
@@ -87,14 +90,15 @@ window.HARU_LESSONS.push({
           ["민준이에요.","I’m Minjun. · 준 ends in the consonant ㄴ.",["verb"]],
           ["학생이에요.","I’m a student. · 생 ends in ㅇ.",["verb"]]
         ]},
-        {type:"tip",title:"Your turn",text:"Say 안녕하세요, pause, then introduce yourself with 저는 and your name. Finish with 만나서 반가워요."}
+        {type:"tip",title:"Your turn",text:"Say 안녕하세요, pause, then introduce yourself with 저는 and your name. Finish with 만나서 반가워요."},
+        {"type": "repair", "ask": "Introduce Minjun. Which ending follows 준?", "answer": "저는 민준이에요.", "why": "준 ends in ㄴ. Compare 유나예요, where 나 ends in a vowel."}
       ]
     },
     {
       label:"First conversation",title:"Meet a classmate",
       blocks:[
         {type:"text",text:"Play Yuna’s first two lines. Answer as Minjun before you listen to his reply. Then switch roles."},
-        {type:"examples",rows:[
+        {type:"examples",speakers:["유나","유나","민준","민준","유나","민준"],rows:[
           ["안녕하세요!","Yuna · Hello!",["plain"]],
           ["제 이름은 유나예요.","Yuna · My name is Yuna.",["plain","topic","verb"]],
           ["안녕하세요!","Minjun · Hello!",["plain"]],
@@ -106,7 +110,9 @@ window.HARU_LESSONS.push({
         {type:"text",text:"When the next ending starts with a silent ㅇ, you’ll often hear the final consonant move over. Compare the spelling with the sound in brackets."},
         {type:"sounds",rows:[["이름은","이르믄","name + topic"],["민준이에요","민주니에요","I’m Minjun"],["물이에요","무리에요","It’s water"]]},
         {type:"text",text:"In 이름은, your lips close for ㅁ, then open straight into the vowel ㅡ. Play 제 이름은 유나예요 again and listen for that movement."},
-        {type:"tip",title:"Looking ahead to Lesson 02",text:"Find the last letter in 저 and 이름. 저 ends in a vowel, so you see 저는. 이름 ends in ㅁ, so you see 이름은. In Lesson 02 you’ll use these endings to mark a topic."}
+        {type:"tip",title:"Looking ahead to Lesson 02",text:"Find the last letter in 저 and 이름. 저 ends in a vowel, so you see 저는. 이름 ends in ㅁ, so you see 이름은. In Lesson 02 you’ll use these endings to mark a topic."},
+        {"type": "frame", "line": "안녕하세요! 저는 ___이에요 / 예요.", "prompt": "Say your name, then introduce someone whose name ends differently."},
+        {"type": "bridge", "text": "You can introduce yourself. Next, tell your classmate what you do in the morning.", "next": true}
       ]
     }
   ],

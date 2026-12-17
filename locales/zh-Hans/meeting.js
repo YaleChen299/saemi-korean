@@ -83,3 +83,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "닫히다 · pronunciation, origin and usage": "닫히다 的读音、词源和用法",
   "Companionship with 하고": "用 하고 表示“和谁一起”"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["meeting"], {
+  "The café is closed. Your friend needs to know which details have changed and which still stand.": "咖啡店关门了。告诉朋友哪些安排要改，哪些照旧。",
+  "You agreed on a plan with a friend. Next, change how you speak when a professor enters the conversation.": "刚才和朋友商量好了安排。下一课看看谈到教授时，说法要怎样调整。",
+  "待会儿见 is a good cue for 이따 봐요. To propose a new plan after hearing bad news, start with 그럼.": "“待会儿见”可以说 이따 봐요。听说原计划行不通，想接着提议，可以用 그럼 开头。",
+  "それなら helps convey the turn in 그럼 도서관 앞에서 만나요. Listen for the new location after 그럼.": "それなら 对应这里的 그럼。听到 그럼 도서관 앞에서 만나요 时，留意提议的新地点。",
+  "You will see your friend tomorrow. How do you say goodbye?": "你和朋友约好明天见，告别时怎么说？",
+  "이따 봐요 points to later today. Use 내일 when the plan is for tomorrow.": "이따 봐요 是“待会儿见”。约的是明天，就直接说 내일。",
+  "Confirm the time, venue and headcount. Your partner should be able to order one drink per person.": "确认时间、地点和人数，让对方能按人数每人点一杯。"
+})

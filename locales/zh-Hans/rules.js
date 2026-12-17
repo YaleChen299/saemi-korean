@@ -69,3 +69,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "해도 돼요 means “you may” here. Compare 안 해도 돼요 (“you don’t have to”).": "해도 돼요 是“可以做”，안 해도 돼요 是“可以不做”。",
   "허락 · pronunciation, origin and usage": "허락 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["rules"], {
+  "A gallery allows some things, requires others and leaves a few up to you. A misplaced 안 changes the sign.": "展馆里有的事可以做，有的必须做，有的做不做都行。안 放错地方，意思就变了。",
+  "You can explain the venue’s rules. Next, tell everyone when the venue or time changes.": "已经会解释场馆规定了。下一课把地点或时间的变动通知大家。",
+  "Compare 可以不寄存 with 不可以寄存. In Korean, listen for whether 안 comes before 맡겨도 or after 맡기면.": "比较“可以不寄存”和“不可以寄存”。听韩语时，留意 안 在 맡겨도 前面，还是在 맡기면 后面。",
+  "しなくてもいい gives permission to skip something. してはいけない forbids it. Pair each meaning with its own Korean sign.": "しなくてもいい 表示可以不做，してはいけない 表示禁止。试着给这两种意思各写一条韩语告示。",
+  "Tell a visitor that checking their bag is optional.": "告诉游客：“可以不用寄存包。”",
+  "You are giving permission to skip the action. 맡기면 안 돼요 would forbid checking the bag.": "你是在允许对方不寄存。맡기면 안 돼요 则是禁止寄存。",
+  "Write two gallery signs. Have a visitor ask about an optional action and answer aloud.": "写两条展馆告示，再请“游客”询问一件可做可不做的事，由你口头回答。"
+})

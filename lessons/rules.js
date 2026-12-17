@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A gallery signboard",
       blocks: [
+        {"type": "bridge", "text": "A gallery allows some things, requires others and leaves a few up to you. A misplaced 안 changes the sign."},
         {type: "text", text: "At the gallery, what can you do with a camera? What can you decide for yourself about your bag? Listen to the answers before checking the text."},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "아니요, 안 맡겨도 돼요.", "No, you don’t have to."]
           ]
         },
-        {"type": "breakdown", "line": "가방을 맡겨야 해요?", "parts": ["가방 + 을 · bag, object", "맡기 + 어야 · must check", "해요 · completes the obligation"]},
+        {"type": "breakdown", "chunks": [["Object", 1], ["Requirement", 2]], "line": "가방을 맡겨야 해요?", "parts": ["가방 + 을 · bag, object", "맡기 + 어야 · must check", "해요 · completes the obligation"]},
         {"type": "tip", "title": "In conversation", "text": "These rules belong to our imaginary gallery. Ask a staff member if a real sign is unclear."}
       ]
     },
@@ -47,7 +48,8 @@ window.HARU_LESSONS.push({
             ["들으면 알아요.", "You’ll know if you listen."],
             ["들어가도 돼요?", "May I go in?"]
           ]
-        }
+        },
+        {"type": "repair", "ask": "Tell a visitor that checking their bag is optional.", "answer": "가방을 안 맡겨도 돼요.", "why": "You are giving permission to skip the action. 맡기면 안 돼요 would forbid checking the bag."}
       ]
     },
     {
@@ -68,7 +70,9 @@ window.HARU_LESSONS.push({
             ["찍지 마세요.", "Please don’t take pictures."]
           ]
         },
-        {"type": "note", "title": "Word origins", "text": "사진 (寫眞) combines 寫 “depict” with 眞 “truth.” The verb 찍다 turns the noun into the action of taking a picture."}
+        {"type": "note", "title": "Word origins", "text": "사진 (寫眞) combines 寫 “depict” with 眞 “truth.” The verb 찍다 turns the noun into the action of taking a picture."},
+        {"type": "soundFocus", "words": ["찍어도"]},
+        {"type": "contrast", "chinese": "Compare 可以不寄存 with 不可以寄存. In Korean, listen for whether 안 comes before 맡겨도 or after 맡기면.", "japanese": "しなくてもいい gives permission to skip something. してはいけない forbids it. Pair each meaning with its own Korean sign."}
       ]
     },
     {
@@ -89,6 +93,7 @@ window.HARU_LESSONS.push({
             {"clip": "가방은 안 맡겨도 돼요. 표는 보여 줘야 해요.", "ask": "Which thing is required at the entrance?", "options": ["Leave your bag.", "Show your ticket.", "Both actions."], "answer": 1, "why": "안 맡겨도 돼요 makes bag check optional. 보여 줘야 해요 makes showing the ticket compulsory."}
           ]
         },
+        {"type": "frame", "line": "___아/어도 돼요. ___면 안 돼요.", "prompt": "Write two gallery signs. Have a visitor ask about an optional action and answer aloud."},
         {
           type: "task",
           followUp: "Your gallery now requires bag check but allows photos. Explain both rules to a visitor who remembers the old policy.",
@@ -96,7 +101,8 @@ window.HARU_LESSONS.push({
           answer: "사진을 찍어도 돼요. 플래시를 쓰면 안 돼요. 표를 보여 줘야 해요. 가방은 안 맡겨도 돼요.",
           meaning: "Photos are allowed. Flash is prohibited. Tickets must be shown. Checking your bag is optional.",
           criteria: ["Did you distinguish permission, prohibition, obligation and permission to skip?"]
-        }
+        },
+        {"type": "bridge", "text": "You can explain the venue’s rules. Next, tell everyone when the venue or time changes.", "next": true}
       ]
     }
   ],

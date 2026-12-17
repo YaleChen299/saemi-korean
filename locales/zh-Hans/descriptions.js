@@ -69,3 +69,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "작아요 means “is small” here. Compare 작은 (“small, before a noun”).": "작아요 可以单独说明“很小”。放在名词前要用 작은，如 작은 가방（小包）。",
   "검은색 · pronunciation, origin and usage": "검은색 的读音、词源和用法"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["descriptions"], {
+  "Several bags look alike. Describe yours precisely enough that someone else can pick it out.": "几只包看起来很像。你得说得够具体，让别人能找出哪只是你的。",
+  "You can describe a bag by its appearance. Next, identify a book by something you did with it.": "会说包的样子以后，下一课用“读过”“正在读”等动作来说明是哪本书。",
+  "Compare 小包 and 在那里的包. Korean puts both descriptions first: 작은 가방 and 저기 있는 가방.": "比较“小包”和“在那里的包”。韩语也先描述，再说东西：작은 가방、저기 있는 가방。",
+  "小さいかばん and 작은 가방 have the same order. Learn the Korean pair 작아요 and 작은 so you can both identify and describe it.": "小さいかばん 和 작은 가방 词序相同。把 작아요 和 작은 成对记，既会说“包很小”，也会说“小包”。",
+  "Ask for the small bag. How does 작다 fit before 가방?": "说“请给我小包”。작다 放在 가방 前面该怎么变？",
+  "작아요 can finish a sentence. 작은 goes directly before the thing it describes.": "작아요 能用来收尾；修饰后面的包时，要说 작은 가방。",
+  "Describe your own bag with size and colour. Let a partner choose between two objects.": "用大小和颜色描述自己的包，让对方从两件东西里选出来。"
+})

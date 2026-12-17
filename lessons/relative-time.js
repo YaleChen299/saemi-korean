@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Three reading shelves",
       blocks: [
+        {"type": "bridge", "text": "Three books sit on your shelf. Distinguish the one you finished, the one you’re reading and the one you’ll read next."},
         {type: "text", text: "Listen for when the speaker bought the Korean book and when they are reading it. What do they say about the next book?"},
         {
           type: "exchange",
@@ -29,7 +30,7 @@ window.HARU_LESSONS.push({
             ["B", "아니요, 아직 안 샀어요.", "No, I haven’t bought it yet."]
           ]
         },
-        {"type": "breakdown", "line": "지금 읽는 책이 뭐예요?", "parts": ["지금 · now", "읽 + 는 · reading", "책 + 이 · book, subject", "뭐 + 예요 · what is it"]},
+        {"type": "breakdown", "chunks": [["Description", 2], ["Subject", 1], ["Question word", 1]], "line": "지금 읽는 책이 뭐예요?", "parts": ["지금 · now", "읽 + 는 · reading", "책 + 이 · book, subject", "뭐 + 예요 · what is it"]},
         {"type": "tip", "title": "In conversation", "text": "The time of the description need not match the end of the sentence."}
       ]
     },
@@ -51,7 +52,8 @@ window.HARU_LESSONS.push({
             ["보는 영화.", "A movie I’m watching."],
             ["볼 영화.", "A movie I’ll see."]
           ]
-        }
+        },
+        {"type": "repair", "ask": "Name a book you finished reading yesterday.", "answer": "어제 읽은 책이에요.", "why": "읽은 locates the reading before now. 지금 읽는 책 identifies the book in progress."}
       ]
     },
     {
@@ -63,7 +65,9 @@ window.HARU_LESSONS.push({
           text: "좋은 describes a quality. 읽은 signals a completed action. In a longer sentence, first find the noun that finishes the description. Its particle tells you what job that entire phrase has in the main sentence."
         },
         {"type": "examples", "rows": [["어제 산 책을 내일 읽을 거예요.", "Tomorrow I’ll read the book I bought yesterday."], ["제가 읽은 책을 돌려줬어요.", "I returned the book I had read."], ["좋은 책을 샀어요.", "I bought a good book."]]},
-        {"type": "note", "title": "Word origins", "text": "한국어 (韓國語) combines 韓國 “Korea” with 語 “language.” Compare 영어 (英語), English."}
+        {"type": "note", "title": "Word origins", "text": "한국어 (韓國語) combines 韓國 “Korea” with 語 “language.” Compare 영어 (英語), English."},
+        {"type": "soundFocus", "words": ["읽는"]},
+        {"type": "contrast", "chinese": "昨天买的书 keeps 书 at the end. Korean also ends the phrase with 책 and marks the earlier purchase on 산.", "japanese": "Compare 昨日買った本 with 어제 산 책. The time of buying can differ from the time of the sentence’s main action."}
       ]
     },
     {
@@ -87,6 +91,7 @@ window.HARU_LESSONS.push({
             {"clip": "지금 읽는 책을 어제 추천했어요.", "ask": "When did the speaker recommend the book?", "options": ["Tomorrow.", "Yesterday.", "Right now."], "answer": 1, "why": "지금 goes with 읽는. The time attached to 추천했어요 is 어제."}
           ]
         },
+        {"type": "frame", "line": "어제 산 책을 내일 ___.", "prompt": "Choose a past event to identify a book, then say what you will do with it tomorrow."},
         {
           type: "task",
           followUp: "Imagine recommending today something you will read tomorrow. Say the whole sentence and point out the time of each action.",
@@ -94,7 +99,8 @@ window.HARU_LESSONS.push({
           answer: "어제 읽은 책. 지금 읽는 책. 내일 읽을 책. 어제 산 책을 내일 읽을 거예요.",
           meaning: "The book I read yesterday, the one I’m reading now and the one I’ll read tomorrow. Tomorrow I’ll read the book I bought yesterday.",
           criteria: ["Did you identify the purchase time independently of the reading time?"]
-        }
+        },
+        {"type": "bridge", "text": "You can identify two choices precisely. Next, explain which one suits you better.", "next": true}
       ]
     }
   ],

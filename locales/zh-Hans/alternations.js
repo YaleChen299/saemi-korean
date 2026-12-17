@@ -95,3 +95,13 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "How to Study Korean": "如何学习朝鲜语",
   "Korean irregulars reference": "韩语不规则引用"
 })
+
+Object.assign(lessonLocales["zh-Hans"].lessons["alternations"], {
+  "You know 어요. Why does it give 들어요 with 듣다 but 받아요 with 받다? Compare two verbs with the same final letter.": "你已经会用 어요。为什么 듣다 变成 들어요，받다 却是 받아요？比较两个收音相同的动词。",
+  "Take those verbs with you to a lost-property desk. Can you identify what belongs to you?": "带着学过的动词去失物招领处。你能说清楚哪件东西是你的吗？",
+  "听音乐 uses the same written verb as 听. Learn the Korean dictionary and speaking forms together: 듣다, 들어요.": "汉语“听音乐”的“听”字没有变化。韩语要把原形和常用说法一起记：듣다、들어요。",
+  "If 音便 helps you remember that forms change, still learn which Korean verbs alternate. 입다 gives 입어요.": "可以借日语的音便理解词形会变化，但哪些韩语动词会变要单独记。比如 입다 变成 입어요。",
+  "Use 듣다 to say what you listen to.": "用 듣다 说说你听什么。",
+  "Learn 듣다 with 들어요. For comparison, 받다 keeps its ㄷ in 받아요.": "把 듣다 和 들어요 成对记；作对照，받다 在 받아요 里保留 ㄷ。",
+  "Describe a walk and what you listen to. Add a third line using a regular verb.": "说说你在哪里散步、听什么，再用一个规则动词补一句。"
+})
