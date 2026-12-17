@@ -30,6 +30,8 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "Use recorded clips":"启用课程录音",
+    "Recorded clips first":"优先播放课程录音",
     "Speaking practice":"口语练习",
     "Practice complete.":"本轮练习结束。",
     "No Korean TTS voice is available yet. Open Help for setup instructions.":"暂未检测到韩语语音。点“帮助”查看设置方法。",

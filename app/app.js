@@ -366,6 +366,7 @@ function handleAction(el){
     case "exercise":exerciseAction(value);break
     case "playExchange":playExchange(getBlock(n).rows,el);break
     case "listenOnly":$("#status").classList.remove("show");playKorean(el.dataset.clip,el);break
+    case "recordings":settings.recordings=settings.recordings===false;persist("audio",settings);stopSound();renderSound();break
     case "guides":
       settings.guides=!settings.guides;persist("audio",settings);renderSound()
       document.querySelectorAll(".reading-guide").forEach(d=>d.open=settings.guides)

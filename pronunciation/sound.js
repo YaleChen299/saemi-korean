@@ -135,7 +135,8 @@ function playKorean(text,button,onEnded,row=null){
       try{synth.speak(msg)}catch{tryNext()}
     }catch{unavailable()}
   }
-  const src=owner.audio?.[text]
+  const written=owner.speech?.[text]||letterSpeech[text]||text
+  const src=settings.recordings!==false&&(owner.audio?.[text]||courseRecordings[written]||courseRecordings[written.replace(/[.!?]$/u,"")])
   if(!src)return speak()
   const clip=activeAudio=new Audio(src)
   clip.playbackRate=settings.rate
@@ -155,6 +156,7 @@ function renderSound(){
   const voiceList=voices()
   $("#soundPanel").innerHTML='<strong>Playback speed</strong><div class="rate">'+rates.map(r=>btn("rate",r+"×",settings.rate===r?"on":"",r,"aria-pressed="+(settings.rate===r))).join("")+'</div>'+
     (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">No Korean TTS voice is available yet. Open Help for setup instructions.</p>')+
+    btn("recordings",settings.recordings===false?"Use recorded clips":"Recorded clips first","secondary","","aria-pressed="+(settings.recordings!==false))+
     btn("guides",icon(settings.guides?"check":"book",17)+(settings.guides?"Hide sound guides":"Show sound guides"),"text-btn","","aria-pressed="+!!settings.guides)+
     '<div class="spread">'+speakBtn(lesson.korean,icon("sound",18)+"Test audio","text-btn")+btn("help","Help","text-btn")+'</div>'
   translateView($("#audio"))
