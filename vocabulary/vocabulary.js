@@ -255,7 +255,7 @@ function wordCard(entry,row){
   const note=hint===entry.hanja?"":explanationLanguage==="en"&&hint.startsWith(entry.hanja+" · ")?
     hint.slice(entry.hanja.length).replace(/^ · /,""):hint
   const origin=row?"":'<div class="small">'+escapeHTML(lessonTranslation(entry.origin))+" · "+(entry.extra?lessonTranslation("Extra vocabulary"):entry.occurrences.map(r=>unitName(r.l)).join(", "))+'</div>'
-  return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry)+(local?bookmark("w"+local.index,entry.ko):"")+'</div>'+
+  return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry)+bookmark("v:"+entry.key,entry.ko)+'</div>'+
     '<div class="form-line"><strong>'+escapeHTML(wordMeaning(entry,en))+'</strong>'+wordForm(entry)+'</div>'+origin+
     (row&&note?'<div class="meaning">'+prose(note)+'</div>':"")+guide(entry.ko,current.l)+componentLinks(entry)+
     btn("wordPage",escapeHTML(lessonTranslation("Examples ({count}) & origins →").replace("{count}",entry.examples.length)),"text-btn open-word",entry.key,'aria-label="'+attr(entry.ko+" · "+wordMeaning(entry,en)+" · Examples and origins")+'"')+'</article>'
