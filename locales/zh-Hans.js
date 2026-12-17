@@ -30,6 +30,10 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "읽 + 어요 (vowel: ㅣ /i/)":"읽 + 어요（词干元音：ㅣ /i/）",
+    "마시 + 어요 (vowel: ㅣ /i/)":"마시 + 어요（词干元音：ㅣ /i/）",
+    "쓰 + 어요 (vowel: ㅡ)":"쓰 + 어요（词干元音：ㅡ）",
+    "바쁘 + 아요 (vowel: ㅏ)":"바쁘 + 아요（前一音节的元音：ㅏ）",
     "One sound changes into another. Count the sounds before and after the change.": "语音发生替换。比较变化前后的音数。",
     "Substitution": "替换",
     "A sound disappears. Check which part of the stem or final cluster remains.": "一个音消失。观察词干或复收音保留了哪一部分。",

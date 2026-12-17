@@ -35,7 +35,7 @@ function speakBtn(text,html,cls="",label="Hear ",attrs=""){
   return btn("say",html,cls+" speak",text,'aria-label="'+attr(label+text)+'" title="'+attr(label+text)+'" '+attrs)
 }
 function word(k,cls=""){
-  return speakBtn(k,escapeHTML(k),"word "+cls,"Hear ",'lang="ko"')
+  return speakBtn(k,escapeHTML(k), "word "+cls+(/^[ㅏ-ㅣ]$/.test(k)?" vowel-letter":""),"Hear ",'lang="ko"')
 }
 function prose(text){
   return String(lessonTranslation(text)).split("**").map((part,i)=>{

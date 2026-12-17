@@ -54,11 +54,11 @@ window.HARU_LESSONS.push({
           type: "practice",
           kind: "present",
           rows: [
-            ["Book · 읽다", "읽 + 어요 · ㅣ", "책을 읽어요.", "I read a book. The vowel in 읽 selects 어요."],
-            ["Cup · 마시다", "마시 + 어요 · ㅣ", "커피를 마셔요.", "I drink coffee. 시 + 어 contracts to 셔."],
+            ["Book · 읽다", "읽 + 어요 (vowel: ㅣ /i/)", "책을 읽어요.", "I read a book. The vowel in 읽 selects 어요."],
+            ["Cup · 마시다", "마시 + 어요 (vowel: ㅣ /i/)", "커피를 마셔요.", "I drink coffee. 시 + 어 contracts to 셔."],
             ["Ask · 마시다", "마시 + 어요 · rising pitch", "커피를 마셔요?", "Do you drink coffee? Listen for the rise."],
-            ["Notebook · 쓰다", "쓰 + 어요 · ㅡ", "글을 써요.", "I write. There is no earlier vowel to inspect."],
-            ["Busy · 바쁘다", "바쁘 + 아요 · ㅏ", "오늘 바빠요.", "I’m busy today. The ㅏ in 바 decides the ending."]
+            ["Notebook · 쓰다", "쓰 + 어요 (vowel: ㅡ)", "글을 써요.", "I write. There is no earlier vowel to inspect."],
+            ["Busy · 바쁘다", "바쁘 + 아요 (vowel: ㅏ)", "오늘 바빠요.", "I’m busy today. The ㅏ in 바 decides the ending."]
           ]
         }
       ]
