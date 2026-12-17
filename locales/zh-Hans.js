@@ -30,6 +30,16 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "Review this lesson":"复习本课单词",
+    "Review saved words":"复习收藏的单词",
+    "Word review":"单词复习",
+    "Done":"完成",
+    "Review complete.":"这一轮复习完成了。",
+    "Cards left: {n}":"还剩 {n} 张",
+    "Say the meaning aloud, then check your answer.":"先说出这个词的意思，再翻看答案。",
+    "Show meaning":"查看词义",
+    "Practice again":"再练一次",
+    "Got it":"记住了",
     "Play all":"播放整段对话",
     "Stop dialogue":"停止播放",
     "읽 + 어요 (vowel: ㅣ /i/)":"읽 + 어요（词干元音：ㅣ /i/）",

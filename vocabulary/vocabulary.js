@@ -223,6 +223,28 @@ function wordPrompt(l){
     '<p>'+prose(entry.note)+'</p>'+componentLinks(entry,true)+'</details>'+
     btn("wordPage","Explore "+escapeHTML(entry.ko)+" →","text-btn",key)+'</div>'
 }
+let reviewCards=[]
+function startWordReview(source){
+  refreshSavedWords()
+  const keys=source==="saved"?[...savedWords]:vocabulary.byLesson.get(lesson.id).map(row=>row.entry.key)
+  reviewCards=[...new Set(keys)]
+  showReviewCard()
+}
+function showReviewCard(revealed=false){
+  stopSound()
+  const entry=vocabulary.words.get(reviewCards[0])
+  if(!entry){
+    modal("Word review",'<p>Review complete.</p>'+btn("close","Done","primary"))
+    $("#dialog .primary").focus()
+    return
+  }
+  const hint=lessonTranslation("Cards left: {n}").replace("{n}",reviewCards.length)
+  const controls=revealed?'<p>'+wordForm(entry)+' <strong>'+escapeHTML(wordMeaning(entry))+'</strong></p>'+
+    '<div class="actions">'+btn("rateCard","Practice again","secondary","again")+btn("rateCard","Got it","primary","known")+'</div>':
+    '<p>Say the meaning aloud, then check your answer.</p>'+btn("revealCard","Show meaning","primary")
+  modal("Word review",'<p class="small">'+escapeHTML(hint)+'</p>'+wordSound(entry)+controls)
+  $("#dialog [data-action="+(revealed?"rateCard":"revealCard")+"]").focus()
+}
 function vocabPage(){
   const tabs=Object.entries(vocabTabs).map(([key,title])=>btn("wordTab",title,key===vocabTab&&!vocabDetail?"selected":"",key,
     'aria-pressed="'+(key===vocabTab&&!vocabDetail)+'"')).join("")
@@ -240,7 +262,9 @@ function vocabPage(){
   const help=!roots?"Tap Korean to listen. Open a word for examples, origins and related words.":
     category==="Common roots"?"Each Hanja appears in at least eight words across levels A and B of the NIKL learner list. Each Korean root connects at least four words here.":
     "Choose a family to explore related words. Try Common roots to start with characters and roots you’ll see often."
-  return header+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
+  const review=vocabTab==="local"?btn("reviewWords","Review this lesson","secondary","lesson"):
+    vocabTab==="course"&&savedWords.size?btn("reviewWords","Review saved words","secondary","saved"):""
+  return header+review+'<p class="small">'+help+'</p><label class="input">'+icon("search")+'<input id="search" type="search" value="'+attr(query)+'" placeholder="'+
     (roots?"Search 學, 학 or study":"Korean, English or Hanja")+'" aria-label="Search vocabulary"></label>'+
     '<div class="chips">'+categories.map((c,i)=>btn("filter",escapeHTML(c),(category||"All")===c?"on":"",i?c:"",'aria-pressed="'+((category||"All")===c)+'"')).join("")+'</div><div id="word-list"></div>'+
     (vocabTab==="course"?btn("moreWords","Show more words","secondary","","hidden aria-controls='word-list'"):"")+'</section>'

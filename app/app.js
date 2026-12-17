@@ -378,6 +378,14 @@ function handleAction(el){
       break
     }
     case "wordPage":case "family":followWord(action,value,el);break
+    case "reviewWords":startWordReview(value);break
+    case "revealCard":showReviewCard(true);break
+    case "rateCard":{
+      const key=reviewCards.shift()
+      if(key&&value==="again")reviewCards.push(key)
+      showReviewCard()
+      break
+    }
     case "wordBack":backToWords();break
     case "menu":menu=!menu;el.setAttribute("aria-expanded",menu);el.closest("aside").classList.toggle("expanded",menu);break
     case "section":view("lesson",n);break
