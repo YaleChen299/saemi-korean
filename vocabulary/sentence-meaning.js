@@ -240,8 +240,7 @@ function exampleKey(surface,sentence,owner){
 }
 function sentenceMeaning(sentence,translation,id,owner,dialogue=false){
   let wordIndex=0
-  const annotated=sentence.split(/([가-힣]+)/u).map(surface=>{
-    if(!/^[가-힣]+$/u.test(surface))return escapeHTML(surface)
+  const annotated=koreanTokens(escapeHTML(sentence),surface=>{
     const key=dialogue?dialogueEntry(surface,owner)?.key:exampleKey(surface,sentence,owner)
     const entry=vocabulary.words.get(key)
     let label=escapeHTML(surface)
@@ -254,7 +253,7 @@ function sentenceMeaning(sentence,translation,id,owner,dialogue=false){
     }
     return btn("previewWord",label,"word meaning-word",entry?.key||key||surface,
       'lang="ko" aria-haspopup="dialog" id="meaning-'+attr(id)+'-'+wordIndex+++'"')
-  }).join("")
+  })
   return '<details class="sentence-meaning"><summary>'+escapeHTML(lessonTranslation("Meaning"))+icon("down",16)+'</summary>'+
     '<p class="annotated-sentence" lang="ko">'+annotated+'</p>'+
     (translation?'<p>'+escapeHTML(lessonTranslation(translation))+'</p>':"")+'</details>'

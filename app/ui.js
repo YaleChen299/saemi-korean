@@ -38,7 +38,7 @@ function word(k,cls=""){
   return speakBtn(k,escapeHTML(k), "word "+cls+(/^[ㅏ-ㅣ]$/.test(k)?" vowel-letter":""),"Hear ",'lang="ko"')
 }
 function koreanTokens(html,render){
-  return html.replace(/([가-힣ㄱ-ㅎㅏ-ㅣ]+)([.,!?。！？]+)?/gu,(_,k,ending)=>
+  return html.replace(/([가-힣ㄱ-ㅎㅏ-ㅣ]+)((?:[.,!?;:…。，、！？：；)）\]】》」』”’]|&quot;|&#39;)+)?/gu,(_,k,ending)=>
     ending?'<span class="word-ending">'+render(k)+ending+'</span>':render(k))
 }
 function prose(text,playable=true){
