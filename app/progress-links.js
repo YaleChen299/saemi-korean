@@ -163,16 +163,30 @@ async function copyProgressLink(){
   try{await navigator.clipboard.writeText(field.value);notify("Link copied.")}
   catch{notify("Select and copy the link.")}
 }
-function progressReadFailed(){
-  pendingProgress=null
-  $("#dialog").close()
-  notify("Couldn't read that progress. Nothing was imported.")
+function clearProgressLink(){
   if(isProgressHash(location.hash)){
     const plainURL=new URL(location.href)
     plainURL.hash=""
     try{history.replaceState(history.state,"",plainURL)}
     catch{location.replace(plainURL)}
   }
+}
+function dismissProgressPreview(){
+  if(!pendingProgress)return
+  pendingProgress=null
+  clearProgressLink()
+}
+document.addEventListener("close",event=>{
+  if(event.target.id==="dialog"&&!event.target.open)dismissProgressPreview()
+},true)
+document.addEventListener("cancel",event=>{
+  if(event.target.id==="dialog")dismissProgressPreview()
+},true)
+function progressReadFailed(){
+  pendingProgress=null
+  $("#dialog").close()
+  notify("Couldn't read that progress. Nothing was imported.")
+  clearProgressLink()
 }
 async function previewProgress(source){
   const request=++previewRequest
@@ -220,7 +234,7 @@ function importProgress(){
   const last=pendingProgress.last
   pendingProgress=null
   $("#dialog").close()
-  try{history.replaceState(null,"",location.href.split("#")[0])}catch{}
+  clearProgressLink()
   start(last)
   notify(sessionOnly?"Progress imported for this visit only.":"Progress imported.")
 }

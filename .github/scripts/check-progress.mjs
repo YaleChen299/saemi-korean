@@ -16,10 +16,11 @@ export async function checkProgress(library){
   const file=new URL('../../app/progress-links.js',import.meta.url)
   const location={hash:'',href:'https://example.org/korean/'}
   const emptyDialog={open:false,close(){this.open=false}}
+  const listeners={}
   let message=''
   const context=vm.createContext({
     library,location,URL,atob,Blob,ReadableStream,DecompressionStream,TextDecoder,
-    document:{addEventListener(){}},$:()=>emptyDialog,btn:()=>"",
+    document:{addEventListener(type,listener){listeners[type]=listener}},$:()=>emptyDialog,btn:()=>"",
     modal(){emptyDialog.open=true},notify(text){message=text},
     history:{replaceState(_state,_title,url){location.href=url.href;location.hash=url.hash}}
   })
@@ -36,6 +37,15 @@ export async function checkProgress(library){
     assert.ok(emptyDialog.open)
     emptyDialog.close()
     context.importProgress()
+  }
+  for(const event of ['cancel','close']){
+    location.hash=plain([id,[row]])
+    location.href='https://example.org/korean/'+location.hash
+    await context.previewProgress()
+    listeners[event]({target:{id:'dialog',open:event==='cancel'}})
+    assert.equal(location.hash,'')
+    assert.equal(vm.runInContext('pendingProgress',context),null)
+    emptyDialog.close()
   }
   for(const fragment of [plain([id,[row,row]]),plain([id,[[...row,'extra']]]),
     plain([id,[[id,version,0,[],['w0','w0'],null,{},null]]]),
