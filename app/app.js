@@ -344,6 +344,8 @@ document.addEventListener("click",event=>{
 function handleAction(el){
   const {action,value=''}=el.dataset
   const n=Number(value), [i,j]=value.split("-").map(Number)
+  if(action==="rolePlay"){dialoguePractice.open(getBlock(n).rows);return}
+  if(action.startsWith("dialogue")){dialoguePractice.act(action,el);return}
   if(action==="rule"){showRule(value);return}
   if(action==="say"){playKorean(value,el);return}
   if(["mode","section","close","openLesson"].includes(action))$("#dialog").close()

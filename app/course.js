@@ -32,7 +32,7 @@ function courseIndex(){
 function courseBlock(b,i,v){
   const show=(label,inside)=>'<details><summary>'+escapeHTML(label)+icon("down",16)+'</summary>'+inside+'</details>'
   switch(b.type){
-    case "exchange":return sceneStrip()+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"'):"")+b.rows.map(([who,k,en],rowIndex)=>
+    case "exchange":return sceneStrip()+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map(([who,k,en],rowIndex)=>
       '<div class="dialogue"><b>'+who+'</b><div><div class="korean">'+prose(k)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")
     case "breakdown":{
       const exchange=lesson.sections.flatMap(s=>s.blocks).filter(block=>block.type==="exchange").flatMap(block=>block.rows).find(([,ko])=>ko===b.line)

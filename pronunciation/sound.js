@@ -63,14 +63,15 @@ function playKorean(text,button,onEnded,row=null){
   const token=audioToken
   playingButton=button
   button.classList.add("playing")
-  if(onEnded)setDialoguePlaying(button,true)
+  if(button.dataset.action==="playExchange")setDialoguePlaying(button,true)
   function done(){
     if(token!==audioToken)return
     clearTimeout(speechTimer)
     setSpeakingTurn(null)
     button.classList.remove("playing")
     playingButton=activeAudio=null
-    if(onEnded){setDialoguePlaying(button,false);onEnded()}
+    if(button.dataset.action==="playExchange")setDialoguePlaying(button,false)
+    onEnded?.()
   }
   function unavailable(){
     if(token!==audioToken)return
