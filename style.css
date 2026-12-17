@@ -484,11 +484,9 @@ nav{gap:clamp(12px,2vw,28px)}
 .meaning-word .inline-hanja{font-size:.85em;color:var(--muted)}
 .dialogue,.sample,.hear,.boundary,.rule-sample{display:flex;align-items:center;gap:14px;padding:15px 0}
 .dialogue[data-speaking],.example[data-speaking]{background:var(--mint);box-shadow:inset 4px 0 var(--green)}
-.dialogue[data-speaking]>b{outline:2px solid var(--green)}
 .dialogue+.dialogue,.sample+.sample,.hear+.hear{border-top:1px solid var(--hair)}
-.dialogue>b{display:grid;place-items:center;align-self:flex-start;border-radius:50%;height:30px;min-width:30px;background:var(--mint);color:var(--green)}
-.dialogue:nth-child(odd)>b{background:var(--blue-wash);color:var(--blue)}
 .dialogue .listen,.sample .listen,.boundary>.word,.rule-sample .listen{margin-left:auto}
+.dialogue-speaker{display:inline-flex;align-items:center;gap:6px;margin-bottom:6px;font-size:.9rem;color:var(--deep)}
 .dialogue>div,.sample>div,.hear details,.scene-word{min-width:0}
 .example>div{min-width:0;overflow-wrap:anywhere}
 .sentence-meaning,.dialogue details,.reading-guide{border:none;padding:0}
@@ -607,7 +605,6 @@ nav{gap:clamp(12px,2vw,28px)}
   .scene-word strong{font-size:1rem}
   .practice .chips button{font-size:.85rem}
   .practice .korean{font-size:1.03rem}
-  .dialogue>b{min-width:23px;height:23px;font-size:.82rem}
   .campus{gap:8px;padding:9px}
   dialog{padding:18px}
 }

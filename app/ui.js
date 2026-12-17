@@ -14,6 +14,7 @@ const icons = {
   down:'<path d="m6 9 6 6 6-6"/>',bookmark:'<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/>',
   level:'<path stroke-width="3" d="M5 19v-3m7 3v-8m7 8V5"/>',
   clock:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+  person:'<circle cx="12" cy="7" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/>',
   sound:'<path d="M3 9h4l5-4v14l-5-4H3zM16 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>',
   check:'<path d="m5 12 4.5 4.5L19 7"/>',close:'<path d="m6 6 12 12M6 18 18 6"/>',
   bulb:'<path d="M9 18v-2c0-2-4-3-4-8a7 7 0 0 1 14 0c0 5-4 6-4 8v2zm1 3h4M12 17v-6m-2-2 2 2 2-2"/>',

@@ -23,6 +23,16 @@ function teachingBlock(b,i){
 function exchangeRows(block){
   return block.speakers?block.rows.map(([ko,en],i)=>[block.speakers[i],ko,en]):block.rows
 }
+// Reuse the two names learners meet in the Intro for anonymous A/B turns.
+function dialogueSpeakerName(role){
+  if(role==="A")return "유나 (A)"
+  if(role==="B")return "민준 (B)"
+  return role
+}
+function dialogueSpeakerLabel(role){
+  const punctuation=explanationLanguage==="zh-Hans"?"：":":"
+  return '<strong class="dialogue-speaker">'+icon("person",16)+'<span>'+escapeHTML(dialogueSpeakerName(role))+punctuation+'</span></strong>'
+}
 function conversationControls(block,index){
   const playback=block.rows.length>1
     ? btn("playExchange",icon("play",16)+"Play all","secondary compact",index,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",index)

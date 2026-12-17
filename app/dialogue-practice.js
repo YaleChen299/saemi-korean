@@ -23,7 +23,7 @@ const dialoguePractice=(()=>{
     close();stopSound()
     session={rows,index:0}
     const options=rows.map((_,i)=>'<option value="'+i+'">'+(i+1)+'</option>')
-    const roles=[...new Set(rows.map(r=>r[0]))].map(role=>'<option value="'+escapeHTML(role)+'">'+label("Play "+role,"扮演 "+role)+'</option>').join("")
+    const roles=[...new Set(rows.map(r=>r[0]))].map(role=>'<option value="'+escapeHTML(role)+'">'+label("Play "+dialogueSpeakerName(role),"扮演 "+dialogueSpeakerName(role))+'</option>').join("")
     modal("Speaking practice",'<div class="speaking-panel"><label>'+label("Practice mode","练习方式")+' <select name="role"><option value="">'+label("Shadow both speakers","跟读整段对话")+'</option>'+roles+'</select></label>'+
       '<div class="practice-settings"><label>'+label("From line","起始句")+' <select name="from">'+options.join("")+'</select></label><label>'+label("Through line","结束句")+' <select name="to">'+options.map((o,i)=>i===rows.length-1?o.replace("<option","<option selected"):o).join("")+'</select></label>'+
       '<label>'+label("Pause","句间停顿")+' <select name="delay"><option value="500">'+label("0.5 s","0.5 秒")+'</option><option value="1500">'+label("1.5 s","1.5 秒")+'</option><option value="3000">'+label("3 s","3 秒")+'</option></select></label><label class="dialogue-repeat"><input type="checkbox" name="loop"> '+label("Repeat range","循环所选片段")+'</label></div>'+
@@ -45,7 +45,7 @@ const dialoguePractice=(()=>{
     const {rows,index}=session,[role,text]=rows[index]
     const pane=dialog().querySelector(".practice-turn")
     const mine=field("role").value===role
-    pane.innerHTML='<strong>'+escapeHTML(role)+' · '+(index+1)+'</strong><p>'+(mine?label("Your turn. Say your reply aloud.","轮到你了，请说出你的回答。"):escapeHTML(text))+'</p>'+
+    pane.innerHTML=dialogueSpeakerLabel(role)+' <small>'+label('Line '+(index+1),'第 '+(index+1)+' 句')+'</small><p>'+(mine?label("Your turn. Say your reply aloud.","轮到你了，请说出你的回答。"):escapeHTML(text))+'</p>'+
       (mine?'<div class="practice-buttons">'+btn("dialogueModel",label("Hear the model","听示范"),"secondary")+btn("dialogueNext",label("Continue","继续"),"primary")+'</div>':"")
     if(!mine){
       const button=dialog().querySelector('[data-action="dialogueStart"]')
