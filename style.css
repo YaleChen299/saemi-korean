@@ -670,3 +670,8 @@ nav{gap:clamp(12px,2vw,28px)}
 
 .syllable-chunk{justify-items:center;width:100%}
 .syllable-chunk [lang="ko"]{font-size:clamp(2rem,9vw,2.85rem);line-height:1.2}
+
+.about-features dl{display:grid;gap:1rem;padding:0;margin:1rem 0}
+.about-features dl>div{border-inline-start:3px solid var(--scene-line);padding-inline-start:1rem}
+.about-features dt{font-weight:700}
+.about-features dd{margin:.25rem 0 0;color:var(--copy);line-height:1.65}

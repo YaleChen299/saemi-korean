@@ -10,6 +10,14 @@ const aboutCopy={
     soundText:"先试着念念 학교 和 학생，再点下面的韩文听一听。학교 读作 [학꾜]；학생 则读作 [학쌩]。两个词里，학 末尾的 ㄱ 都会让后面的辅音变成紧音。汉字帮你记住词义，听整词和例句能让你把它说出口。",
     origin:"这些词又是从哪儿来的？",
     originText:"碰到生词时，先问一句：它是怎么来的？比如 물 是韩语固有词，意思是“水”；수（水）则是汉字“水”的韩语读音。两者意思相关，来历不同。再比如 커피（咖啡）借自英语 coffee。词条里的例句让你看到这些词在日常对话里怎么用。",
+    features:"可以怎样用 새미 学韩语？",
+    highlights:[
+      ["从一个音节拼起","打开入门课，分别听 하 和 루，再连起来读 하루。用拼字练习换一个元音，看看音节怎么变；展开笔顺练习，跟着一笔一笔写。"],
+      ["把一句话拆开听","在第 02 课的造句练习里，加上时间或地点，逐块听自己拼出的句子，再听整句。打开例句的“意思”，点韩文词语就能查词，关掉词条就能接着读。"],
+      ["接过对话中的一个角色","先听完整段对话，再打开“口语练习”，选一个角色。轮到你时，先自己接话，再听示范。需要多练一句时，可以选中那一段循环播放。"],
+      ["从听懂到自己说","做听力题时，先听清对方说了什么，再选答案。到了口语任务，试着先按自己的想法说一遍，再打开示范，用自查清单看看有没有把意思说全。"],
+      ["把想记的词留到明天","查词时随手收藏。在词汇页打开“复习收藏的单词”，先凭记忆作答，再翻卡核对。想换手机接着学时，用进度链接或二维码带走这次的学习记录。"]
+    ],
     brand:"새미 和那一小口泉水",
     brandText:"샘 是韩语固有词，指泉眼。接上主格助词 이，샘이 连读成 [새미]。我们把这个读音写成名字「새미」。再看看 미：方方的 ㅁ 围出一池泉水，小水滴从水面探出头来。",
     subtitleText:"副标题「어원 한 모금」里，어원（語源）是“词源”，한 모금 是喝水时的“一口”。合起来，可以理解成“抿一口词源”：今天弄懂一个字，下次遇到带这个字的新词，就多了一条线索。",
@@ -25,6 +33,14 @@ const aboutCopy={
     soundText:"Try reading 학교 and 학생 aloud, then tap each word to listen. 학교 is pronounced [학꾜] and 학생 is pronounced [학쌩]. In both words, the final ㄱ of 학 makes the next consonant tense. The character helps you remember the meaning. Listening helps you recognize the whole word in conversation.",
     origin:"Where else do words come from?",
     originText:"물 is the native Korean word for water. 수 is the Korean reading of 水. They share a meaning and have different histories. 커피 (coffee) took another route into Korean, from English. Each vocabulary entry gives you examples so you can see how the word is used.",
+    features:"Ways to practise with 새미",
+    highlights:[
+      ["Build a syllable","In the Intro, listen to 하 and 루 separately, then read 하루 as a word. Change a vowel in the composer to see how the block changes, or open stroke order and trace a letter."],
+      ["Read a sentence in chunks","In Unit 02’s sentence builder, add a time or place. Listen to each part, then play the sentence you built. Open Meaning under an example and tap a Korean word to look it up without losing your place."],
+      ["Take a part in a conversation","Listen to a dialogue, then open Speaking practice and choose a role. Give your reply before playing the model. Select a short range to repeat any lines you want to practise together."],
+      ["Go from listening to speaking","In a listening quiz, use what you hear to choose an answer. For a speaking task, try your own response before opening the model. Use the self-check to see whether you got your message across."],
+      ["Come back to the words you want to keep","Bookmark a word as you read. In Vocabulary, choose Review saved words and try to recall each card before revealing it. To continue on your phone, carry your progress over with a link or QR code."]
+    ],
     brand:"The spring inside 새미",
     brandText:"샘 is a native Korean word for a spring. Add the subject particle 이 and 샘이 sounds like [새미], which we chose as the spelling of the name. Look inside 미 in the logo: the square ㅁ holds a little pool, with a droplet peeking above the water.",
     subtitleText:"The subtitle 어원 한 모금 means “a sip of etymology.” 어원 (語源) means word origin, and 한 모금 is a sip. One sip might be learning 學 today and recognizing it in a different word tomorrow.",
@@ -40,5 +56,6 @@ function aboutPage(){
     '<h2>'+copy.sound+'</h2><p>'+copy.soundText+'</p><div class="actions">'+
     ["학교","학생"].map(word=>speakBtn(word,'<span lang="ko">'+word+'</span>'+icon("sound",17))).join("")+'</div>'+
     '<h2>'+copy.origin+'</h2><p>'+copy.originText+'</p>'+
+    '<section class="about-features"><h2>'+copy.features+'</h2><dl>'+copy.highlights.map(([title,intro])=>'<div><dt>'+escapeHTML(title)+'</dt><dd>'+escapeHTML(intro)+'</dd></div>').join("")+'</dl></section>'+
     '<h2>'+copy.brand+'</h2><p>'+copy.brandText+'</p><p>'+copy.subtitleText+'</p></article>'
 }
