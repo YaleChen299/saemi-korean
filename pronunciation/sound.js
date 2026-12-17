@@ -14,8 +14,13 @@ for(const [i,vowel] of [...hangulVowels].entries()){
 const settings=loadLocal("audio",{rate:1,voice:""})
 const rates=[0.6,0.8,1,1.2]
 const voices=()=>synth?.getVoices().filter(v=>/^ko([-_]|$)/i.test(v.lang))||[]
+// Some browsers populate voices only after the first request.
+synth?.getVoices()
 let activeAudio=null, audioToken=0, playingButton, speechTimer
+let pendingVoiceRetry=null
 function stopSound(){
+  if(pendingVoiceRetry)synth?.removeEventListener?.("voiceschanged",pendingVoiceRetry)
+  pendingVoiceRetry=null
   ++audioToken
   clearTimeout(speechTimer)
   playingButton?.classList.remove("playing")
@@ -54,6 +59,7 @@ function playKorean(text,button){
     }
     notify(transcript+'Korean audio unavailable. '+btn("help","Set up a voice","text-btn"),8000)
   }
+  let waitedForVoices=false
   function speak(){
     if(token!==audioToken)return
     if(!synth||!window.SpeechSynthesisUtterance)return unavailable()
@@ -62,7 +68,20 @@ function playKorean(text,button){
       const v=list.find(v=>settings.voice&&v.voiceURI===settings.voice)
         ||list.find(v=>/google/i.test(v.name)||/google/i.test(v.voiceURI))
         ||list.find(v=>v.localService)||list[0]
-      if(!v&&synth.getVoices().length)return unavailable()
+      if(!v){
+        if(synth.getVoices().length||waitedForVoices)return unavailable()
+        waitedForVoices=true
+        const retry=()=>{
+          clearTimeout(speechTimer)
+          synth.removeEventListener?.("voiceschanged",retry)
+          pendingVoiceRetry=null
+          speak()
+        }
+        pendingVoiceRetry=retry
+        synth.addEventListener?.("voiceschanged",retry)
+        speechTimer=setTimeout(retry,450)
+        return
+      }
       const msg=new SpeechSynthesisUtterance(owner.speech?.[text]||letterSpeech[text]||text)
       msg.lang="ko-KR"
       if(v)msg.voice=v
