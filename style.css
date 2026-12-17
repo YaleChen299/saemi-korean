@@ -478,6 +478,7 @@ nav{gap:clamp(12px,2vw,28px)}
 .library-choice small{margin-left:auto;white-space:nowrap;color:var(--muted)}
 .library-choice.on{background:var(--mint)}
 .library-choice+.library-choice{margin-top:2px}
+.word-ending{white-space:nowrap}
 .word.vowel-letter{background:var(--mint);border-radius:.3em;padding-inline:.25em}
 .annotated-sentence{line-height:1.9}
 .meaning-word .inline-hanja{font-size:.85em;color:var(--muted)}

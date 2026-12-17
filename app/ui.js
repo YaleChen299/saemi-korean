@@ -37,9 +37,13 @@ function speakBtn(text,html,cls="",label="Hear ",attrs=""){
 function word(k,cls=""){
   return speakBtn(k,escapeHTML(k), "word "+cls+(/^[ㅏ-ㅣ]$/.test(k)?" vowel-letter":""),"Hear ",'lang="ko"')
 }
+function koreanTokens(html,render){
+  return html.replace(/([가-힣ㄱ-ㅎㅏ-ㅣ]+)([.,!?。！？]+)?/gu,(_,k,ending)=>
+    ending?'<span class="word-ending">'+render(k)+ending+'</span>':render(k))
+}
 function prose(text){
   return String(lessonTranslation(text)).split("**").map((part,i)=>{
-    let html = escapeHTML(part).replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+/gu, k=>word(k))
+    let html = koreanTokens(escapeHTML(part),k=>word(k))
     return i%2 ? "<strong>"+html+"</strong>" : html
   }).join("")
 }

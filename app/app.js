@@ -96,7 +96,7 @@ function sectionPage(){
     btn("complete",icon("check",19)+(last?(state.quiz?.finished?"Finish & see results":"Finish & take quiz"):(complete?"Continue":"Mark complete & continue")),"primary")+'</div></article></div>'
 }
 function renderExample([ko,en,roles=[]],owner=lesson){
-  const parts=ko.split(/\s+/).map((part,i)=>escapeHTML(part).replace(/[가-힣]+/gu,k=>word(k,roles[i]||"plain")))
+  const parts=ko.split(/\s+/).map((part,i)=>koreanTokens(escapeHTML(part),k=>word(k,roles[i]||"plain")))
   return '<div class="example"><div><div class="korean">'+parts.join(" ")+'</div><div class="meaning">'+prose(en)+'</div>'+guide(ko,owner)+'</div>'+listen(ko)+'</div>'
 }
 function roleTile([role,ko,en,art,label=role]){
