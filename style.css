@@ -572,6 +572,8 @@ nav{gap:clamp(12px,2vw,28px)}
 .hear .guide-line{padding-bottom:12px}
 .task .criterion{display:flex;align-items:baseline;line-height:1.45;gap:10px;padding:7px 0;color:var(--copy)}
 .criterion input{width:18px;height:18px;flex:none;align-self:flex-start;accent-color:var(--green);cursor:pointer}
+.dialogue-repeat{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.dialogue-repeat input{width:auto;margin:0;accent-color:var(--green)}
 .criterion input:focus-visible{outline:2px solid var(--focus)!important}
 .timespan{height:16px;background:var(--clock-track);margin:20px 0;position:relative;border-radius:6px}
 .timespan span{display:block;height:100%;position:absolute;background:#76ccb1;border-inline:4px solid var(--green);border-radius:5px}

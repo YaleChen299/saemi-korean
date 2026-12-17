@@ -71,7 +71,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
 })
 
 Object.assign(lessonLocales["zh-Hans"].lessons["descriptions"], {
-  "Several bags look alike. Describe yours precisely enough that someone else can pick it out.": "几只包看起来很像。你得说得够具体，让别人能找出哪只是你的。",
+  "Several bags look alike. Describe yours precisely enough that someone else can pick it out.": "几个包看起来很像。试着描述自己的包，让别人能把它找出来。",
   "You can describe a bag by its appearance. Next, identify a book by something you did with it.": "会说包的样子以后，下一课用“读过”“正在读”等动作来说明是哪本书。",
   "Compare 小包 and 在那里的包. Korean puts both descriptions first: 작은 가방 and 저기 있는 가방.": "比较“小包”和“在那里的包”。韩语也先描述，再说东西：작은 가방、저기 있는 가방。",
   "小さいかばん and 작은 가방 have the same order. Learn the Korean pair 작아요 and 작은 so you can both identify and describe it.": "小さいかばん 和 작은 가방 词序相同。把 작아요 和 작은 成对记，既会说“包很小”，也会说“小包”。",

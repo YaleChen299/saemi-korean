@@ -142,7 +142,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
 })
 
 Object.assign(lessonLocales["zh-Hans"].lessons["sound-lab"], {
-  "The spelling 꽃 stays on the page. Predict what your ear will hear at a pause, before a particle and inside a compound.": "纸上的 꽃 没有变。分别猜猜：停下来时、接助词时、组成复合词时，会听到什么？",
+  "The spelling 꽃 stays on the page. Predict what your ear will hear at a pause, before a particle and inside a compound.": "꽃 的写法一样，读音却会变。猜猜它单独念、后面接助词、跟别的词组成复合词时，各怎么读。",
   "Use the sound rules during your final outing. Listen for what changed, then repair the plan aloud.": "最后一次出游时用上这些音变规则。听出哪里有变，再开口调整计划。",
   "你好 shows how neighbours can affect pronunciation. For 국물, check the consonants touching at the boundary, rather than looking for a tone change.": "“你好”的读音会受相邻音节影响。看 국물 时，要找的是交界处哪两个辅音相遇，不能套用汉语变调规则。",
   "A familiar word may sound different inside a compound in Japanese too. Predict each Korean example from its particular boundary and rule.": "日语里熟悉的词进入复合词也可能变音。分析韩语时，仍要找准这个词的边界和适用的音变规则。",

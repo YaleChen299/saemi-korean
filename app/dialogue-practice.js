@@ -23,12 +23,12 @@ const dialoguePractice=(()=>{
     close();stopSound()
     session={rows,index:0}
     const options=rows.map((_,i)=>'<option value="'+i+'">'+(i+1)+'</option>')
-    const roles=[...new Set(rows.map(r=>r[0]))].map(role=>'<option>'+escapeHTML(role)+'</option>').join("")
-    modal("Speaking practice",'<label>'+label("Your role","你来扮演")+' <select name="role"><option value="">'+label("Shadow both speakers","跟读双方台词")+'</option>'+roles+'</select></label>'+
+    const roles=[...new Set(rows.map(r=>r[0]))].map(role=>'<option value="'+escapeHTML(role)+'">'+label("Play "+role,"扮演 "+role)+'</option>').join("")
+    modal("Speaking practice",'<label>'+label("Practice mode","练习方式")+' <select name="role"><option value="">'+label("Shadow both speakers","跟读整段对话")+'</option>'+roles+'</select></label>'+
       '<div class="chips"><label>'+label("From line","起始句")+' <select name="from">'+options.join("")+'</select></label><label>'+label("Through line","结束句")+' <select name="to">'+options.map((o,i)=>i===rows.length-1?o.replace("<option","<option selected"):o).join("")+'</select></label>'+
-      '<label>'+label("Pause","句间停顿")+' <select name="delay"><option value="500">0.5 s</option><option value="1500">1.5 s</option><option value="3000">3 s</option></select></label><label><input type="checkbox" name="loop"> '+label("Repeat range","循环所选片段")+'</label></div>'+
+      '<label>'+label("Pause","句间停顿")+' <select name="delay"><option value="500">'+label("0.5 s","0.5 秒")+'</option><option value="1500">'+label("1.5 s","1.5 秒")+'</option><option value="3000">'+label("3 s","3 秒")+'</option></select></label><label class="dialogue-repeat"><input type="checkbox" name="loop"> '+label("Repeat range","循环所选片段")+'</label></div>'+
       '<div role="status" class="practice-turn"></div><div class="actions">'+btn("dialogueStart",label("Start practice","开始练习"),"primary")+btn("dialogueStop",label("Stop","停止"),"secondary")+'</div>'+
-      (navigator.mediaDevices?.getUserMedia&&window.MediaRecorder?'<details><summary>'+label("Record and compare","录下自己的回答，听听看")+icon("down",16)+'</summary><p>'+label("The recording stays on this device until you close this practice.","录音只留在本机，关闭练习后即清除。")+'</p>'+btn("dialogueRecord",label("Record my voice","录音"),"secondary")+' <span class="mic-status" role="status"></span><div class="recording"></div></details>':""))
+      (navigator.mediaDevices?.getUserMedia&&window.MediaRecorder?'<details><summary>'+label("Record and compare","录下自己的声音，和示范对照")+icon("down",16)+'</summary><p>'+label("The recording stays on this device until you close this practice.","录音只留在本机，关闭练习后即清除。")+'</p>'+btn("dialogueRecord",label("Record my voice","录音"),"secondary")+' <span class="mic-status" role="status"></span><div class="recording"></div></details>':""))
   }
   function halt(){
     clearTimeout(timer);stopSound()
