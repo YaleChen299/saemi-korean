@@ -695,3 +695,27 @@ nav{gap:clamp(12px,2vw,28px)}
   .practice-settings .dialogue-repeat{grid-column:1/-1;min-height:32px}
   .practice-settings label:has([name="delay"]){grid-column:1/-1}
 }
+
+.syllable-workshop{border:1px solid var(--scene-line);border-radius:14px;padding:clamp(12px,3vw,22px)}
+.syllable-workshop .tile-instruction,.syllable-workshop output small{font-size:.9rem;color:var(--muted)}
+.letter-tiles,.stroke-controls,.composition-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.letter-tiles button{min-width:44px;min-height:44px;padding:6px 10px;border:1px solid var(--control-line);border-radius:10px;background:var(--surface);touch-action:none;user-select:none;cursor:grab}
+.letter-tiles button[aria-pressed=true]{background:var(--mint);border-color:var(--green);color:var(--deep)}
+.letter-tiles button[data-dragged]:active{position:relative;z-index:2;cursor:grabbing}
+.syllable-workshop output.drop-ready{outline:2px solid var(--green)}
+.composition-line{gap:12px;margin-bottom:6px}
+.block-layout{display:inline-grid;width:68px;height:68px;gap:2px;font-size:1.3rem;font-weight:700}
+.block-layout span{display:grid;place-items:center;border-radius:4px;color:var(--deep);background:var(--surface)}
+.block-layout .cell-initial{grid-area:i}
+.block-layout .cell-below{grid-area:b}
+.block-layout .cell-right{grid-area:r}
+.block-layout .cell-final{grid-area:f}
+.block-layout.side{grid-template-areas:"i r"}.block-layout.side.with-final{grid-template-areas:"i r" "f f"}
+.block-layout.stacked{grid-template-areas:"i" "b"}.block-layout.stacked.with-final{grid-template-areas:"i" "b" "f"}
+.block-layout.mixed{grid-template-areas:"i r" "b r"}.block-layout.mixed.with-final{grid-template-areas:"i r" "b r" "f f"}
+.letter-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(90px,100%),1fr));gap:10px;margin-bottom:16px}
+.syllable-workshop label{display:grid;gap:4px;min-width:0}
+.stroke-controls{align-items:end;gap:16px}
+.stroke-guide .outline{opacity:.09}
+.stroke-guide .ink{stroke:var(--deep)}
+.stroke-guide .stroke-start{fill:var(--green);stroke:var(--surface);stroke-width:1}

@@ -15,7 +15,7 @@ window.HARU_LESSONS.push({
         {type:"syllables",readChunks:true,words:[
           ["하루","a day","ha ru","day"],["나무","tree","na mu","tree"],["바다","sea","ba da","sea"]
         ]},
-        {type:"composer"},
+        {type:"composer", start:"가", focus:"vowel", tiles:"ㅏㅗㅜ", stroke:"ㅏ", prompt:"Start with 가. Swap ㅏ for ㅗ. Where did the vowel move? Say both blocks, then listen."},
         {type:"tip",title:"Try it",text:"Tap 하, then 루. Say the two sounds together before you play 하루. Switch to 나무 or 바다 and try again."},
         {type:"subhead",text:"Where do the letters go?"},
         {type:"text",text:"Read the blocks from left to right. Inside a block, start with the consonant. The shape of the vowel tells you where to look next."},
@@ -35,6 +35,7 @@ window.HARU_LESSONS.push({
         {type:"subhead",text:"Vowels underneath"},
         {type:"letters",rows:[["ㅗ","오","o"],["ㅛ","요","yo"],["ㅜ","우","u"],["ㅠ","유","yu"],["ㅡ","으","eu"]]},
         {type:"text",text:"Round your lips for 오, then bring them closer together for 우. Hold 우 and spread your lips while keeping your tongue high. Listen to 으 and try to match it."},
+        {type:"composer", start:"아", focus:"vowel", tiles:"ㅏㅑㅓㅕㅗㅛㅜㅠㅡㅣ", stroke:"ㅜ", prompt:"Make 우 and 유. Keep ㅇ in place and change only the vowel. Read the two blocks together as 우유."},
         {type:"tip",title:"Spot the extra stroke",text:"Play 아 and 야, then 우 and 유. A second short stroke adds a “y” sound in these pairs."},
         {type:"subhead",text:"Read a whole word"},
         {type:"text",text:"Try 우유. Both blocks start with silent ㅇ. Say 우 and 유 in two beats and you’ve just said **milk**."},
@@ -49,6 +50,7 @@ window.HARU_LESSONS.push({
         {type:"letters",rows:[["ㄱ","가","ga"],["ㄴ","나","na"],["ㄷ","다","da"],["ㄹ","라","ra"],["ㅁ","마","ma"]]},
         {type:"letters",rows:[["ㅂ","바","ba"],["ㅅ","사","sa"],["ㅇ","아","a"],["ㅈ","자","ja"],["ㅎ","하","ha"]]},
         {type:"text",text:"Say 나, then 마. For ㄴ, touch the ridge behind your front teeth with your tongue. For ㅁ, close your lips. Now put 나 and 무 together to read 나무."},
+        {type:"composer", start:"라", focus:"initial", tiles:"ㄹㅂㅅㅈ", stroke:"ㄹ", prompt:"Keep ㅏ and build 라, 바, 사 and 자. Open the stroke guide and trace the consonant you just used."},
         {type:"subhead",text:"Four sounds with a puff of air"},
         {type:"letters",rows:[["ㅋ","카","ka"],["ㅌ","타","ta"],["ㅍ","파","pa"],["ㅊ","차","cha"]]},
         {type:"tip",title:"Use your palm",text:"Hold a hand near your mouth. Try 가 and 카, then 바 and 파. Aim for a stronger puff of air on 카 and 파."},
@@ -65,6 +67,7 @@ window.HARU_LESSONS.push({
           ["우산","umbrella","u san","umbrella"],["가방","bag","ga bang","bag"],["하늘","sky","ha neul","sky"]
         ]},
         {type:"text",text:"Find the bottom letter in the second block of each word. In 산 it’s ㄴ. In 방, ㅇ sounds like “ng” in “sing.” In 늘, ㄹ sounds like an “l.”"},
+        {type:"composer", start:"사", focus:"final", tiles:" ㄴㅁㅇㄹ", stroke:"ㄴ", prompt:"Add ㄴ to turn 사 into 산. Listen, then remove the final and say what changed."},
         {type:"tip",title:"Is the bottom letter a vowel?",text:"Look at 무 and 물. In 무 the bottom letter is ㅜ, a vowel. Only 물 has a final consonant, the ㄹ below ㅜ."},
         {type:"subhead",text:"Why call it 받침?"},
         {type:"text",text:"받치다 means “to support from below.” Adding ㅁ to the stem 받치 gives the noun 받침. Think of the final consonant as the support under the rest of the block."},

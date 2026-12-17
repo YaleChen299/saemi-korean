@@ -151,7 +151,7 @@ function blockHTML(b,i){
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
     case "examples":return (b.speakers?conversationControls(b,i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j,b.speakers?.[j])).join("")
     case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
-    case "composer":return hangulComposer.html()
+    case "composer":return hangulComposer.html(b)
     case "syllables":return syllableDiagram(b.words,v??0,i,b.readChunks)
     case "letters":return b.rows.map(([letter,ko,hint])=>
       '<div>'+word(letter)+speakBtn(ko,'<span lang="ko">'+escapeHTML(ko)+'</span>'+icon("sound",15),"text-btn")+

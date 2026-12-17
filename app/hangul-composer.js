@@ -16,25 +16,102 @@ const hangulComposer=(()=>{
     ㅡ:["M10 40H70"],ㅣ:["M40 9V70"]
   }
   const text=(en,zh)=>explanationLanguage==="zh-Hans"?zh:en
-  function select(name,title,letters){
-    return '<label>'+title+' <select name="'+name+'">'+[...letters].map(k=>'<option value="'+k+'">'+(k===" "?text("None","无"):k)+'</option>').join("")+'</select></label>'
+  const mixed={ㅘ:"ㅗㅏ",ㅙ:"ㅗㅐ",ㅚ:"ㅗㅣ",ㅝ:"ㅜㅓ",ㅞ:"ㅜㅔ",ㅟ:"ㅜㅣ",ㅢ:"ㅡㅣ"}
+  function select(name,title,letters,selected){
+    const options=[...letters].map(k=>'<option value="'+k+'"'+(k===selected?' selected':'')+'>'+ (k===" "?text("None","无"):k)+'</option>').join("")
+    return '<label>'+title+'<select name="'+name+'">'+options+'</select></label>'
   }
-  function result(root){
-    const value=k=>root.querySelector('[name="'+k+'"]').value
-    const i=value("initial"),v=value("vowel"),f=value("final")
-    const syllable=String.fromCharCode(0xac00+(initials.indexOf(i)*21+hangulVowels.indexOf(v))*28+finals.indexOf(f))
-    const placement="ㅗㅛㅜㅠㅡ".includes(v)?text("The vowel sits below the initial.","元音在声母下方。"):
-      "ㅘㅙㅚㅝㅞㅟㅢ".includes(v)?text("The vowel extends below and to the right.","复合元音占据下方和右侧。"):text("The vowel sits to the right.","元音在声母右侧。")
-    root.querySelector("output").innerHTML='<strong lang="ko">'+syllable+'</strong> '+listen(syllable)+'<p>'+placement+(f===" "?"":text(" The final goes underneath.","收音写在整个音节底部。"))+'</p>'
+  function layout(initial,vowel,final){
+    const compound=mixed[vowel]
+    const below="ㅗㅛㅜㅠㅡ".includes(vowel)
+    const shape=compound?"mixed":below?"stacked":"side"
+    const cell=(position,letter)=>'<span class="cell-'+position+'">'+letter+'</span>'
+    const parts=cell("initial",initial)+(compound?cell("below",compound[0])+cell("right",compound[1]):cell(below?"below":"right",vowel))
+    return '<span aria-hidden="true" class="block-layout '+shape+(final===" "?"":" with-final")+'">'+parts+(final===" "?"":cell("final",final))+'</span>'
+  }
+  function result(initial,vowel,final){
+    const syllable=String.fromCharCode(0xac00+(initials.indexOf(initial)*21+hangulVowels.indexOf(vowel))*28+finals.indexOf(final))
+    const position=mixed[vowel]?text("Vowel below and to the right","元音占下方和右侧"):
+      "ㅗㅛㅜㅠㅡ".includes(vowel)?text("Vowel below","元音在下"):text("Vowel on the right","元音在右")
+    return '<div class="composition-line">'+layout(initial,vowel,final)+icon("equals",18)+'<strong lang="ko">'+syllable+'</strong>'+listen(syllable)+'</div><small>'+position+(final===" "?"":text(" · final at the bottom"," · 收音在最下方"))+'</small>'
   }
   function draw(root){
     const letter=root.querySelector('[name="stroke"]').value
-    root.querySelector(".stroke-guide").innerHTML=strokes[letter].map((d,i)=>'<svg viewBox="0 0 80 80" role="img" aria-label="'+letter+' '+(i+1)+'">'+strokes[letter].slice(0,i).map(p=>'<path class="past" d="'+p+'"/>').join("")+'<path class="ink" pathLength="1" style="animation-delay:'+i*.55+'s" d="'+d+'"/><text x="3" y="12">'+(i+1)+'</text></svg>').join("")
+    const paths=strokes[letter]
+    root.querySelector(".stroke-guide").innerHTML=paths.map((d,i)=>{
+      const [,x,y]=d.match(/^M([\d.]+) ([\d.]+)/)
+      const background=paths.map((p,j)=>'<path class="'+(j<i?'past':'outline')+'" d="'+p+'"/>').join("")
+      const title=text('Stroke '+(i+1)+' of '+paths.length,'第 '+(i+1)+' 笔，共 '+paths.length+' 笔')
+      return '<svg viewBox="0 0 80 80" role="img" aria-label="'+letter+' · '+title+'">'+background+'<path class="ink" pathLength="1" style="animation-delay:'+i*.65+'s" d="'+d+'"/><circle class="stroke-start" cx="'+x+'" cy="'+y+'" r="3"/><text x="4" y="12">'+(i+1)+'</text></svg>'
+    }).join("")
   }
-  function html(){
-    return '<div class="composer"><h3>'+text("Build a syllable","拼一个音节")+'</h3><p>'+text("Start with 가. Change the vowel to ㅗ, then add ㄴ at the bottom. Read each block before playing it.","先读 가，把元音换成 ㅗ，再添上收音 ㄴ。每拼一个音节，先读一遍，再听读音。")+'</p><div class="chips">'+select("initial",text("Initial","声母"),initials)+select("vowel",text("Vowel","元音"),hangulVowels)+select("final",text("Final","收音"),finals)+'</div><output aria-live="polite"><strong lang="ko">가</strong> '+listen("가")+'</output><details><summary>'+text("Practice stroke order","练习笔顺")+icon("down",16)+'</summary><p>'+text("Trace each highlighted stroke in sequence.","按编号依次写出每格中颜色较深的一笔。")+'</p>'+select("stroke",text("Letter","字母"),Object.keys(strokes).join(""))+btn("drawStrokes",text("Replay strokes","重看笔顺"),"text-btn")+'<div class="stroke-guide"></div></details></div>'
+  function html(b){
+    const [initial,vowel,final=" "]=syllableLetters(b.start)
+    const selected={initial,vowel,final}
+    const tile=k=>'<button type="button" data-letter="'+k+'" aria-pressed="'+(selected[b.focus]===k)+'">'+(k===" "?text("No final","去掉收音"):k)+'</button>'
+    return '<div class="syllable-workshop" data-part="'+b.focus+'"><h3>'+text("Build a syllable","拼一个音节")+'</h3><p>'+escapeHTML(lessonTranslation(b.prompt))+'</p>'+
+      '<p class="tile-instruction">'+text("Tap a tile or drag it onto the block.","点选字母，或把它拖到下方的拼字区。")+'</p><div class="letter-tiles">'+[...b.tiles].map(tile).join("")+'</div>'+
+      '<output aria-live="polite">'+result(initial,vowel,final)+'</output><div class="letter-fields">'+select("initial",text("Initial","首辅音"),initials,initial)+select("vowel",text("Vowel","元音"),hangulVowels,vowel)+select("final",text("Final (batchim)","收音"),finals,final)+'</div>'+
+      '<details><summary>'+text("Practice stroke order","练习笔顺")+icon("down",16)+'</summary><p>'+text("Start at the dot in each box. Follow the dark stroke, then lift your pen before the next number.","从每格的圆点起笔，跟着深色笔画写。写完一笔，抬笔再写下一格。")+'</p><div class="stroke-controls">'+select("stroke",text("Letter","字母"),Object.keys(strokes).join(""),b.stroke)+btn("drawStrokes",text("Replay strokes","重看笔顺"),"text-btn")+'</div><div class="stroke-guide"></div></details></div>'
   }
-  document.addEventListener("change",e=>{const root=e.target.closest(".composer");if(root){stopSound();e.target.name==="stroke"?draw(root):result(root)}})
-  document.addEventListener("toggle",e=>{if(e.target.open&&e.target.closest(".composer"))draw(e.target.closest(".composer"))},true)
+  function update(root,field){
+    stopSound()
+    const get=name=>root.querySelector('[name="'+name+'"]')
+    root.querySelector("output").innerHTML=result(get("initial").value,get("vowel").value,get("final").value)
+    for(const tile of root.querySelectorAll("[data-letter]"))tile.setAttribute("aria-pressed",tile.dataset.letter===get(root.dataset.part).value)
+    if(strokes[field.value]){
+      get("stroke").value=field.value
+      if(root.querySelector("details").open)draw(root)
+    }
+  }
+  function apply(tile){
+    const root=tile.closest(".syllable-workshop"),field=root.querySelector('[name="'+root.dataset.part+'"]')
+    field.value=tile.dataset.letter
+    update(root,field)
+  }
+  document.addEventListener("change",e=>{
+    const root=e.target.closest(".syllable-workshop")
+    if(root)e.target.name==="stroke"?draw(root):update(root,e.target)
+  })
+  document.addEventListener("toggle",e=>{
+    const root=e.target.closest(".syllable-workshop")
+    if(root&&e.target.open)draw(root)
+  },true)
+  // Buttons retain normal click and keyboard activation. A drag commits on release inside the board.
+  let drag=null
+  document.addEventListener("click",e=>{
+    const tile=e.target.closest(".letter-tiles [data-letter]")
+    if(tile){
+      if(tile.dataset.dragged && e.detail){delete tile.dataset.dragged;return}
+      apply(tile)
+    }
+  })
+  document.addEventListener("pointerdown",e=>{
+    const tile=e.target.closest(".letter-tiles [data-letter]")
+    if(!tile||!e.isPrimary||e.button!==0)return
+    delete tile.dataset.dragged
+    drag={tile,id:e.pointerId,x:e.clientX,y:e.clientY,board:tile.closest(".syllable-workshop").querySelector("output")}
+    tile.setPointerCapture(e.pointerId)
+  })
+  function overBoard(e){
+    const r=drag.board.getBoundingClientRect()
+    return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom
+  }
+  document.addEventListener("pointermove",e=>{
+    if(!drag||e.pointerId!==drag.id)return
+    const dx=e.clientX-drag.x,dy=e.clientY-drag.y
+    if(!drag.tile.dataset.dragged&&Math.hypot(dx,dy)<6)return
+    drag.tile.dataset.dragged="true"
+    drag.tile.style.transform='translate('+dx+'px,'+dy+'px)'
+    drag.board.classList.toggle("drop-ready",overBoard(e))
+  })
+  function endDrag(e){
+    if(!drag||drag.id!==e.pointerId)return
+    if(e.type==="pointerup"&&drag.tile.dataset.dragged&&overBoard(e))apply(drag.tile)
+    drag.tile.style.removeProperty("transform")
+    drag.board.classList.remove("drop-ready")
+    drag=null
+  }
+  for(const event of ["pointerup","pointercancel","lostpointercapture"])document.addEventListener(event,endDrag)
   return {html,draw}
 })()
