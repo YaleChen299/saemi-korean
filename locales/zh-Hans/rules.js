@@ -77,5 +77,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["rules"], {
   "しなくてもいい gives permission to skip something. してはいけない forbids it. Pair each meaning with its own Korean sign.": "しなくてもいい 表示可以不做，してはいけない 表示禁止。试着给这两种意思各写一条韩语告示。",
   "Tell a visitor that checking their bag is optional.": "告诉游客：“可以不用寄存包。”",
   "You are giving permission to skip the action. 맡기면 안 돼요 would forbid checking the bag.": "你是在允许对方不寄存。맡기면 안 돼요 则是禁止寄存。",
-  "Write two gallery signs. Have a visitor ask about an optional action and answer aloud.": "写两条展馆告示，再请“游客”询问一件可做可不做的事，由你口头回答。"
+  "Write two gallery signs. Have a visitor ask about an optional action and answer aloud.": "写两条展馆告示，再请“游客”询问一件可做可不做的事，由你口头回答。",
+  "Read a rule aloud": "把规定说清楚",
+  "Find the action before deciding whether the visitor may do it, must avoid it or has to do it.": "先找出动作，再分辨游客可以做、不能做，还是必须做。"
 })

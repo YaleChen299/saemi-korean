@@ -27,6 +27,7 @@ window.HARU_LESSONS.push({
     {
       label:"Vowels",title:"Hear ten basic vowels",
       blocks:[
+        {"type": "patternPeek", "label": "Vowel placement", "formula": "ㅎ + ㅏ → 하 · ㄹ + ㅜ → 루", "note": "In 하, ㅏ goes to the right of ㅎ. In 루, ㅜ goes underneath ㄹ. Read each completed square as one syllable."},
         {type:"text",text:"How do you write a vowel sound on its own? Put ㅇ in the first position. It’s **silent at the start**, so 아 sounds like the vowel ㅏ alone."},
         {type:"subhead",text:"Vowels on the right"},
         {type:"letters",rows:[["ㅏ","아","a"],["ㅑ","야","ya"],["ㅓ","어","eo"],["ㅕ","여","yeo"],["ㅣ","이","i"]]},

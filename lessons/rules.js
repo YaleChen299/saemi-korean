@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Start with “if”",
       blocks: [
+        {"type": "patternPeek", "label": "Read a rule aloud", "formula": "찍어도 돼요 / 찍으면 안 돼요 / 맡겨야 해요", "note": "Find the action before deciding whether the visitor may do it, must avoid it or has to do it."},
         {"type": "text", "text": "Add 면 after a vowel or ㄹ and 으면 after most consonants. 듣다 changes to 들으면. The condition comes first. To ask permission, use 아도 or 어도 plus 돼요 with a questioning tone."},
         {
           type: "examples",

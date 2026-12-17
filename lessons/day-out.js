@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Agree on a plan",
       blocks: [
+        {"type": "patternPeek", "label": "Build a new outing", "formula": "가고 싶은 전시회 / 도서관 옆에 있는 전시회", "note": "Identify an alternative by what you want to do or where it is. Then compare the cost and volunteer to book it."},
         {
           type: "text",
           text: "Two people share 18,000 won and prefer photography. A photo exhibition starts at two. A painting exhibition starts at three beside the library. Both last an hour. The café closes at five. Ask about photography inside, choose between a bus and walking, then offer to book."

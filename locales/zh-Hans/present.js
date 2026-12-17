@@ -99,5 +99,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["present"], {
   "Japanese 飲みます and Korean 마셔요 can both address a new classmate politely. For the Korean ending, look at the stem vowel.": "对刚认识的同学说话，可以用日语 飲みます 或韩语 마셔요。选韩语词尾时要看词干元音。",
   "Turn 마시다 into a polite reply about coffee.": "用 마시다 回答你喝什么。",
   "Remove 다 first. 시 and 어 combine to give 셔.": "先去掉 다。시 和 어 合起来成为 셔。",
-  "Name your own drink. Ask your partner the same thing, then add one other morning activity.": "说说你早上喝什么，再问对方。最后补充一件你早上做的事。"
+  "Name your own drink. Ask your partner the same thing, then add one other morning activity.": "说说你早上喝什么，再问对方。最后补充一件你早上做的事。",
+  "Choosing a polite ending": "怎样选礼貌词尾",
+  "Find the last vowel of the stem. Try 앉아요 beside 먹어요, then learn 해요 as the form of 하다.": "先找词干最后一个元音。对照 앉아요 和 먹어요，再单独记住 하다 的礼貌形 해요。"
 })

@@ -88,5 +88,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["tense"], {
   "For 読んでいます, try 읽고 있어요. Compare 앉아 있어요 for someone who is already seated.": "“正在读”可以用 読んでいます 对照 읽고 있어요。“已经坐着”则说 앉아 있어요。",
   "Write tomorrow’s reading plan. Where is the space before 거예요?": "写下明天的读书计划。거예요 前在哪里留空格？",
   "읽을 describes the intended action. Leave a space before 거예요.": "읽을 表示打算做的动作，与后面的 거예요 分写。",
-  "Use one real activity in three time frames. Let your endings tell the listener which is which.": "用同一项活动说出过去、现在和计划，让听的人从词尾分辨时间。"
+  "Use one real activity in three time frames. Let your endings tell the listener which is which.": "用同一项活动说出过去、现在和计划，让听的人从词尾分辨时间。",
+  "Three times for one action": "一个动作，三种时间",
+  "Use 어제, 지금 and 내일 as cues. Say the three forms in that order and point out where the speaker marks each time.": "依次看着 어제、지금、내일 说出三种形式，指出每句在哪里体现时间。"
 })

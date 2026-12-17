@@ -24,6 +24,11 @@ const context={window:{HARU_LESSONS:[]}}
 for(const file of scripts.filter(s=>s.startsWith("lessons/"))){
   vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),context,{filename:file,timeout:1500})
 }
+const clips=vm.runInNewContext(fs.readFileSync(path.join(root,"audio/clips.js"),"utf8")+";courseRecordings",context)
+for(const [text,file] of Object.entries(clips)){
+  assert.ok(text.trim()&&/^audio\/[a-z0-9_]+\.mp3$/.test(file))
+  asset(file)
+}
 const lessons=context.window.HARU_LESSONS
 assert.deepEqual(lessons.slice(0,25).map(l=>l.number),Array.from({length:25},(_,i)=>String(i).padStart(2,'0')),"Expected the Hangul introduction followed by Units 01–24")
 const renderer={...context,document:{querySelector:()=>null},lesson:lessons[0]}
@@ -42,6 +47,10 @@ for(const lesson of lessons){
   for(const section of lesson.sections){
     for(const block of section.blocks){
       const labels=block.type==="listeningQuiz"?block.questions.flatMap(q=>[q.ask,...q.options,q.why]):
+        block.type==="patternPeek"?[block.label,block.note]:
+        block.type==="repair"?[block.ask,block.why]:
+        block.type==="contrast"?[block.chinese,block.japanese]:
+        block.type==="frame"?[block.prompt]:
         block.type==="task"&&block.followUp?[block.prompt,block.followUp,...(block.speakers||[])]:[]
       for(const source of labels)assert.ok(translations?.[source]||chinese.shared[source]||chinese.catalog[source],"Missing Chinese activity text: "+source)
     }
@@ -97,7 +106,7 @@ for(const [k,keys] of Object.entries({
 }))assert.deepEqual([...read(k).keys],keys,k)
 assert.equal(new Set(lessons.map(l=>l.id)).size,lessons.length,"Lesson IDs must differ")
 assert.equal(new Set(lessons.map(l=>l.number)).size,lessons.length,"Lesson numbers must differ")
-const types="bridge repair contrast soundFocus frame text subhead tip note image examples diagram forms attach builder sounds letters composer syllables exchange breakdown rules soundOverview soundSteps practice ear listeningQuiz task".split(" ")
+const types="patternPeek bridge repair contrast soundFocus frame text subhead tip note image examples diagram forms attach builder sounds letters composer syllables exchange breakdown rules soundOverview soundSteps practice ear listeningQuiz task".split(" ")
 function checkLesson(lesson,label=lesson.id){
   assert.ok(lesson.id&&lesson.number&&lesson.title&&/[가-힣]/.test(lesson.korean)&&lesson.sections.length&&lesson.words.length&&lesson.quiz.length)
   let hasGraphic=!!lesson.art
@@ -115,6 +124,7 @@ function checkLesson(lesson,label=lesson.id){
         for(const [file,ko,en] of lesson.scene){if(!artSet[file])asset("assets/"+file+".svg");assert.ok(ko&&en)}
         for(const [who,k,en] of block.rows)assert.ok(who&&k&&en)
       }
+      if(block.chunks)assert.equal(block.chunks.reduce((sum,[,n])=>sum+n,0),block.line.split(/\s+/).length,"Chunk coverage: "+block.line)
       if(block.type==='breakdown')assert.equal(block.parts.length,block.line.split(/\s+/).length,block.line)
       if(block.type==='soundSteps'){
         for(const [word,boundary,steps] of block.rows){

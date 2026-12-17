@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Negotiate with a peer",
       blocks: [
+        {"type": "patternPeek", "label": "Negotiate, then announce", "formula": "금요일에서 토요일로 / 토요일에 시작합니다", "note": "로 points to the new day. Once the decision is settled, use an announcement ending and give the exact time."},
         {
           type: "text",
           text: "Professor Kim’s workshop is Friday at three in the reading room. Bring a student card. State the conflict, suggest Saturday instead and check the other person’s availability. 로 can mark the new option."

@@ -179,5 +179,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["hangul"], {
   "Think of です when introducing yourself. The last sound of your Korean name determines whether to use 이에요 or 예요.": "日语介绍自己时可以用 です。换成韩语，要先看名字最后有没有收音，再选 이에요 或 예요。",
   "Introduce Minjun. Which ending follows 준?": "介绍民俊时，준 后面接哪个词尾？",
   "준 ends in ㄴ. Compare 유나예요, where 나 ends in a vowel.": "준 有收音 ㄴ，所以接 이에요；유나 的 나 以元音结尾，接 예요。",
-  "Say your name, then introduce someone whose name ends differently.": "先介绍自己，再选一个末尾发音不同的名字，替对方做自我介绍。"
+  "Say your name, then introduce someone whose name ends differently.": "先介绍自己，再选一个末尾发音不同的名字，替对方做自我介绍。",
+  "Vowel placement": "元音写在哪里",
+  "In 하, ㅏ goes to the right of ㅎ. In 루, ㅜ goes underneath ㄹ. Read each completed square as one syllable.": "하 的 ㅏ 写在 ㅎ 右边，루 的 ㅜ 写在 ㄹ 下边。每个完整方块读一个音节。"
 })

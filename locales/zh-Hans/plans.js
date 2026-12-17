@@ -86,5 +86,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["plans"], {
   "行きましょうか invites a response, like 같이 갈까요? Follow your suggestion with a separate promise using 할게요.": "行きましょうか 和 같이 갈까요? 都在等对方表态。提议之后，再用 할게요 说自己愿意做什么。",
   "Volunteer to book the tickets yourself.": "主动提出由你来订票。",
   "제가 and 할게요 put the commitment on you. To describe a friend’s plan, use 예매할 거예요.": "제가 和 할게요 表示这件事由你来做。说朋友的打算，可以用 예매할 거예요。",
-  "Invite a friend out and take responsibility for one part of the plan.": "邀请朋友出门，再主动承担其中一项安排。"
+  "Invite a friend out and take responsibility for one part of the plan.": "邀请朋友出门，再主动承担其中一项安排。",
+  "Who makes the decision?": "由谁来决定？",
+  "Invite your partner to decide, report a plan, or make a personal commitment. A change of ending changes the listener’s job.": "征求同伴意见、说出计划、主动承诺，这三种目的要用不同的词尾。听的人也会作出不同回应。"
 })

@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Whose wish?",
       blocks: [
+        {"type": "patternPeek", "label": "Wish or ability?", "formula": "배우고 싶어요 / 배울 수 있어요", "note": "The first form tells someone what you want to learn. The second says learning it is possible. Add a reason if your schedule prevents it today."},
         {"type": "text", "text": "Attach 고 싶어요 to the action stem to express your own desire. With a questioning tone you can ask a listener about theirs. Use 고 싶어 해요 to report the wish someone else shows."},
         {"type": "examples", "rows": [["수영을 배우고 싶어요.", "I want to learn to swim."], ["수영을 배우고 싶어요?", "Do you want to learn to swim?"], ["친구가 수영을 배우고 싶어 해요.", "My friend wants to learn to swim."]]},
         {"type": "repair", "ask": "Describe the wish your friend has shown you.", "answer": "친구가 수영을 배우고 싶어 해요.", "why": "For your own wish, say 배우고 싶어요. Here you are reporting your friend’s wish from the outside."}

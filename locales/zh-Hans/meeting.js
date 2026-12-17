@@ -91,5 +91,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["meeting"], {
   "それなら helps convey the turn in 그럼 도서관 앞에서 만나요. Listen for the new location after 그럼.": "それなら 对应这里的 그럼。听到 그럼 도서관 앞에서 만나요 时，留意提议的新地点。",
   "You will see your friend tomorrow. How do you say goodbye?": "你和朋友约好明天见，告别时怎么说？",
   "이따 봐요 points to later today. Use 내일 when the plan is for tomorrow.": "이따 봐요 是“待会儿见”。约的是明天，就直接说 내일。",
-  "Confirm the time, venue and headcount. Your partner should be able to order one drink per person.": "确认时间、地点和人数，让对方能按人数每人点一杯。"
+  "Confirm the time, venue and headcount. Your partner should be able to order one drink per person.": "确认时间、地点和人数，让对方能按人数每人点一杯。",
+  "Confirm the revised plan": "核对改过的安排",
+  "Repeat the meeting time, the meeting place and the number of people. A partner should be able to use your reply to place the order.": "把时间、地点和人数复述一遍。让同伴只听你的回答就能按人数点单。"
 })

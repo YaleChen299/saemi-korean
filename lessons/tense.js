@@ -30,6 +30,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Look back",
       blocks: [
+        {"type": "patternPeek", "label": "Three times for one action", "formula": "읽었어요 · 읽고 있어요 · 읽을 거예요", "note": "Use 어제, 지금 and 내일 as cues. Say the three forms in that order and point out where the speaker marks each time."},
         {"type": "text", "text": "Use the same vowel choice as in Unit 01, then add 았어요 or 었어요 for the past. 하다 gives 했어요. In 읽었어요, look for the ㅆ under 어. A vowel stem can contract with the ending."},
         {
           type: "examples",

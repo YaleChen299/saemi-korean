@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Ask for a thing or an action",
       blocks: [
+        {"type": "patternPeek", "label": "Request an item or an action", "formula": "물 주세요 / 보여 주세요", "note": "물 names the item you want. In 보여 주세요, 보여 names the action you want the other person to carry out."},
         {"type": "text", "text": "Place an item or quantity before 주세요. For a favor, combine the action stem with 아 or 어, then add 주세요. 하다 becomes 해. 메뉴 주세요 asks for the menu itself. 보여 주세요 asks someone to show it."},
         {
           type: "examples",
@@ -48,7 +49,7 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "A recipient can take 한테 or 에게. Compare a destination marked with 에. Start a request with 저기요 to catch someone’s attention. Use 좀 to soften the request and close with 감사합니다."},
         {"type": "examples", "rows": [["친구한테 사진을 보내요.", "I send a photo to a friend."], ["친구에게 보내요.", "I send it to a friend."], ["학교에 가요.", "I go to school."], ["포장해 주세요.", "Please pack it to go."]]},
         {"type": "note", "title": "Word origins", "text": "김 is a sheet of seaweed and 밥 is cooked rice. Together 김밥 names the dish. 줄 counts the long rolls."},
-        {"type": "soundFocus", "words": ["김밥"]},
+        {"type": "soundFocus", "words": ["김밥"], "note": "For 김밥, both [김밥] and [김빱] are standard. Listen for the second syllable."},
         {"type": "contrast", "chinese": "In 给我看一下菜单, 一下 softens the request. Try 좀 in 메뉴 좀 보여 주세요.", "japanese": "Compare 水をください and 見せてください with 물 주세요 and 보여 주세요. The second request needs a verb."}
       ]
     },
@@ -164,6 +165,7 @@ window.HARU_LESSONS.push({
     }
   ],
   sources: [
+    ["National Institute of Korean Language", "Two accepted readings of 김밥", "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=8830"],
     ["Korean Basic Dictionary", "김밥 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=58106"],
     ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"]
   ]

@@ -35,6 +35,7 @@ window.HARU_LESSONS.push({
       label: "Four types of change",
       title: "What happens to the sound?",
       blocks: [
+        {"type": "patternPeek", "label": "What follows the final consonant?", "formula": "꽃 + 이 / 꽃 + 잎", "note": "Identify the boundary first. 이 is a particle; 잎 is another noun in a compound. The same written 꽃 calls for different readings."},
         {type:"text", text:"Korean school grammar groups 음운 변동 (音韻 變動) into four types. Follow the sounds, even when the number of written blocks stays the same. In the diagrams, A and B stand for sounds. ∅ means no sound."},
         {type:"soundOverview"},
         {type:"subhead", text:"When a sound just moves"},

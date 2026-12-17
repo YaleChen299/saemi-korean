@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Two choices",
       blocks: [
+        {"type": "patternPeek", "label": "Audience and subject", "formula": "가요 · 갑니다 / 가세요 · 가십니다", "note": "First choose how to address your listener. Then decide whether the person going should be honored with 시."},
         {
           type: "text",
           text: "Who is listening? A formal announcement can use ㅂ니다 after a vowel or 습니다 after most consonants. Questions use ㅂ니까 or 습니까. A final ㄹ drops before ㅂ. Who is acting? For a respected subject, add 시 after a vowel or 으시 after most consonants. 께서 can replace 이 or 가."

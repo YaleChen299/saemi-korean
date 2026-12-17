@@ -88,5 +88,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["counting"], {
   "コーヒー二杯 puts the item first too. Listen for 두 잔 when you place the Korean order.": "コーヒー二杯 也把物品放在前面。换成韩语，数量部分说 두 잔。",
   "Order two coffees using the cup counter.": "用量词 잔 点两杯咖啡。",
   "둘 becomes 두 before 잔. To name the price, switch to 이천 원.": "둘 在 잔 前变成 두。说“两千韩元”时换成 이천 원。",
-  "Make a small receipt. Order the items aloud, then tell your partner the total in won.": "自己列一张小票，按数量点单，再用韩元报总价。"
+  "Make a small receipt. Order the items aloud, then tell your partner the total in won.": "自己列一张小票，按数量点单，再用韩元报总价。",
+  "Quantity or price?": "数量还是价钱？",
+  "Use a short native number with 잔. For a price, count by 천 and 만 and finish with 원.": "用 잔 数杯子时，选缩短后的固有数词。报价格则用 천、만 等单位，最后说 원。"
 })

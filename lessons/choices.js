@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Which café sets the standard?",
       blocks: [
+        {"type": "patternPeek", "label": "A reference point or a whole group?", "formula": "A가 B보다 더 ___ / 제일 ___", "note": "보다 names the reference for a comparison. To pick one café out of three, use 제일 and say which quality matters."},
         {
           type: "text",
           text: "Attach 보다 to the reference point. Keep it on the same café when you move the words around. Swap the two cafés and their roles to reverse the claim. Use 더 for more, 덜 for less, and 가장 or 제일 for the top of a named set."

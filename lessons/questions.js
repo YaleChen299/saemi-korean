@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Find the gap",
       blocks: [
+        {"type": "patternPeek", "label": "Question forms you hear", "formula": "누구 + 가 → 누가 / 어디에서 → 어디서", "note": "Ask who bought something with 누가; ask where they bought it with 어디서. Keep the question word in the slot the answer would occupy."},
         {
           type: "text",
           text: "Keep the predicate and replace the missing information. Ask 언제 for time, 왜 for a reason, 어떻게 for method and 어디 for place. A subject 누구 + 가 contracts to 누가. The object 누구를 stays intact."

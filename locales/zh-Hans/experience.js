@@ -82,5 +82,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["experience"], {
   "Compare やってみる with 해 보다 and したことがある with 한 적이 있다. One invites a try; the other describes an experience.": "やってみる 可以对照 해 보다，したことがある 对照 한 적이 있다。一个说尝试，一个说经历。",
   "Ask about someone’s hiking experience without naming a particular trip.": "不指定哪一次旅行，问对方以前有没有登过山。",
   "본 적이 있어요 asks whether the experience has occurred at least once.": "본 적이 있어요 问的是过去有没有过这种经历。",
-  "Describe one experience, then name something new you want to try.": "先说一种亲身经历，再说一件还想尝试的事。"
+  "Describe one experience, then name something new you want to try.": "先说一种亲身经历，再说一件还想尝试的事。",
+  "Try, remember or sequence": "尝试、经历和先后顺序",
+  "Use 보세요 to invite a try and 본 적이 있어요 to talk about experience. Before an action, use its stem with 기 전에.": "用 보세요 鼓励对方试试，用 본 적이 있어요 谈经历。说“做某事之前”，在词干后接 기 전에。"
 })

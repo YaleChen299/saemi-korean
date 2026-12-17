@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Three versions of a book",
       blocks: [
+        {"type": "patternPeek", "label": "Time inside a noun phrase", "formula": "읽은 책 · 읽는 책 · 읽을 책", "note": "Choose the modifier for the reading event. Choose the ending of the main verb separately for what happens to that book."},
         {
           type: "text",
           text: "Before a noun, use ㄴ or 은 for a completed action, 는 for an ongoing or repeated action, and ㄹ or 을 for an intended one. The time word can sit inside this description. Compare 영화 after 보다."

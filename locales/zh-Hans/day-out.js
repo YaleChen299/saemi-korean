@@ -75,5 +75,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["day-out"], {
   "行きたい展示会 and 가고 싶은 전시회 both identify a show through a wish. Add the sold-out news as the main statement.": "行きたい展示会 和 가고 싶은 전시회 都能说明是哪场想去的展览。然后再用主句说票已经卖完了。",
   "The first show sold out. Suggest an alternative and let your partner decide.": "第一场票已售罄。换一个选择，征求同伴意见。",
   "갈까요 invites a decision. After your partner agrees, offer to book with 예매할게요.": "갈까요 是在征求意见。等对方同意后，再用 예매할게요 主动揽下订票的事。",
-  "Act out six turns: a setback, an alternative, a comparison, a promise, an order and a total. Give the professor one formal update.": "演一段六轮对话：遇到变故、提议备选方案、比较、承诺、点单、结账。最后再正式通知教授一句。"
+  "Act out six turns: a setback, an alternative, a comparison, a promise, an order and a total. Give the professor one formal update.": "演一段六轮对话：遇到变故、提议备选方案、比较、承诺、点单、结账。最后再正式通知教授一句。",
+  "Build a new outing": "换一个出游方案",
+  "Identify an alternative by what you want to do or where it is. Then compare the cost and volunteer to book it.": "用想做的事或地点说明备选的是哪场展览，再比价并主动提出订票。"
 })

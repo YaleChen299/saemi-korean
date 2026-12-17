@@ -39,6 +39,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Look or try?",
       blocks: [
+        {"type": "patternPeek", "label": "Try, remember or sequence", "formula": "해 보세요 / 해 본 적이 있어요 / 하기 전에", "note": "Use 보세요 to invite a try and 본 적이 있어요 to talk about experience. Before an action, use its stem with 기 전에."},
         {"type": "text", "text": "보다 on its own means see or watch. After an action in 아 or 어 form it can mean “try.” Use 보세요 to suggest an experiment. The past form 봤어요 reports a trial."},
         {"type": "examples", "rows": [["영화를 봐요.", "I watch a film."], ["먹어 보세요.", "Try eating it."], ["먹어 봤어요.", "I’ve tried eating it."], ["입어 보세요.", "Try it on."], ["한번 해 보세요.", "Give it a try."]]},
         {"type": "repair", "ask": "Ask about someone’s hiking experience without naming a particular trip.", "answer": "등산해 본 적이 있어요?", "why": "본 적이 있어요 asks whether the experience has occurred at least once."}

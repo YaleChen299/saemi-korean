@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Add or contrast",
       blocks: [
+        {"type": "patternPeek", "label": "Choose a connection", "formula": "-고 · -지만 · -아/어서 · -(으)니까", "note": "Read the two clauses separately first. Are you adding, contrasting, explaining an outcome or giving a reason for a suggestion?"},
         {
           type: "text",
           text: "Attach 고 to a stem to link events. In this example only the final predicate marks past time. With 지만 you lead the listener to expect a contrast. Try switching the link and notice how the same facts feel different."

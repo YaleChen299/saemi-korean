@@ -83,5 +83,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["ability"], {
   "Compare 泳ぎたい with 수영하고 싶어요. When reporting a wish someone shows, compare たがっている with 싶어 해요.": "泳ぎたい 可以对照 수영하고 싶어요。说别人表现出的愿望，可以比较 たがっている 和 싶어 해요。",
   "Describe the wish your friend has shown you.": "朋友表现出想学游泳的意愿。怎样向别人转述？",
   "For your own wish, say 배우고 싶어요. Here you are reporting your friend’s wish from the outside.": "自己的愿望说 배우고 싶어요。这里你是在描述朋友表现出来的意愿。",
-  "Name a hobby you want to learn, one you already do, and whether you can go today.": "各说一种想学的和已经会的爱好，再说今天去不去得了。"
+  "Name a hobby you want to learn, one you already do, and whether you can go today.": "各说一种想学的和已经会的爱好，再说今天去不去得了。",
+  "Wish or ability?": "愿望还是能力？",
+  "The first form tells someone what you want to learn. The second says learning it is possible. Add a reason if your schedule prevents it today.": "前一句说想学什么，后一句说有条件学。今天时间不允许的话，再补一句原因。"
 })

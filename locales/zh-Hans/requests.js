@@ -83,5 +83,12 @@ Object.assign(lessonLocales["zh-Hans"].lessons["requests"], {
   "Compare 水をください and 見せてください with 물 주세요 and 보여 주세요. The second request needs a verb.": "比较 水をください 和 見せてください，再看 물 주세요 和 보여 주세요；后一种请求需要动词。",
   "Ask the server to show you the menu.": "请店员把菜单拿给你看看。",
   "메뉴 주세요 asks for the menu. 보여 주세요 names the action you want.": "메뉴 주세요 是要菜单；보여 주세요 则说清楚了想请对方做的动作。",
-  "Order a drink, then ask the server to do one more thing for you.": "先点一杯饮料，再用一句话请店员帮忙。"
+  "Order a drink, then ask the server to do one more thing for you.": "先点一杯饮料，再用一句话请店员帮忙。",
+  "Request an item or an action": "要东西还是请人帮忙？",
+  "물 names the item you want. In 보여 주세요, 보여 names the action you want the other person to carry out.": "물 就是你想要的东西。보여 주세요 中的 보여 则说明希望对方做什么。"
+})
+
+Object.assign(lessonLocales["zh-Hans"].lessons.requests,{
+  "For 김밥, both [김밥] and [김빱] are standard. Listen for the second syllable.":"김밥 可以读作 [김밥]，也可以读作 [김빱]，两种都是标准读音。注意听第二个音节。",
+  "Two accepted readings of 김밥":"김밥 的两种标准读音"
 })

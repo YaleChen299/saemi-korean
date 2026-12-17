@@ -98,5 +98,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["questions"], {
   "これ・それ・あれ give a starting point for 이거・그거・저거. Move the object and ask the question again.": "可以用 これ・それ・あれ 对照 이거・그거・저거。换个位置，再问一次。",
   "Ask who bought the coffee. How do 누구 and 가 combine?": "问“谁买了咖啡？”누구 和 가 合起来怎么说？",
   "Use 누가 for the subject of this question.": "这句里“谁”是主语，要用 누가。",
-  "Point to two real things at different distances and answer as your partner.": "指着两件远近不同的实物提问，再换成对方的身份回答。"
+  "Point to two real things at different distances and answer as your partner.": "指着两件远近不同的实物提问，再换成对方的身份回答。",
+  "Question forms you hear": "听懂疑问句里的缩略形式",
+  "Ask who bought something with 누가; ask where they bought it with 어디서. Keep the question word in the slot the answer would occupy.": "问谁买的用 누가，问在哪儿买的用 어디서。疑问词放在答案原本会出现的位置。"
 })

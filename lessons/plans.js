@@ -38,6 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "A plan or a question?",
       blocks: [
+        {"type": "patternPeek", "label": "Who makes the decision?", "formula": "볼까요? / 볼 거예요 / 볼게요", "note": "Invite your partner to decide, report a plan, or make a personal commitment. A change of ending changes the listener’s job."},
         {"type": "text", "text": "Use ㄹ or 을 거예요 for a plan or prediction. A question ending in ㄹ까요 or 을까요 can invite a joint decision. With the weather it asks for a judgment. Let the context tell you which."},
         {"type": "examples", "rows": [["내일 갈 거예요.", "I plan to go tomorrow."], ["내일 비가 올 거예요.", "It’ll rain tomorrow."], ["같이 갈까요?", "Shall we go together?"], ["비가 올까요?", "Do you think it will rain?"]]},
         {"type": "repair", "ask": "Volunteer to book the tickets yourself.", "answer": "제가 표를 예매할게요.", "why": "제가 and 할게요 put the commitment on you. To describe a friend’s plan, use 예매할 거예요."}

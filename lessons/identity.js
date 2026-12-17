@@ -30,6 +30,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Name or deny",
       blocks: [
+        {"type": "patternPeek", "label": "Identifying a person", "formula": "학생이에요 · 의사예요 / 학생이 아니에요", "note": "For a positive identification, attach the ending to the noun. In the full negative pattern, write 아니에요 separately."},
         {"type": "text", "text": "Attach 이에요 directly after a final consonant and 예요 after a vowel. To deny an identity, mark the noun with 이 or 가 and write 아니에요 as a separate word."},
         {"type": "examples", "rows": [["학생이에요.", "I’m a student."], ["의사예요.", "I’m a doctor."], ["학생이 아니에요.", "I’m not a student."], ["의사가 아니에요.", "I’m not a doctor."]]},
         {"type": "repair", "ask": "Deny being a student. What follows 학생?", "answer": "저는 학생이 아니에요.", "why": "In this full form 학생 takes 이 before 아니에요. Use 없어요 when something is missing."}

@@ -148,5 +148,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["sound-lab"], {
   "A familiar word may sound different inside a compound in Japanese too. Predict each Korean example from its particular boundary and rule.": "日语里熟悉的词进入复合词也可能变音。分析韩语时，仍要找准这个词的边界和适用的音变规则。",
   "Compare the flower with its petal. Which word has the inserted nasal?": "比较“花”和“花瓣”。哪个词里多了一个鼻音？",
   "꽃이 links into the particle 이. In 꽃잎, a different boundary leads to the reading [꼰닙].": "꽃이 是 꽃 后接助词 이，发生连音；꽃잎 是复合词，读作 [꼰닙]。",
-  "Predict each reading aloud. Explain one boundary, then check it against the guide.": "依次说出你预测的读音，解释其中一个边界，再打开读音提示核对。"
+  "Predict each reading aloud. Explain one boundary, then check it against the guide.": "依次说出你预测的读音，解释其中一个边界，再打开读音提示核对。",
+  "What follows the final consonant?": "收音后接的是什么？",
+  "Identify the boundary first. 이 is a particle; 잎 is another noun in a compound. The same written 꽃 calls for different readings.": "先认清边界：이 是助词，잎 是组成复合词的另一个名词。写的都是 꽃，读法却不同。"
 })

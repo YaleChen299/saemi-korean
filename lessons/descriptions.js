@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Turn a quality into a description",
       blocks: [
+        {"type": "patternPeek", "label": "A description before a noun", "formula": "작다 → 작은 가방 / 있다 → 있는 가방", "note": "작은 identifies the bag by size. 저기 있는 identifies it by location. Both put the information the listener needs before 가방."},
         {
           type: "text",
           text: "Replace the sentence ending with 은 after a consonant or ㄴ after a vowel. Put the description before the noun. A final ㄹ drops before ㄴ in 길다 → 긴. Words ending in 있다 or 없다 use 는 here."

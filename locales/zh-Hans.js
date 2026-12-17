@@ -30,6 +30,7 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "Scheduled review cards: {n}":"带有复习日期的卡片：{n}",
     "Bundled recordings play first. For other text, the course tries the selected Korean voice or an available Korean voice on your device. To use device speech for every line, turn off Recorded clips first.":"课程优先播放自带录音。没有录音时，会用你选的韩语语音或设备上可用的韩语语音朗读。想全程使用合成语音，可以关闭“优先播放课程录音”。",
     "Check your phrasing":"核对说法",
     "Need a sentence starter?":"想不出怎么开口？",

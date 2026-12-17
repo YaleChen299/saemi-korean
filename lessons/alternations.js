@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Check the next sound",
       blocks: [
+        {"type": "patternPeek", "label": "Does this stem change?", "formula": "듣다 + -어요 → 들어요 / 받다 + -아요 → 받아요", "note": "The final ㄷ alone cannot predict the polite form. Learn each verb with an example; then put a different ending on the same stem."},
         {
           type: "text",
           text: "Before a vowel ending, ㄷ in 듣다 and 걷다 (walk) becomes ㄹ. With 고 it stays written ㄷ. Compare regular 받다 and 닫다. For some ㅂ stems, ㅂ becomes 우 or 오. For some ㅅ stems it drops. Learn one reliable pair per verb."

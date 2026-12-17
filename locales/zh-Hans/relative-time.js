@@ -79,5 +79,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["relative-time"], {
   "Compare 昨日買った本 with 어제 산 책. The time of buying can differ from the time of the sentence’s main action.": "比较 昨日買った本 和 어제 산 책。买书是什么时候，和主句动作是什么时候，可以不一样。",
   "Name a book you finished reading yesterday.": "指出昨天已经读过的那本书。",
   "읽은 locates the reading before now. 지금 읽는 책 identifies the book in progress.": "읽은 表示已经读过。换成 지금 읽는 책，就是眼下正在读的那本。",
-  "Choose a past event to identify a book, then say what you will do with it tomorrow.": "先用过去的事说明是哪本书，再说你明天打算用它做什么。"
+  "Choose a past event to identify a book, then say what you will do with it tomorrow.": "先用过去的事说明是哪本书，再说你明天打算用它做什么。",
+  "Time inside a noun phrase": "修饰名词时怎样表达时间？",
+  "Choose the modifier for the reading event. Choose the ending of the main verb separately for what happens to that book.": "先按读书的时间选定语词尾，再按主句要表达的事情选句末词尾。"
 })

@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Count real objects",
       blocks: [
+        {"type": "patternPeek", "label": "Quantity or price?", "formula": "하나 → 한 잔 · 둘 → 두 잔 / 이천 원", "note": "Use a short native number with 잔. For a price, count by 천 and 만 and finish with 원."},
         {
           type: "text",
           text: "Say 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열. Before a counter the first four become 한, 두, 세, 네. Learn 스물, 서른, 마흔, 쉰, 예순, 일흔, 여든, 아흔 for 20 through 90. Exactly twenty becomes 스무 before a counter. Use 개 for items, 명 for people and 분 to show respect."

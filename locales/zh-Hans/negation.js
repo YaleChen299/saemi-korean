@@ -93,5 +93,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["negation"], {
   "Compare 行かなかった and 行けなかった. In Korean, keep the past ending on 갔어요 and change 안 to 못.": "比较 行かなかった 和 行けなかった。韩语两句都用过去式 갔어요，区别在前面的 안 和 못。",
   "Your bus left before you arrived. Explain why you couldn’t go.": "你到车站时车已经走了。告诉对方你没能去。",
   "못 makes the obstacle explicit. 안 갔어요 simply says you didn’t go.": "못 明说是没能去。只说 안 갔어요，对方只能知道你没去。",
-  "Tell a classmate one choice and one obstacle. Answer their follow-up about yesterday.": "说一件你自己决定没做的事，再说一件因为有阻碍没能做的事，接着回答同学的追问。"
+  "Tell a classmate one choice and one obstacle. Answer their follow-up about yesterday.": "说一件你自己决定没做的事，再说一件因为有阻碍没能做的事，接着回答同学的追问。",
+  "Choice, obstacle and past time": "选择、阻碍和过去时",
+  "못 can express inability. For a past report using long negation, put the past ending on 않다.": "못 可以表示做不到。用长否定说过去的事时，把过去时词尾加在 않다 上。"
 })

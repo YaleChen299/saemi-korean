@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Locate a landmark",
       blocks: [
+        {"type": "patternPeek", "label": "Which location particle?", "formula": "역 앞에 있어요 / 역 앞에서 만나요", "note": "The landmark and position stay the same. The verb tells you whether this is a location or the site of an activity."},
         {
           type: "text",
           text: "Start with the landmark and follow it with 앞 (front), 뒤 (back), 옆 (side), 안 (inside), 위 (above) or 아래 (below). 에 marks both a destination with 가다 and a location with 있다. 에서 can locate an activity."

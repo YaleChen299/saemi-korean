@@ -30,6 +30,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Choose the ending",
       blocks: [
+        {"type": "patternPeek", "label": "Choosing a polite ending", "formula": "ㅏ·ㅗ → -아요　/　-어요　/　하다 → 해요", "note": "Find the last vowel of the stem. Try 앉아요 beside 먹어요, then learn 해요 as the form of 하다."},
         {"type": "text", "text": "Drop the dictionary ending 다. In 읽다, the stem is 읽. Look inside its last block for the vowel. With ㅏ or ㅗ, use 아요. With most other vowels, use 어요. Learn 하다 → 해요 as a unit."},
         {"type": "examples", "rows": [["앉아요.", "Sit down. / I sit."], ["먹어요.", "I eat."], ["책을 읽어요.", "I read a book."], ["공부해요.", "I study."]]},
         {"type": "repair", "ask": "Turn 마시다 into a polite reply about coffee.", "answer": "커피를 마셔요.", "why": "Remove 다 first. 시 and 어 combine to give 셔."}

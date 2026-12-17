@@ -80,5 +80,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["places"], {
   "電車で gives you a useful cue for 지하철로. For walking, learn the whole expression 걸어서 가요.": "坐车的 で 可以帮你记 지하철로；步行则整句记 걸어서 가요。",
   "Say you travel by subway. Which form attaches after 철?": "说“坐地铁去”。철 后面该接哪种形式？",
   "Use 로 after ㄹ. Compare 버스로 and 책으로.": "ㄹ 后面接 로。可以对照 버스로 和 책으로。",
-  "Pick a landmark, a meeting spot and a way to get there. Give the directions without pointing.": "选一个地标、碰面地点和交通方式。不用手指，只用韩语说清楚。"
+  "Pick a landmark, a meeting spot and a way to get there. Give the directions without pointing.": "选一个地标、碰面地点和交通方式。不用手指，只用韩语说清楚。",
+  "Which location particle?": "地点后接哪个助词？",
+  "The landmark and position stay the same. The verb tells you whether this is a location or the site of an activity.": "参照物和方位都没变。要看后面的动词：是说明在哪儿，还是说明在哪儿做事。"
 })

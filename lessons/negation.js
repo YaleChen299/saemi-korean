@@ -30,6 +30,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Choice or obstacle?",
       blocks: [
+        {"type": "patternPeek", "label": "Choice, obstacle and past time", "formula": "안 가요 / 못 가요 / 가지 않았어요", "note": "못 can express inability. For a past report using long negation, put the past ending on 않다."},
         {
           type: "text",
           text: "Put 안 or 못 immediately before a simple verb. 안 denies that the action happens. 못 draws attention to a barrier. With an action like 공부하다, put the short negative between the noun and 해요. With a description like 피곤하다, keep it together and say 안 피곤해요."

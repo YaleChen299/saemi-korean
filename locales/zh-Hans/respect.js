@@ -77,5 +77,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["respect"], {
   "Compare いらっしゃる with 계시다 for a respected person’s location. For your own location, use 있다.": "说受尊敬的人在哪儿时，可以对照 いらっしゃる 和 계시다。说自己在哪里，用 있다。",
   "You are in the library. Choose a polite verb for your own location.": "你本人在图书馆。怎样礼貌地说出自己在哪儿？",
   "When the professor is there, say 교수님은 도서관에 계세요. The person whose location you describe has changed.": "换成“教授在图书馆”，可以说 교수님은 도서관에 계세요。变化的是你谈论的人。",
-  "Give both locations to a friend, then make a formal announcement about the professor.": "先把两个地点告诉朋友，再正式通知大家教授在哪里。"
+  "Give both locations to a friend, then make a formal announcement about the professor.": "先把两个地点告诉朋友，再正式通知大家教授在哪里。",
+  "Audience and subject": "听话人和句子主语",
+  "First choose how to address your listener. Then decide whether the person going should be honored with 시.": "先决定对听话人用什么语体，再判断要不要用 시 表示对“去”的那个人的尊敬。"
 })

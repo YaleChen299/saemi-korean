@@ -193,5 +193,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["particles"], {
   "Japanese を often helps you spot the job of 을/를. Learn 커피를 좋아해요 as a whole phrase alongside コーヒーが好きです.": "日语 を 常能帮你理解 을/를，但“喜欢咖啡”要整句记：コーヒーが好きです，韩语说 커피를 좋아해요。",
   "Say you study at the library. Which particle marks the place where you study?": "说“我在图书馆学习”。学习发生的地点后面接哪个助词？",
   "Use 에서 for the activity site. Compare 도서관에 가요 for the destination.": "学习发生在图书馆，用 에서。要说“去图书馆”，目的地后接 에。",
-  "Choose a place and something you read there. Add a second object with 도.": "自选地点和读物，再用 도 补充另一种读物。"
+  "Choose a place and something you read there. Add a second object with 도.": "自选地点和读物，再用 도 补充另一种读物。",
+  "Choosing a particle": "怎样选助词",
+  "First decide what the noun does in your sentence. Then check its final block to pick the matching form of the particle.": "先判断名词在句中起什么作用，再看末字有没有收音，选出对应的助词。"
 })

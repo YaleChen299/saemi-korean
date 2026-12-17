@@ -31,6 +31,7 @@ window.HARU_LESSONS.push({
     {
       label:"Particle forms",title:"Choosing a particle",
       blocks:[
+        {"type": "patternPeek", "label": "Choosing a particle", "formula": "책은 · 책이 · 책을 / 커피는 · 커피가 · 커피를", "note": "First decide what the noun does in your sentence. Then check its final block to pick the matching form of the particle."},
         {type:"text",text:"Make two decisions. First, choose the noun’s **role** in the sentence. Then look at its last syllable. A consonant at the bottom of a syllable is called 받침."},
         {type:"forms",head:["Role","Ends in a consonant","Ends in a vowel"],rows:[
           ["topic","은","책은","는","커피는"],["subject","이","책이","가","커피가"],["object","을","책을","를","커피를"]

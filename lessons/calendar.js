@@ -33,6 +33,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Set the clock",
       blocks: [
+        {"type": "patternPeek", "label": "Clock time or duration?", "formula": "두 시 십 분 / 두 시부터 네 시까지", "note": "Read the hour first, then the minutes. For a span, say its starting and ending times with 부터 and 까지."},
         {"type": "text", "text": "Read year, month, then day. June and October are 유월 and 시월. Use native numbers for the hour, Sino-Korean for minutes. 반 adds half an hour. 오전 is before noon and 오후 is after noon."},
         {"type": "examples", "rows": [["유월 오일.", "June 5."], ["시월 이일.", "October 2."], ["오후 세 시 이십 분.", "3:20 p.m."], ["두 분이 오세요.", "Two guests are coming."], ["이 분 걸려요.", "It takes two minutes."]]},
         {"type": "repair", "ask": "Your class is tomorrow. Put 내일 into a natural invitation.", "answer": "내일 만나요.", "why": "Use 내일 directly. A clock time takes 에, as in 두 시에 만나요."}

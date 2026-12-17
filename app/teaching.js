@@ -6,10 +6,11 @@ function teachingBlock(b,i){
       const next=library[library.indexOf(lesson)+1]
       return '<p>'+prose(b.text)+'</p>'+(b.next?(next?btn("openLesson",unitName(next)+" · "+escapeHTML(lessonDisplayTitle(next)),"text-btn",next.id):btn("mode","Vocabulary","text-btn","vocab")):"")
     }
+    case "patternPeek":return btn("openPattern",escapeHTML(lessonTranslation(b.label))+icon("book",15),"text-btn",i,'aria-haspopup="dialog"')
     case "repair":return '<p>'+prose(b.ask)+'</p>'+details("Check your phrasing",'<p>'+word(b.answer)+'</p><p>'+prose(b.why)+'</p>')
     case "frame":return details("Need a sentence starter?",'<p lang="ko">'+escapeHTML(b.line)+'</p><p>'+prose(b.prompt)+'</p>')
     case "soundFocus":return '<p>'+lessonTranslation("Read aloud before you listen.")+'</p><p lang="ko">'+b.words.map(escapeHTML).join(" · ")+'</p>'+
-      details("Check the sounds",b.words.map(k=>'<div class="rule-sample">'+word(k)+guideLine(k,true,true)+listen(k)+'</div>').join(""))
+      details("Check the sounds",b.words.map(k=>'<div class="rule-sample">'+word(k)+guideLine(k,true,true)+listen(k)+'</div>').join("")+(b.note?'<p>'+prose(b.note)+'</p>':""))
     case "contrast":{
       const mode=loadLocal("compare-language","off")
       const labels={off:"Hide comparison",chinese:"Compare Chinese",japanese:"Compare Japanese"}

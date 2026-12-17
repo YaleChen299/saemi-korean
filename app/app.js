@@ -144,7 +144,7 @@ function blockHTML(b,i){
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
     case "examples":return (b.speakers?registerControl(b)+btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
-    case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
+    case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
     case "composer":return hangulComposer.html()
     case "syllables":return syllableDiagram(b.words,v??0,i)
     case "letters":return b.rows.map(([letter,ko,hint])=>
@@ -352,6 +352,11 @@ function handleAction(el){
   if(action==="say"){playKorean(value,el);return}
   if(["mode","section","close","openLesson"].includes(action))$("#dialog").close()
   switch(action){
+    case "openPattern":{
+      const b=getBlock(n)
+      modal(lessonTranslation(b.label),'<p lang="ko">'+escapeHTML(b.formula)+'</p><p>'+prose(b.note)+'</p>')
+      break
+    }
     case "registerNote":showRegister(value);break
     case "compareLanguage":persist("compare-language",value.split("-")[1]);redrawWidget(i,'[data-value="'+value+'"]');break
     case "drawStrokes":hangulComposer.draw(el.closest(".composer"));break
@@ -411,11 +416,19 @@ function handleAction(el){
       const scroll=$("#dialog").scrollTop
       const top=scrollY
       refreshSavedWords()
-      if(mode==="vocab")renderWords()
+      const previewTrigger=document.getElementById($("#dialog [data-action=exploreWord]")?.dataset.value)
+      if(mode==="vocab"&&previewTrigger){
+        for(const mark of study.querySelectorAll('[data-action="mark"]')){
+          if(mark.dataset.value===value)mark.outerHTML=bookmark(value,vocabulary.words.get(value.slice(2)).ko)
+        }
+      }else if(mode==="vocab")renderWords()
       else if(mode==="lesson")study.querySelector(".heading .mark").outerHTML=bookmark("s"+section,lesson.sections[section].title)
-      refreshSavedWords()
-  $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
-      if(dialogOpen){const trigger=document.getElementById($("#dialog [data-action=exploreWord]")?.dataset.value);if(trigger)previewWord(trigger);else savedModal();$("#dialog").scrollTop=scroll}
+      $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
+      if(dialogOpen){
+        if(previewTrigger)previewWord(previewTrigger)
+        else savedModal()
+        $("#dialog").scrollTop=scroll
+      }
       else {window.scrollTo(0,top);notify(on?"Bookmark removed":"Saved for review")}
       document.querySelector((dialogOpen?"dialog ":"#study ")+'[data-action="mark"][data-value="'+value+'"]')?.focus({preventScroll:true})
       break

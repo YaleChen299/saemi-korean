@@ -103,5 +103,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["alternations"], {
   "If 音便 helps you remember that forms change, still learn which Korean verbs alternate. 입다 gives 입어요.": "可以借日语的音便理解词形会变化，但哪些韩语动词会变要单独记。比如 입다 变成 입어요。",
   "Use 듣다 to say what you listen to.": "用 듣다 说说你听什么。",
   "Learn 듣다 with 들어요. For comparison, 받다 keeps its ㄷ in 받아요.": "把 듣다 和 들어요 成对记；作对照，받다 在 받아요 里保留 ㄷ。",
-  "Describe a walk and what you listen to. Add a third line using a regular verb.": "说说你在哪里散步、听什么，再用一个规则动词补一句。"
+  "Describe a walk and what you listen to. Add a third line using a regular verb.": "说说你在哪里散步、听什么，再用一个规则动词补一句。",
+  "Does this stem change?": "这个词干会变吗？",
+  "The final ㄷ alone cannot predict the polite form. Learn each verb with an example; then put a different ending on the same stem.": "光看收音 ㄷ 还不能确定礼貌形。把动词和例句一起记，再给同一个词干换词尾试试。"
 })

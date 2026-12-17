@@ -77,5 +77,7 @@ Object.assign(lessonLocales["zh-Hans"].lessons["descriptions"], {
   "小さいかばん and 작은 가방 have the same order. Learn the Korean pair 작아요 and 작은 so you can both identify and describe it.": "小さいかばん 和 작은 가방 词序相同。把 작아요 和 작은 成对记，既会说“包很小”，也会说“小包”。",
   "Ask for the small bag. How does 작다 fit before 가방?": "说“请给我小包”。작다 放在 가방 前面该怎么变？",
   "작아요 can finish a sentence. 작은 goes directly before the thing it describes.": "작아요 能用来收尾；修饰后面的包时，要说 작은 가방。",
-  "Describe your own bag with size and colour. Let a partner choose between two objects.": "用大小和颜色描述自己的包，让对方从两件东西里选出来。"
+  "Describe your own bag with size and colour. Let a partner choose between two objects.": "用大小和颜色描述自己的包，让对方从两件东西里选出来。",
+  "A description before a noun": "名词前的修饰语",
+  "작은 identifies the bag by size. 저기 있는 identifies it by location. Both put the information the listener needs before 가방.": "작은 用大小区分包，저기 있는 用位置区分包。两种说法都把辨认所需的信息放在 가방 前面。"
 })
