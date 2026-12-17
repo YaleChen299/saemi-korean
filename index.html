@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbfbf8">
+<title>Haru Korean · Learn Korean</title>
+<link rel="icon" href="assets/haru.svg" type="image/svg+xml">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+<button class="brand" data-action="home" data-label="Haru Korean, lesson home" aria-label="Haru Korean, lesson home"><img src="assets/haru.svg" width="51" height="51" alt="">Haru Korean</button>
+<nav id="tabs" data-label="Study modes" aria-label="Study modes"></nav>
+<div class="tools">
+<select id="lesson-language" translate="no" aria-label="Language" data-label="Language"></select>
+<div id="appearance">
+<button class="ico" id="theme" data-action="appearance" data-label="Appearance" aria-label="Appearance" aria-expanded="false" aria-controls="themePanel"></button>
+<div class="popup" id="themePanel" role="group" data-label="Appearance" aria-label="Appearance" hidden></div>
+</div>
+<div class="relative"><button id="audio" aria-expanded="false" aria-controls="soundPanel" data-action="audio" data-label="Audio settings" aria-label="Audio settings"></button><div class="popup" id="soundPanel" hidden></div></div>
+<span class="divider"></span><button id="saved" class="ico" data-label="Saved items" aria-label="Saved items" data-action="saved"></button>
+</div>
+</div></header>
+<main class="wrap">
+<div id="hero"></div>
+<div id="study" tabindex="-1"></div>
+<noscript>Open this lesson in a browser with JavaScript enabled for interactive examples, pronunciation and quizzes.</noscript>
+<footer><span>Haru Korean</span><div><button data-action="progressLinks" data-caption="Transfer progress">Transfer progress</button><button data-action="about" data-caption="Lesson notes">Lesson notes</button><button data-action="help" data-caption="Audio help">Audio help</button></div></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<script>window.HARU_LESSONS = []</script>
+<script src="lessons/hangul.js"></script>
+<script src="lessons/present.js"></script>
+<script src="lessons/particles.js"></script>
+<script src="lessons/tense.js"></script>
+<script src="lessons/alternations.js"></script>
+<script src="lessons/identity.js"></script>
+<script src="lessons/negation.js"></script>
+<script src="lessons/questions.js"></script>
+<script src="lessons/counting.js"></script>
+<script src="lessons/calendar.js"></script>
+<script src="lessons/places.js"></script>
+<script src="lessons/requests.js"></script>
+<script src="lessons/meeting.js"></script>
+<script src="lessons/respect.js"></script>
+<script src="lessons/ability.js"></script>
+<script src="lessons/plans.js"></script>
+<script src="lessons/connections.js"></script>
+<script src="lessons/rules.js"></script>
+<script src="lessons/reschedule.js"></script>
+<script src="lessons/descriptions.js"></script>
+<script src="lessons/relative-time.js"></script>
+<script src="lessons/choices.js"></script>
+<script src="lessons/experience.js"></script>
+<script src="lessons/sound-lab.js"></script>
+<script src="lessons/day-out.js"></script>
+<script src="ui.js"></script>
+<script src="sound.js"></script>
+<script src="sound-rules.js"></script>
+<script src="pronunciation.js"></script>
+<script src="family-readings.js"></script>
+<script src="course.js"></script>
+<script src="word-data.js"></script>
+<script src="word-examples.js"></script>
+<script src="word-families.js"></script>
+<script src="vocabulary.js"></script>
+<script src="lesson-language.js"></script>
+<script src="locales/zh-Hans.js"></script>
+<script src="locales/zh-Hans/ability.js"></script>
+<script src="locales/zh-Hans/alternations.js"></script>
+<script src="locales/zh-Hans/calendar.js"></script>
+<script src="locales/zh-Hans/choices.js"></script>
+<script src="locales/zh-Hans/connections.js"></script>
+<script src="locales/zh-Hans/counting.js"></script>
+<script src="locales/zh-Hans/day-out.js"></script>
+<script src="locales/zh-Hans/descriptions.js"></script>
+<script src="locales/zh-Hans/experience.js"></script>
+<script src="locales/zh-Hans/hangul.js"></script>
+<script src="locales/zh-Hans/identity.js"></script>
+<script src="locales/zh-Hans/meeting.js"></script>
+<script src="locales/zh-Hans/negation.js"></script>
+<script src="locales/zh-Hans/particles.js"></script>
+<script src="locales/zh-Hans/places.js"></script>
+<script src="locales/zh-Hans/plans.js"></script>
+<script src="locales/zh-Hans/present.js"></script>
+<script src="locales/zh-Hans/questions.js"></script>
+<script src="locales/zh-Hans/relative-time.js"></script>
+<script src="locales/zh-Hans/requests.js"></script>
+<script src="locales/zh-Hans/reschedule.js"></script>
+<script src="locales/zh-Hans/respect.js"></script>
+<script src="locales/zh-Hans/rules.js"></script>
+<script src="locales/zh-Hans/shared.js"></script>
+<script src="locales/zh-Hans/sound-lab.js"></script>
+<script src="locales/zh-Hans/tense.js"></script>
+<script src="locales/zh-Hans/meanings.js"></script>
+<script src="vendor/progress-qr.js"></script>
+<script src="progress-links.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

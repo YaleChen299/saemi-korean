@@ -1,0 +1,152 @@
+// Haru Korean · Unit 05
+window.HARU_LESSONS.push({
+  scene: [["bag", "가방", "bag"], ["card", "학생증", "student ID"], ["book", "제 책", "my book"]],
+  id: "identity",
+  version: 1,
+  number: "05",
+  level: "Beginner",
+  minutes: 22,
+  title: "Identity",
+  accent: "& possession",
+  korean: "소개와 소유",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "At the lost-property desk",
+      blocks: [
+        {"type": "exchange", "rows": [["A", "이거 누구 거예요?", "Whose is this?"], ["B", "제 거예요.", "It’s mine."], ["A", "가방에 학생증이 있어요?", "Is there a student ID in the bag?"], ["B", "아니요, 없어요.", "No, there isn’t."]]},
+        {"type": "breakdown", "line": "가방에 학생증이 있어요?", "parts": ["가방 + 에 · in the bag", "학생증 + 이 · the ID, subject", "있어요 · is it there?"]},
+        {"type": "tip", "title": "In conversation", "text": "저 is useful in polite self-introductions."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Name or deny",
+      blocks: [
+        {"type": "text", "text": "Attach 이에요 directly after a final consonant and 예요 after a vowel. To deny an identity, mark the noun with 이 or 가 and write 아니에요 as a separate word."},
+        {"type": "examples", "rows": [["학생이에요.", "I’m a student."], ["의사예요.", "I’m a doctor."], ["학생이 아니에요.", "I’m not a student."], ["의사가 아니에요.", "I’m not a doctor."]]}
+      ]
+    },
+    {
+      label: "In context",
+      title: "Find the owner",
+      blocks: [
+        {
+          type: "text",
+          text: "Use 있어요 for presence and 없어요 for absence. A place marked with 에 locates the item. A person as topic can make the same structure express possession. The possessive 저의 shortens to 제. Learn 누구 거예요? as a whole."
+        },
+        {"type": "examples", "rows": [["가방에 책이 있어요.", "There’s a book in the bag."], ["저는 책이 있어요.", "I have a book."], ["제 책이에요.", "It’s my book."], ["누구 거예요?", "Whose is it?"]]},
+        {"type": "note", "title": "Word origins", "text": "학생증 adds 證 “certificate” to 學生 “student.” That last syllable changes the person into the document that identifies them."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "One student card",
+      blocks: [
+        {"type": "text", "text": "Keep the card fixed. Which part of each answer tells you what the question is asking about?"},
+        {
+          type: "practice",
+          kind: "identity",
+          rows: [
+            ["Identity", "이게 뭐예요?", "학생증이에요.", "It’s a student ID. Identify the object."],
+            ["Owner", "누구 거예요?", "제 거예요.", "It’s mine. 제 marks the owner."],
+            ["Presence", "가방에 있어요?", "네, 가방에 있어요.", "Yes, it’s in the bag. 에 marks the location."],
+            ["Absence", "책도 있어요?", "아니요, 없어요.", "No, there’s no book. 아니요 is the reply, 없어요 the explanation."]
+          ]
+        }
+      ]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Which reply denies identity? Which can stand alone as “no”?"},
+        {"type": "ear", "rows": [["아니에요", "it isn’t"], ["아니요", "no"], ["학생증", "student card"], ["학생증이", "card + subject"]]},
+        {
+          type: "task",
+          prompt: "Introduce yourself in two lines. Claim an object and ask whether a second object is inside it.",
+          answer: "저는 유나예요. 학생이에요. 제 가방이에요. 가방에 책이 있어요?",
+          meaning: "I’m Yuna. I’m a student. It’s my bag. Is there a book in it?",
+          criteria: ["Did you attach the identity ending and mark the thing whose presence you asked about?"]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["학생", "student", "Core words", "學生"],
+    ["의사", "doctor", "Core words", "醫師"],
+    ["학생증", "student ID", "Core words", "學生證"],
+    ["가방", "bag", "Core words", "From Japanese かばん"],
+    ["제", "my", "Core words", "Short for 저의"],
+    ["누구", "who", "Core words", "Native Korean"],
+    ["있다", "exist", "Core words", "Native Korean"],
+    ["없다", "be absent", "Core words", "Native Korean"],
+    ["저의", "my", "In practice", "저 + possessive 의"],
+    ["아니요", "no", "In practice", "Standalone reply"],
+    ["아니에요", "is not", "In practice", "아니다 in polite speech"],
+    ["책", "book", "In practice", "冊 · volume"],
+    ["거", "thing", "In practice", "Conversational form of 것"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {"ask": "Complete 저는 의사__", "options": ["예요", "이에요", "아니요"], "answer": 0, "why": "의사 ends in a vowel."},
+        {"ask": "Deny being a student. Complete 학생__ 아니에요.", "options": ["이", "가", "을"], "answer": 0, "why": "After 생, use 이 before 아니에요."},
+        {"ask": "Which phrase is the shortened form of 저의 책?", "options": ["저 책", "제 책", "제게 책"], "answer": 1, "why": "제 combines 저 and 의. 저 책 means that book over there."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {"ask": "Tell the clerk you have no student ID.", "options": ["저는 학생이 아니에요.", "저는 학생증이 없어요.", "저는 학생증이에요."], "answer": 1, "why": "없어요 denies possession. 아니에요 would deny identity."},
+        {"ask": "Answer only “no” to a yes-or-no question.", "options": ["아니요.", "아니에요.", "있어요."], "answer": 0, "why": "아니요 can stand alone as the negative reply."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["No, there isn’t.", "Whose is this?", "It’s mine."],
+          answer: 0,
+          why: "In this exchange, “아니요, 없어요.” means “No, there isn’t.”",
+          line: "아니요, 없어요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {"ask": "Build “Whose is this?” using 3 tiles. Start with 이거.", "tiles": ["거예요", "학생", "이거", "누구"], "order": [2, 3, 0], "solution": "이거 누구 거예요?", "why": "이거 points to the item. 누구 asks about the owner and 거예요 stands for the thing that belongs to them."},
+        {
+          ask: "Build “Is there a student ID in the bag?” using 3 tiles. Start with 가방에.",
+          tiles: ["학생", "가방에", "학생증이", "있어요"],
+          order: [1, 2, 3],
+          solution: "가방에 학생증이 있어요?",
+          why: "가방에 names the location. 학생증 ends in ㅇ, so use 이 before 있어요."
+        },
+        {
+          ask: "Build “There’s a book in the bag.” using 3 tiles. Start with 가방에.",
+          tiles: ["있어요", "학생", "가방에", "책이"],
+          order: [2, 3, 0],
+          solution: "가방에 책이 있어요.",
+          why: "The place takes 에. 책 takes 이 because it ends in ㄱ. 있어요 says it is there."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “student ID”?", "options": ["학생", "의사", "학생증"], "answer": 2, "why": "학생증 means “student ID.” 學生證."},
+        {"ask": "Which line expresses “Whose is it?”?", "options": ["학생이에요.", "누구 거예요?", "의사예요."], "answer": 1, "why": "누구 거예요? means “Whose is it?” Pay attention to 거예요."},
+        {"ask": "Which meaning best matches this form?", "options": ["no", "student card", "it isn’t"], "answer": 2, "why": "아니에요 means “it isn’t” here. Compare 아니요 (“no”).", "line": "아니에요"}
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "학생 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=31670"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"],
+    ["Korean Language and Culture · UBC", "Expressing possession", "https://korean.arts.ubc.ca/lesson-6-lesson-notes/6-2-possession-with-%EC%9E%88%EC%96%B4%EC%9A%94-and-%EC%97%86%EC%96%B4%EC%9A%94/"]
+  ]
+})

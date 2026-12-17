@@ -1,0 +1,155 @@
+// Haru Korean · Unit 11
+window.HARU_LESSONS.push({
+  scene: [["roll", "김밥", "gimbap"], ["cup", "물", "water"], ["bag", "포장", "takeaway"]],
+  id: "requests",
+  version: 1,
+  number: "11",
+  level: "Beginner",
+  minutes: 22,
+  title: "Ordering",
+  accent: "at a café",
+  korean: "주문과 부탁",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "At the takeaway counter",
+      blocks: [
+        {
+          type: "exchange",
+          rows: [["A", "저기요, 메뉴 좀 보여 주세요.", "Excuse me, could I see the menu?"], ["B", "네, 여기 있어요.", "Sure, here you are."], ["A", "김밥 두 줄 주세요. 포장해 주세요.", "Two rolls of gimbap, please. Please pack them to go."]]
+        },
+        {"type": "breakdown", "line": "김밥 두 줄 주세요.", "parts": ["김밥 · rice rolls", "두 · two", "줄 · roll counter", "주 + 세요 · please give me"]},
+        {"type": "tip", "title": "In conversation", "text": "저기요 can attract attention politely in a café."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Ask for a thing or an action",
+      blocks: [
+        {"type": "text", "text": "Place an item or quantity before 주세요. For a favor, combine the action stem with 아 or 어, then add 주세요. 하다 becomes 해. 메뉴 주세요 asks for the menu itself. 보여 주세요 asks someone to show it."},
+        {
+          type: "examples",
+          rows: [["물 주세요.", "Water, please."], ["물 한 잔 주세요.", "One glass of water, please."], ["열어 주세요.", "Please open it."], ["메뉴를 보여 주세요.", "Please show me the menu."], ["설명해 주세요.", "Please explain it."]]
+        }
+      ]
+    },
+    {
+      label: "In context",
+      title: "Who receives it?",
+      blocks: [
+        {"type": "text", "text": "A recipient can take 한테 or 에게. Compare a destination marked with 에. Start a request with 저기요 to catch someone’s attention. Use 좀 to soften the request and close with 감사합니다."},
+        {"type": "examples", "rows": [["친구한테 사진을 보내요.", "I send a photo to a friend."], ["친구에게 보내요.", "I send it to a friend."], ["학교에 가요.", "I go to school."], ["포장해 주세요.", "Please pack it to go."]]},
+        {"type": "note", "title": "Word origins", "text": "김 is a sheet of seaweed and 밥 is cooked rice. Together 김밥 names the dish. 줄 counts the long rolls."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "Two turns at the counter",
+      blocks: [{"type": "text", "text": "Select an item and a quantity. Decide what you want the server to do next, then play the whole order."}, {"type": "practice", "kind": "requests", "rows": []}]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Listen to both requests. Where does 좀 fit?"},
+        {"type": "ear", "rows": [["물 주세요", "water, please"], ["물 좀 주세요", "could I have water?"], ["감사합니다", "thank you"]]},
+        {
+          type: "task",
+          prompt: "Order a snack and a drink, specify quantities, and request takeaway. Give a polite closing.",
+          answer: "김밥 두 줄하고 물 한 잔 주세요. 포장해 주세요. 감사합니다.",
+          meaning: "Please give me two rolls of gimbap and a glass of water. To go, please. Thank you.",
+          criteria: ["Did you choose different counters for the food and drink and end politely?"]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["메뉴", "menu", "Core words", "Loanword · list of dishes"],
+    ["물", "water", "Core words", "Native Korean"],
+    ["김밥", "seaweed rice roll", "Core words", "김 + 밥"],
+    ["줄", "counter for rolls or lines", "Core words", "Native Korean · long items"],
+    ["포장", "packing", "Core words", "包裝"],
+    ["보여 주다", "show", "Core words", "보이다 + 주다"],
+    ["좀", "a little", "Core words", "Short for 조금 · softens a request"],
+    ["설명", "explanation", "Core words", "說明"],
+    ["저기요", "excuse me", "In practice", "Attract attention"],
+    ["잔", "cup", "In practice", "盞 · cup counter"],
+    ["주세요", "please give", "In practice", "주다 + 세요"],
+    ["친구", "friend", "In practice", "親舊 · close + longstanding"],
+    ["보내다", "send", "In practice", "보내요"],
+    ["감사합니다", "thank you", "In practice", "感謝 + 합니다"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {"ask": "Ask for one glass of water.", "options": ["물 하나 잔 주세요.", "물 한 줄 주세요.", "물 한 잔 주세요."], "answer": 2, "why": "한 before 잔 counts a drink."},
+        {"ask": "Ask the server explicitly to show a menu.", "options": ["메뉴를 보여 주세요.", "메뉴 주세요.", "메뉴를 포장해 주세요."], "answer": 0, "why": "보여 주세요 requests the action of showing."},
+        {"ask": "Mark a friend as recipient in 친구__ 사진을 보내요.", "options": ["에서", "한테", "까지"], "answer": 1, "why": "한테 marks a personal recipient."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {"ask": "What does 좀 usually do in 메뉴 좀 보여 주세요?", "options": ["Orders less food", "Softens the request", "Asks for two copies"], "answer": 1, "why": "The speaker is being courteous."},
+        {"ask": "You want takeaway. Which request fits?", "options": ["포장해 주세요.", "설명해 주세요.", "열어 주세요."], "answer": 0, "why": "포장 means packing or wrapping."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["Two rolls of gimbap, please. Please pack them to go.", "Excuse me, could I see the menu?", "Sure, here you are."],
+          answer: 0,
+          why: "In this exchange, “김밥 두 줄 주세요. 포장해 주세요.” means “Two rolls of gimbap, please. Please pack them to go.”",
+          line: "김밥 두 줄 주세요. 포장해 주세요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {
+          ask: "Build “One glass of water, please.” using 4 tiles. Begin with 물 한.",
+          tiles: ["주세요", "메뉴", "물", "한", "잔"],
+          order: [2, 3, 4, 0],
+          solution: "물 한 잔 주세요.",
+          why: "물 is the item. 한 잔 specifies one glass. 주세요 makes a polite request."
+        },
+        {
+          ask: "Build “Please show me the menu.” using 3 tiles. Start with 메뉴를. Keep the particle.",
+          tiles: ["메뉴", "메뉴를", "보여", "주세요"],
+          order: [1, 2, 3],
+          solution: "메뉴를 보여 주세요.",
+          why: "Keep 를 on 메뉴. 보여 주세요 asks someone to show it to you."
+        },
+        {
+          ask: "Build “I send a photo to a friend.” using 3 tiles. Start with 친구한테.",
+          tiles: ["보내요", "메뉴", "친구한테", "사진을"],
+          order: [2, 3, 0],
+          solution: "친구한테 사진을 보내요.",
+          why: "친구한테 identifies the recipient. 사진을 marks the photo as the thing you send."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “seaweed rice roll”?", "options": ["김밥", "메뉴", "물"], "answer": 0, "why": "김밥 means “seaweed rice roll.” 김 + 밥."},
+        {"ask": "Which line expresses “Please pack it to go.”?", "options": ["물 주세요.", "포장해 주세요.", "물 한 잔 주세요."], "answer": 1, "why": "포장해 주세요. means “Please pack it to go.” Pay attention to 주세요."},
+        {
+          ask: "Which meaning best matches this form?",
+          options: ["please show me", "thank you", "water, please"],
+          answer: 2,
+          why: "물 주세요 means “water, please” here. Compare 물 좀 주세요 (“could I have water?”).",
+          line: "물 주세요"
+        }
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "김밥 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=58106"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"]
+  ]
+})

@@ -1,0 +1,177 @@
+// Haru Korean · Unit 17
+window.HARU_LESSONS.push({
+  scene: [["camera", "사진", "photo"], ["ticket", "표", "ticket"], ["bag", "가방", "bag"]],
+  id: "rules",
+  version: 1,
+  number: "17",
+  level: "Beginner",
+  minutes: 26,
+  title: "Permission",
+  accent: "& rules",
+  korean: "조건, 허락, 의무",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "A gallery signboard",
+      blocks: [
+        {
+          type: "exchange",
+          rows: [
+            ["A", "여기서 사진을 찍어도 돼요?", "May I take photos here?"],
+            ["B", "네, 플래시는 쓰면 안 돼요.", "Yes, but you can’t use flash."],
+            ["A", "가방을 맡겨야 해요?", "Do I have to check my bag?"],
+            ["B", "아니요, 안 맡겨도 돼요.", "No, you don’t have to."]
+          ]
+        },
+        {"type": "breakdown", "line": "가방을 맡겨야 해요?", "parts": ["가방 + 을 · bag, object", "맡기 + 어야 · must check", "해요 · completes the obligation"]},
+        {"type": "tip", "title": "In conversation", "text": "These rules belong to our imaginary gallery. Ask a staff member if a real sign is unclear."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Start with “if”",
+      blocks: [
+        {"type": "text", "text": "Add 면 after a vowel or ㄹ and 으면 after most consonants. 듣다 changes to 들으면. The condition comes first. To ask permission, use 아도 or 어도 plus 돼요 with a questioning tone."},
+        {
+          type: "examples",
+          rows: [
+            ["가면 만나요.", "If I go, I meet them."],
+            ["먹으면 좋아요.", "It’s good if you eat it."],
+            ["서울에 살면 편해요.", "It’s convenient if you live in Seoul."],
+            ["들으면 알아요.", "You’ll know if you listen."],
+            ["들어가도 돼요?", "May I go in?"]
+          ]
+        }
+      ]
+    },
+    {
+      label: "In context",
+      title: "Where does 안 go?",
+      blocks: [
+        {
+          type: "text",
+          text: "Use 아야 or 어야 해요 to require something. A condition followed by 안 돼요 prohibits it. Placing 안 before the action in 안 해도 돼요 gives permission to skip it. 지 마세요 is a direct request to stop or refrain."
+        },
+        {
+          type: "examples",
+          rows: [
+            ["사진을 찍어도 돼요.", "Photos are allowed."],
+            ["가방을 맡겨야 해요.", "You must check your bag."],
+            ["플래시를 쓰면 안 돼요.", "Flash is prohibited."],
+            ["안 맡겨도 돼요.", "You don’t have to check it."],
+            ["찍지 마세요.", "Please don’t take pictures."]
+          ]
+        },
+        {"type": "note", "title": "Word origins", "text": "사진 (寫眞) combines 寫 “depict” with 眞 “truth.” The verb 찍다 turns the noun into the action of taking a picture."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "Design a sign",
+      blocks: [{"type": "text", "text": "Set the rules for a fictional gallery. Is the action allowed? Can a visitor skip it? At least one choice must stay open."}, {"type": "practice", "kind": "rules", "rows": []}]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Listen for 안. Does it come before the action or after 면?"},
+        {"type": "ear", "rows": [["해도 돼요", "you may"], ["안 해도 돼요", "you don’t have to"], ["하면 안 돼요", "you mustn’t"], ["맡기다", "check a bag"]]},
+        {
+          type: "task",
+          prompt: "Give a friend one gallery rule of each kind. Then answer a question about something optional without accidentally forbidding it.",
+          answer: "사진을 찍어도 돼요. 플래시를 쓰면 안 돼요. 표를 보여 줘야 해요. 가방은 안 맡겨도 돼요.",
+          meaning: "Photos are allowed. Flash is prohibited. Tickets must be shown. Checking your bag is optional.",
+          criteria: ["Did you distinguish permission, prohibition, obligation and permission to skip?"]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["사진", "photo", "Core words", "寫眞"],
+    ["찍다", "take a photo", "Core words", "Native Korean"],
+    ["플래시", "flash", "Core words", "English loanword · flash"],
+    ["맡기다", "entrust", "Core words", "Native Korean"],
+    ["들어가다", "enter", "Core words", "Native Korean"],
+    ["허락", "permission", "Core words", "許諾"],
+    ["의무", "obligation", "Core words", "義務"],
+    ["규칙", "rule", "Core words", "規則"],
+    ["되다", "be allowed here", "In practice", "되어요 contracts to 돼요"],
+    ["가방", "bag", "In practice", "From Japanese かばん"],
+    ["표", "ticket", "In practice", "票"],
+    ["쓰다", "use", "In practice", "쓰면"],
+    ["듣다", "listen", "In practice", "들으면"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {"ask": "A task is optional. What can you say?", "options": ["안 해도 돼요.", "하면 안 돼요.", "해야 해요."], "answer": 0, "why": "Permission to skip means the task is optional."},
+        {"ask": "Forbid flash.", "options": ["플래시를 안 써도 돼요.", "플래시를 써야 해요.", "플래시를 쓰면 안 돼요."], "answer": 2, "why": "After the condition, 안 돼요 rules out the action."},
+        {"ask": "Make a condition with 듣다 meaning listen.", "options": ["듣으면", "들으면", "들어면"], "answer": 1, "why": "ㄷ changes to ㄹ before 으면."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {"ask": "Ask whether checking a bag is required.", "options": ["가방을 맡겨도 돼요?", "가방을 맡겼어요?", "가방을 맡겨야 해요?"], "answer": 2, "why": "야 해요 asks about an obligation here."},
+        {"ask": "Give a direct negative instruction about photos.", "options": ["사진을 찍어도 돼요.", "사진을 찍지 마세요.", "사진을 찍어야 해요."], "answer": 1, "why": "지 마세요 directly asks someone to refrain."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["No, you don’t have to.", "May I take photos here?", "Yes, but you can’t use flash."],
+          answer: 0,
+          why: "In this exchange, “아니요, 안 맡겨도 돼요.” means “No, you don’t have to.”",
+          line: "아니요, 안 맡겨도 돼요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {
+          ask: "Build “May I take photos here?” using 4 tiles. Begin with 여기서 사진을.",
+          tiles: ["돼요", "사진", "여기서", "사진을", "찍어도"],
+          order: [2, 3, 4, 0],
+          solution: "여기서 사진을 찍어도 돼요?",
+          why: "여기서 is the activity site. Keep 을 on 사진. 찍어도 돼요 asks for permission."
+        },
+        {
+          ask: "Build “Flash is prohibited.” using 4 tiles. Begin with 플래시를 쓰면.",
+          tiles: ["사진", "플래시를", "쓰면", "안", "돼요"],
+          order: [1, 2, 3, 4],
+          solution: "플래시를 쓰면 안 돼요.",
+          why: "The condition 쓰면 followed by 안 돼요 prohibits using the flash."
+        },
+        {
+          ask: "Build “Do I have to check my bag?” using 3 tiles. Start with 가방을.",
+          tiles: ["해요", "사진", "가방을", "맡겨야"],
+          order: [2, 3, 0],
+          solution: "가방을 맡겨야 해요?",
+          why: "가방을 is the bag being checked. 맡겨야 해요 asks whether checking it is required."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “flash”?", "options": ["플래시", "사진", "찍다"], "answer": 0, "why": "플래시 means “flash.” English loanword · flash."},
+        {"ask": "Which line expresses “Please don’t take pictures.”?", "options": ["가면 만나요.", "찍지 마세요.", "먹으면 좋아요."], "answer": 1, "why": "찍지 마세요. means “Please don’t take pictures.” Pay attention to 마세요."},
+        {
+          ask: "Which meaning best matches this form?",
+          options: ["you don’t have to", "you mustn’t", "you may"],
+          answer: 2,
+          why: "해도 돼요 means “you may” here. Compare 안 해도 돼요 (“you don’t have to”).",
+          line: "해도 돼요"
+        }
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "허락 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=86945"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"]
+  ]
+})

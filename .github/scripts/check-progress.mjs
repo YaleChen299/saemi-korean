@@ -1,0 +1,41 @@
+// The preview must work with no storage access. Only the explicit import may write.
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import vm from 'node:vm'
+import {gzipSync} from 'node:zlib'
+
+export async function checkProgress(library){
+  const file=new URL('../../progress-links.js',import.meta.url)
+  const location={hash:'',href:'https://example.org/korean/'}
+  const emptyDialog={open:false,close(){this.open=false}}
+  let message=''
+  const context=vm.createContext({
+    library,location,URL,atob,Blob,ReadableStream,DecompressionStream,TextDecoder,
+    document:{addEventListener(){}},$:()=>emptyDialog,btn:()=>"",
+    modal(){emptyDialog.open=true},notify(text){message=text},
+    history:{replaceState(_state,_title,url){location.href=url.href;location.hash=url.hash}}
+  })
+  vm.runInContext(fs.readFileSync(file,'utf8'),context)
+  const {id,version}=library[0]
+  const row=[id,version,0,[0],['w0'],null,{},null]
+  const plain=json=>'#haru-progress=1.'+Buffer.from(JSON.stringify(json)).toString('base64url')
+  const gzip=text=>'#haru-progress=2.'+gzipSync(text).toString('base64url')
+  for(const fragment of [plain([id,[row]]),gzip(JSON.stringify([id,[row]]))]){
+    await context.previewProgress(fragment)
+    assert.ok(emptyDialog.open)
+    emptyDialog.close()
+    context.importProgress()
+  }
+  for(const fragment of [plain([id,[row,row]]),plain([id,[[...row,'extra']]]),
+    plain([id,[[id,version,0,[],['w0','w0'],null,{},null]]]),
+    gzip(' '.repeat(100001)), '#haru-progress=2.invalid']){
+    location.hash=fragment
+    location.href='https://example.org/korean/'+fragment
+    message=''
+    await context.previewProgress()
+    assert.equal(emptyDialog.open,false)
+    assert.equal(location.href,'https://example.org/korean/')
+    assert.match(message,/Nothing was imported/)
+  }
+  console.log('Checked progress preview, dismissal and invalid snapshot fallback')
+}

@@ -1,0 +1,190 @@
+// Haru Korean · Unit 24
+window.HARU_LESSONS.push({
+  scene: [["camera", "사진", "photography"], ["ticket", "입장료", "admission"], ["cup", "음료", "drink"]],
+  id: "day-out",
+  version: 1,
+  number: "24",
+  level: "Beginner",
+  minutes: 35,
+  title: "A day",
+  accent: "in Seoul",
+  korean: "서울에서 보낸 하루",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "Your two-person day pass",
+      blocks: [
+        {
+          type: "exchange",
+          rows: [
+            ["A", "가고 싶은 전시회는 표가 매진됐어요.", "The exhibition I want to see has sold out."],
+            ["B", "그럼 도서관 옆에 있는 전시회에 갈까요?", "Then shall we go to the exhibition next to the library?"],
+            ["A", "좋아요. 거기가 더 싸요.", "Sounds good. That one’s cheaper."],
+            ["B", "제가 표를 예매할게요.", "I’ll book the tickets."]
+          ]
+        },
+        {"type": "breakdown", "line": "제가 표를 예매할게요.", "parts": ["제가 · I, the volunteer", "표 + 를 · tickets, object", "예매하 + ㄹ게요 · I’ll book in advance"]},
+        {"type": "tip", "title": "In conversation", "text": "Keep the plan friendly and the order polite. At the counter you can omit the subject when it’s clear who is ordering."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Agree on a plan",
+      blocks: [
+        {
+          type: "text",
+          text: "Two people share 18,000 won and prefer photography. A photo exhibition starts at two. A painting exhibition starts at three beside the library. Both last an hour. The café closes at five. Ask about photography inside, choose between a bus and walking, then offer to book."
+        },
+        {"type": "examples", "rows": [["사진을 찍어도 돼요?", "May I take photos?"], ["역 앞에서 만날까요?", "Shall we meet outside the station?"], ["버스가 더 빨라요.", "The bus is faster."], ["제가 표를 예매할게요.", "I’ll book the tickets."]]}
+      ]
+    },
+    {
+      label: "In context",
+      title: "Make a repair",
+      blocks: [
+        {
+          type: "text",
+          text: "The photo show sells out. Keep the meeting point, give the reason, and confirm the later start. A 20-minute walk or a 10-minute bus ride fits if you meet at 2:30. Travel is prepaid. Allow time for drinks after the show."
+        },
+        {
+          type: "examples",
+          rows: [["표가 매진됐어요.", "The tickets have sold out."], ["세 시에 갈까요?", "Shall we go at three?"], ["커피 두 잔 주세요.", "Two coffees, please."], ["사진은 안 찍어도 돼요.", "You don’t have to take pictures."]]
+        },
+        {"type": "note", "title": "Word origins", "text": "입장료 (入場料) combines 入場 “entry” and 料 “fee.” A ticket 표 is what you receive after paying the fee."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "Plan, repair and pay",
+      blocks: [
+        {"type": "text", "text": "Choose how to get to the photo show. Open the ticket update, choose a replacement and confirm the route. Order a drink for each person. Predict the amount left from 18,000 won and compare it with the receipt."},
+        {"type": "practice", "kind": "day-out", "rows": []}
+      ]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Repeat the new time, admission fee and amount left. Notice the linking in 옆에."},
+        {"type": "ear", "rows": [["옆에", "next to"], ["입장료", "admission"], ["오후 세 시", "three p.m."], ["사천 원", "four thousand won"], ["매진됐어요", "sold out"]]},
+        {
+          type: "task",
+          prompt: "Write the agreed itinerary, one corrective message, the order and a five-sentence recap.",
+          answer: "두 시 반에 역 앞에서 만나요. 표가 매진돼서 세 시에 그림 전시회에 갈까요? 커피 두 잔 주세요. 어제 도서관 옆에 있는 전시회에 갔어요. 사진을 보고 싶었지만 그림도 좋았어요. 이런 전시회에 가 본 적이 없었어요. 친구하고 카페에서 커피를 마셨어요. 다음에는 사진 전시회에 갈 거예요.",
+          meaning: "Meet at the station at 2:30. The tickets sold out, so shall we see the paintings at three? Two coffees, please. Yesterday I went to the exhibition beside the library. I wanted photographs but enjoyed the paintings too. It was my first such show. I had coffee with a friend. Next time I’ll see photographs.",
+          criteria: [
+            "My times and total match the revised plan.",
+            "My recap has a modifier, contrast, past, experience and plan.",
+            "My register suits each listener.",
+            "I can read the changed time and price clearly.",
+            "I gave a reason and proposed an alternative."
+          ]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["서울", "Seoul", "Core words", "Place name · capital of South Korea"],
+    ["표", "ticket", "Core words", "票"],
+    ["입장료", "admission fee", "Core words", "入場料"],
+    ["매진", "sold out", "Core words", "賣盡"],
+    ["예산", "budget", "Core words", "豫算"],
+    ["길", "way", "Core words", "Native Korean"],
+    ["전시회", "exhibition", "Core words", "展示會"],
+    ["예매하다", "book in advance", "Core words", "豫買 + 하다"],
+    ["사진", "photograph", "In practice", "寫眞"],
+    ["그림", "picture", "In practice", "From 그리다, to draw"],
+    ["시작", "start", "In practice", "始作"],
+    ["카페", "café", "In practice", "Loanword · coffee shop"],
+    ["음료", "drink", "In practice", "飮料"],
+    ["약속", "arrangement", "In practice", "約束"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {
+          ask: "Two B tickets and two drinks cost 14,000 won. How much of 18,000 won remains?",
+          options: ["육천 원", "팔천 원", "사천 원"],
+          answer: 2,
+          why: "Two tickets cost 8,000 and the drinks cost 6,000. This leaves 4,000."
+        },
+        {"ask": "Suggest the exhibition beside the library.", "options": ["도서관에 갔어요?", "카페에서 만날까요?", "도서관 옆에 있는 전시회에 갈까요?"], "answer": 2, "why": "있는 describes the exhibition and 에 marks the destination."},
+        {"ask": "Ask whether photography is permitted.", "options": ["사진을 찍어야 해요?", "사진을 찍었어요?", "사진을 찍어도 돼요?"], "answer": 2, "why": "어도 돼요 asks about permission."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {
+          ask: "B starts at three and lasts one hour. The café closes at five. How much time is left after the show?",
+          options: ["두 시간", "한 시간", "세 시간"],
+          answer: 1,
+          why: "The show ends at four and leaves one hour."
+        },
+        {"ask": "Your friend needn’t take photos. What can you say?", "options": ["사진을 찍으면 안 돼요.", "사진은 안 찍어도 돼요.", "사진을 찍어야 해요."], "answer": 1, "why": "Allow skipping the action while keeping the choice open."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["The exhibition I want to see has sold out.", "I’ll book the tickets.", "Then shall we go to the exhibition next to the library?"],
+          answer: 1,
+          why: "In this exchange, “제가 표를 예매할게요.” means “I’ll book the tickets.”",
+          line: "제가 표를 예매할게요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {
+          ask: "Build “Then shall we go to the exhibition next to the library?” using 6 tiles. Begin with 그럼 도서관 옆에 있는.",
+          tiles: ["갈까요", "서울", "그럼", "도서관", "옆에", "있는", "전시회에"],
+          order: [2, 3, 4, 5, 6, 0],
+          solution: "그럼 도서관 옆에 있는 전시회에 갈까요?",
+          why: "도서관 옆에 있는 identifies the exhibition. 에 marks it as the destination and 갈까요 invites the other person."
+        },
+        {
+          ask: "Build “The exhibition I want to see has sold out.” using 5 tiles. Begin with 가고 싶은 전시회는.",
+          tiles: ["서울", "가고", "싶은", "전시회는", "표가", "매진됐어요"],
+          order: [1, 2, 3, 4, 5],
+          solution: "가고 싶은 전시회는 표가 매진됐어요.",
+          why: "가고 싶은 describes 전시회. 는 sets up the topic. 표가 매진됐어요 reports what happened to the tickets."
+        },
+        {
+          ask: "Build “Two coffees, please.” using 4 tiles. Begin with 커피 두.",
+          tiles: ["주세요", "서울", "커피", "두", "잔"],
+          order: [2, 3, 4, 0],
+          solution: "커피 두 잔 주세요.",
+          why: "두 is the counting form of 둘. Pair it with 잔 for drinks and finish with 주세요."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “admission fee”?", "options": ["입장료", "서울", "표"], "answer": 0, "why": "입장료 means “admission fee.” 入場料."},
+        {
+          ask: "Which line expresses “You don’t have to take pictures.”?",
+          options: ["사진을 찍어도 돼요?", "사진은 안 찍어도 돼요.", "역 앞에서 만날까요?"],
+          answer: 1,
+          why: "사진은 안 찍어도 돼요. means “You don’t have to take pictures.” Pay attention to 돼요."
+        },
+        {
+          ask: "Which meaning best matches this form?",
+          options: ["next to", "admission", "three p.m."],
+          answer: 0,
+          why: "옆에 means “next to” here. Compare 입장료 (“admission”).",
+          line: "옆에"
+        }
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "입장료 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=73459"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"]
+  ]
+})

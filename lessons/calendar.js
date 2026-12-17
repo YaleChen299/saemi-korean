@@ -1,0 +1,148 @@
+// Haru Korean · Unit 09
+window.HARU_LESSONS.push({
+  scene: [["day", "요일", "weekday"], ["clock", "오후", "afternoon"], ["book", "수업", "class"]],
+  id: "calendar",
+  version: 1,
+  number: "09",
+  level: "Beginner",
+  minutes: 25,
+  title: "Dates, clocks",
+  accent: "& appointments",
+  korean: "날짜와 시간",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "Friday’s timetable",
+      blocks: [
+        {
+          type: "exchange",
+          rows: [["A", "수업이 몇 시에 시작해요?", "What time does class start?"], ["B", "오후 두 시 반에 시작해요.", "It starts at 2:30 p.m."], ["A", "몇 시에 끝나요?", "When does it finish?"], ["B", "네 시에 끝나요.", "It finishes at four."]]
+        },
+        {"type": "breakdown", "line": "오후 두 시 반에 시작해요.", "parts": ["오후 · in the afternoon", "두 · two", "시 · o’clock", "반 + 에 · at half past", "시작 + 해요 · starts"]},
+        {"type": "tip", "title": "In conversation", "text": "“Next Friday” can be ambiguous. Confirm a date as well as a time of day."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Set the clock",
+      blocks: [
+        {"type": "text", "text": "Read year, month, then day. June and October are 유월 and 시월. Use native numbers for the hour, Sino-Korean for minutes. 반 adds half an hour. 오전 is before noon and 오후 is after noon."},
+        {"type": "examples", "rows": [["유월 오일.", "June 5."], ["시월 이일.", "October 2."], ["오후 세 시 이십 분.", "3:20 p.m."], ["두 분이 오세요.", "Two guests are coming."], ["이 분 걸려요.", "It takes two minutes."]]}
+      ]
+    },
+    {
+      label: "In context",
+      title: "A point or a span?",
+      blocks: [
+        {"type": "text", "text": "세 시 is three o’clock. 세 시간 is three hours. Attach 에 to a specific time or weekday. 오늘 and 내일 normally stand alone. Use 부터 for the beginning and 까지 for the end."},
+        {"type": "examples", "rows": [["월요일에 만나요.", "Let’s meet on Monday."], ["내일 만나요.", "See you tomorrow."], ["두 시부터 네 시까지예요.", "It’s from two to four."], ["두 시간이에요.", "It’s two hours."]]},
+        {"type": "note", "title": "Word origins", "text": "오전 (午前) and 오후 (午後) share 午 “noon.” 前 means before and 後 means after."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "Set a class time",
+      blocks: [{"type": "text", "text": "Friday, June 5, 2026. All times are p.m. Move each end of the class and predict how long you need to reserve."}, {"type": "practice", "kind": "calendar", "rows": []}]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Which months have a special reading? Then find the tense sound after 몇."},
+        {"type": "ear", "rows": [["오월", "May"], ["유월", "June"], ["구월", "September"], ["시월", "October"], ["몇 시", "what time"], ["끝나요", "finishes"]]},
+        {
+          type: "task",
+          prompt: "Propose a weekday meeting, give the start and end times and tell your partner how long to reserve.",
+          answer: "금요일 오후 두 시 반에 만나요. 네 시까지예요. 한 시간 반이에요.",
+          meaning: "Let’s meet at 2:30 p.m. on Friday. We’ll finish at four. It’s an hour and a half.",
+          criteria: ["Did you specify a weekday, part of day, two clock times and the interval?"]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["수업", "class", "Core words", "授業"],
+    ["오전", "a.m.", "Core words", "午前"],
+    ["오후", "p.m.", "Core words", "午後"],
+    ["반", "half", "Core words", "半"],
+    ["분", "minute", "Core words", "分"],
+    ["요일", "day of the week", "Core words", "曜日"],
+    ["시작하다", "start", "Core words", "始作 + 하다"],
+    ["끝나다", "finish", "Core words", "Native Korean"],
+    ["시", "hour of day", "In practice", "時 · time"],
+    ["시간", "duration, hour", "In practice", "時間 · time interval"],
+    ["월요일", "Monday", "In practice", "月曜日 · moon day"],
+    ["유월", "June", "In practice", "六月 · special month reading"],
+    ["시월", "October", "In practice", "十月 · special month reading"],
+    ["부터", "from", "In practice", "Starting time"],
+    ["까지", "until", "In practice", "Endpoint"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {"ask": "Say 3:20 p.m.", "options": ["오전 세 시 이십 분", "오후 세 시 이십 분", "오후 삼 시 스무 분"], "answer": 1, "why": "Use 오후, native hours and Sino-Korean minutes."},
+        {"ask": "Which names June and October?", "options": ["육월, 십월", "유월, 시월", "오월, 구월"], "answer": 1, "why": "June and October have special month names."},
+        {"ask": "Which means three hours of study?", "options": ["세 시", "세 시간", "삼 분"], "answer": 1, "why": "시간 measures duration."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {"ask": "Class runs from 2:30 to 4 p.m. How long is it?", "options": ["네 시", "한 시간 반", "두 시간"], "answer": 1, "why": "Ninety minutes is an hour and a half."},
+        {"ask": "You need two minutes. Use the time counter.", "options": ["이 분", "두 분", "두 시"], "answer": 0, "why": "Use Sino-Korean 이 to count minutes."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["What time does class start?", "It finishes at four.", "It starts at 2:30 p.m."],
+          answer: 1,
+          why: "In this exchange, “네 시에 끝나요.” means “It finishes at four.”",
+          line: "네 시에 끝나요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {
+          ask: "Build “It starts at 2:30 p.m.” using 5 tiles. Begin with 오후 두 시.",
+          tiles: ["시작해요", "수업", "오후", "두", "시", "반에"],
+          order: [2, 3, 4, 5, 0],
+          solution: "오후 두 시 반에 시작해요.",
+          why: "오후 sets the time of day. 두 시 반 means half past two and 에 marks the start time."
+        },
+        {
+          ask: "Build “3:20 p.m.” using 5 tiles. Begin with 오후 세 시.",
+          tiles: ["수업", "오후", "세", "시", "이십", "분"],
+          order: [1, 2, 3, 4, 5],
+          solution: "오후 세 시 이십 분.",
+          why: "Use native 세 for the hour and Sino-Korean 이십 for the minutes. Keep 시 and 분 after their numbers."
+        },
+        {
+          ask: "Build “What time does class start?” using 4 tiles. Begin with 수업이 몇.",
+          tiles: ["시작해요", "수업", "수업이", "몇", "시에"],
+          order: [2, 3, 4, 0],
+          solution: "수업이 몇 시에 시작해요?",
+          why: "수업이 names what starts. 몇 시에 asks at what time it happens."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “p.m.”?", "options": ["오후", "수업", "오전"], "answer": 0, "why": "오후 means “p.m..” 午後."},
+        {"ask": "Which line expresses “It’s two hours.”?", "options": ["유월 오일.", "시월 이일.", "두 시간이에요."], "answer": 2, "why": "두 시간이에요. means “It’s two hours.” Pay attention to 시간이에요."},
+        {"ask": "Which meaning best matches this form?", "options": ["May", "June", "September"], "answer": 0, "why": "오월 means “May” here. Compare 유월 (“June”).", "line": "오월"}
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "수업 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=64597"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"],
+    ["National Institute of Korean Language", "Reading month names", "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&pageIndex=1&qna_seq=314905"]
+  ]
+})

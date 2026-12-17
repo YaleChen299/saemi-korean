@@ -1,0 +1,163 @@
+// Haru Korean · Unit 22
+window.HARU_LESSONS.push({
+  scene: [["hill", "등산", "hiking"], ["sky", "날씨", "weather"], ["camera", "사진", "photo"]],
+  id: "experience",
+  version: 1,
+  number: "22",
+  level: "Beginner",
+  minutes: 24,
+  title: "A first",
+  accent: "experience",
+  korean: "시도와 경험",
+  art: "assets/spring.webp",
+  sky: "#d7f5e8",
+  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  audio: {},
+  speech: {},
+  sections: [
+    {
+      label: "Conversation",
+      title: "An autumn photo album",
+      blocks: [
+        {
+          type: "exchange",
+          rows: [
+            ["A", "한국에서 등산해 본 적이 있어요?", "Have you ever gone hiking in Korea?"],
+            ["B", "아니요, 아직 없어요.", "No, not yet."],
+            ["A", "그럼 가을에 한번 가 보세요.", "Then try going in the fall."],
+            ["B", "좋아요. 가기 전에 날씨를 확인할게요.", "Good idea. I’ll check the weather before going."]
+          ]
+        },
+        {"type": "breakdown", "line": "한국에서 등산해 본 적이 있어요?", "parts": ["한국 + 에서 · in Korea", "등산하 + 여 → 등산해 · hike", "보 + ㄴ · having tried", "적 + 이 · occasion, subject", "있어요 · have you ever"]},
+        {"type": "tip", "title": "In conversation", "text": "한번 can soften a suggestion. Write 한 번 for a literal count of one time."}
+      ]
+    },
+    {
+      label: "Pattern",
+      title: "Look or try?",
+      blocks: [
+        {"type": "text", "text": "보다 on its own means see or watch. After an action in 아 or 어 form it can mean “try.” Use 보세요 to suggest an experiment. The past form 봤어요 reports a trial."},
+        {"type": "examples", "rows": [["영화를 봐요.", "I watch a film."], ["먹어 보세요.", "Try eating it."], ["먹어 봤어요.", "I’ve tried eating it."], ["입어 보세요.", "Try it on."], ["한번 해 보세요.", "Give it a try."]]}
+      ]
+    },
+    {
+      label: "In context",
+      title: "A visit or an experience?",
+      blocks: [
+        {
+          type: "text",
+          text: "Use the completed modifier ㄴ or 은 before 적이 있어요 to ask about a past experience. A plain past can report a particular event. Use 기 전에 for something you do before the event, and ㄴ or 은 후에 for something you do afterward."
+        },
+        {
+          type: "examples",
+          rows: [["어제 갔어요.", "I went yesterday."], ["가 본 적이 있어요?", "Have you ever been?"], ["가기 전에 날씨를 확인해요.", "I check the weather before going."], ["등산한 후에 쉬어요.", "I rest after hiking."], ["한 번 갔어요.", "I went once."]]
+        },
+        {"type": "note", "title": "Word origins", "text": "등산 (登山) is literally “ascend” plus “mountain.” Add 하다 to name the activity as a verb."}
+      ]
+    },
+    {
+      label: "Try it",
+      title: "Fill the photo album",
+      blocks: [{"type": "text", "text": "Move a hike from your wish list to the album. Choose whether the weather check or the rest goes first. Explain your order."}, {"type": "practice", "kind": "experience", "rows": []}]
+    },
+    {
+      label: "Listen & speak",
+      title: "Listen for the difference",
+      blocks: [
+        {"type": "text", "text": "Which extra verb marks a past attempt?"},
+        {"type": "ear", "rows": [["먹어", "eat"], ["먹어 봤어요", "tried eating"], ["적이", "occasion + subject"], ["확인할게요", "I’ll check"]]},
+        {
+          type: "task",
+          prompt: "Ask about a past experience. Follow up with either a suggestion for a first try or a question about the last visit. Include one time relation.",
+          answer: "한국에서 등산해 본 적이 있어요? 아직 없어요. 그럼 가을에 한번 가 보세요. 가기 전에 날씨를 확인하세요.",
+          meaning: "Have you hiked in Korea? Not yet. Then try going in autumn. Check the weather before you go.",
+          criteria: ["Did your follow-up fit the answer and specify when to check the weather?"]
+        }
+      ]
+    }
+  ],
+  words: [
+    ["등산", "hiking", "Core words", "登山"],
+    ["가을", "autumn", "Core words", "Native Korean"],
+    ["날씨", "weather", "Core words", "Native Korean"],
+    ["확인하다", "check", "Core words", "確認 + 하다"],
+    ["경험", "experience", "Core words", "經驗"],
+    ["처음", "first time", "Core words", "At the start or for the first time"],
+    ["전", "before", "Core words", "前"],
+    ["후", "after", "Core words", "後"],
+    ["적", "occasion", "In practice", "Bound noun in 본 적"],
+    ["한번", "give it a try", "In practice", "Softens a suggestion"],
+    ["한 번", "once", "In practice", "한 + counter 번"],
+    ["먹다", "eat", "In practice", "먹어 보다"],
+    ["입다", "put on", "In practice", "입어 보다"],
+    ["보다", "see", "In practice", "Also an auxiliary meaning try"]
+  ],
+  quiz: [
+    {
+      name: "Form",
+      items: [
+        {"ask": "Invite someone to try on a coat. Use 입다.", "options": ["입어 봤어요.", "입고 있어요.", "입어 보세요."], "answer": 2, "why": "어 보세요 invites a trial."},
+        {"ask": "Say “before going.”", "options": ["간 후에", "가기 전에", "가는 적"], "answer": 1, "why": "기 turns the action into the reference event for 전에."},
+        {"ask": "Refer to the time after hiking.", "options": ["등산한 후에", "등산하기 전에", "등산할 수 있어요"], "answer": 0, "why": "한 presents hiking as completed before the next action."}
+      ]
+    },
+    {
+      name: "Context",
+      items: [
+        {"ask": "Ask about lifetime experience.", "options": ["어제 갔어요?", "가 본 적이 있어요?", "내일 갈까요?"], "answer": 1, "why": "본 적 asks if there has ever been such an occasion."},
+        {"ask": "Which phrase counts exactly one visit?", "options": ["한번 가 보세요.", "자주 가요.", "한 번 갔어요."], "answer": 2, "why": "Separate 한 and 번 for the literal count."},
+        {
+          ask: "In the opening conversation, what does this turn mean?",
+          options: ["Have you ever gone hiking in Korea?", "No, not yet.", "Good idea. I’ll check the weather before going."],
+          answer: 2,
+          why: "In this exchange, “좋아요. 가기 전에 날씨를 확인할게요.” means “Good idea. I’ll check the weather before going.”",
+          line: "좋아요. 가기 전에 날씨를 확인할게요."
+        }
+      ]
+    },
+    {
+      name: "Build a line",
+      items: [
+        {
+          ask: "Build “Have you ever gone hiking in Korea?” using 5 tiles. Begin with 한국에서 등산해 본.",
+          tiles: ["있어요", "등산", "한국에서", "등산해", "본", "적이"],
+          order: [2, 3, 4, 5, 0],
+          solution: "한국에서 등산해 본 적이 있어요?",
+          why: "한국에서 locates the activity. 등산해 본 modifies 적, an occasion. 적이 있어요 asks whether one exists."
+        },
+        {
+          ask: "Build “Then try going in the fall.” using 5 tiles. Begin with 그럼 가을에 한번.",
+          tiles: ["등산", "그럼", "가을에", "한번", "가", "보세요"],
+          order: [1, 2, 3, 4, 5],
+          solution: "그럼 가을에 한번 가 보세요.",
+          why: "가을에 gives the season. 한번 가 보세요 suggests trying a visit."
+        },
+        {
+          ask: "Build “Have you ever been?” using 4 tiles. Begin with 가 본.",
+          tiles: ["있어요", "등산", "가", "본", "적이"],
+          order: [2, 3, 4, 0],
+          solution: "가 본 적이 있어요?",
+          why: "가 본 describes the experience of going. 적이 있어요 asks if this has ever happened."
+        }
+      ]
+    },
+    {
+      name: "Review & transfer",
+      items: [
+        {"ask": "Which expression means “weather”?", "options": ["등산", "날씨", "가을"], "answer": 1, "why": "날씨 means “weather.” Native Korean."},
+        {"ask": "Which line expresses “I went once.”?", "options": ["한 번 갔어요.", "영화를 봐요.", "먹어 보세요."], "answer": 0, "why": "한 번 갔어요. means “I went once.” Pay attention to 갔어요."},
+        {
+          ask: "Which meaning best matches this form?",
+          options: ["tried eating", "eat", "occasion + subject"],
+          answer: 1,
+          why: "먹어 means “eat” here. Compare 먹어 봤어요 (“tried eating”).",
+          line: "먹어"
+        }
+      ]
+    }
+  ],
+  sources: [
+    ["Korean Basic Dictionary", "경험 · pronunciation, origin and usage", "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=26087"],
+    ["National Institute of Korean Language", "표준 발음법 · Standard pronunciation rules, Part 2", "https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"]
+  ]
+})
