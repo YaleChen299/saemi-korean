@@ -667,3 +667,6 @@ nav{gap:clamp(12px,2vw,28px)}
 .role-chunks{display:flex;gap:6px;flex-wrap:wrap}
 .chunk{display:grid;gap:3px;padding:.45rem .65rem;border-radius:9px;background:var(--mint)}
 .chunk-1{background:var(--blue-wash)}.chunk-2{border:1px solid var(--hair)}
+
+.syllable-chunk{justify-items:center;width:100%}
+.syllable-chunk [lang="ko"]{font-size:clamp(2rem,9vw,2.85rem);line-height:1.2}

@@ -121,11 +121,17 @@ function syllableLetters(k){
   const final="ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ"[code%28-1]
   return final?[first,vowel,final]:[first,vowel]
 }
-function syllableDiagram(words,idx,i){
+function syllableDiagram(words,idx,i,readChunks){
   const [ko,en,reading,art]=words[idx]
   const hints=reading.split(" ")
   const blocks=[...ko].map((k,j)=>{
-    const parts=syllableLetters(k).map(c=>word(c)).join('<span>+</span>')
+    const letters=syllableLetters(k)
+    const parts=letters.map(c=>word(c)).join('<span>+</span>')
+    if(readChunks){
+      const vowel=letters[1]
+      const placement="ㅘㅙㅚㅝㅞㅟㅢ".includes(vowel)?"Vowel below and to the right":"ㅗㅛㅜㅠㅡ".includes(vowel)?"Vowel below":"Vowel on the right"
+      return '<div class="tile '+(j?"object":"subject")+'">'+chunkButton(k,placement,j,'<span class="reading" translate="no">'+escapeHTML(hints[j])+icon("sound",16)+'</span>',"syllable-chunk")+'<div class="letters-in-block">'+parts+'</div></div>'
+    }
     return '<div class="tile '+(j?"object":"subject")+'"><span class="role">Block '+(j+1)+'</span>'+
       speakBtn(k,'<span class="writing" lang="ko">'+escapeHTML(k)+'</span><span class="reading" translate="no">'+escapeHTML(hints[j])+icon("sound",16)+'</span>',"syllable")+
       '<div class="letters-in-block">'+parts+'</div></div>'
@@ -146,7 +152,7 @@ function blockHTML(b,i){
     case "examples":return (b.speakers?registerControl(b,i)+btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
     case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
     case "composer":return hangulComposer.html()
-    case "syllables":return syllableDiagram(b.words,v??0,i)
+    case "syllables":return syllableDiagram(b.words,v??0,i,b.readChunks)
     case "letters":return b.rows.map(([letter,ko,hint])=>
       '<div>'+word(letter)+speakBtn(ko,'<span lang="ko">'+escapeHTML(ko)+'</span>'+icon("sound",15),"text-btn")+
       '<small translate="no">'+escapeHTML(hint)+'</small></div>').join("")
@@ -173,7 +179,7 @@ function blockHTML(b,i){
       const phrase=b.parts.filter((_,j)=>selected[j]).map(p=>p[1]).join(" ")+"."
       const en=(!selected[0]&&b.implicit?b.implicit+" ":"")+b.english.filter(j=>selected[j]).map(j=>b.parts[j][2]).join(" ")+"."
       return '<div class="chips">'+b.parts.map(([role,k,en],j)=>b.core.includes(j)?"":btn("build",(selected[j]?icon("check",16):icon("plus",16))+role,selected[j]?"on":"",i+"-"+j,'aria-pressed="'+selected[j]+'"')).join("")+'</div>'+
-      '<div class="built">'+b.parts.map(([role,k,en],j)=>selected[j]?'<div class="'+role+'">'+word(k)+'<small>'+escapeHTML(en)+'</small></div>':"").join("")+'</div>'+
+      '<div class="chunks role-chunks">'+b.parts.map(([role,k,en],j)=>selected[j]?chunkButton(k,role,j,'<small>'+escapeHTML(lessonTranslation(en))+'</small>'):"").join("")+'</div>'+
       '<div class="demo-actions">'+sentence(phrase)+sentenceMeaning(phrase,en,"builder-"+i,lesson)+'</div>'+guide(phrase)
     }
     case "sounds":return '<table><thead><tr><th>Written</th><th>Spoken</th><th>Meaning</th></tr></thead><tbody>'+b.rows.map(([a,c,t])=>'<tr><td>'+word(a)+'</td><td>['+speakBtn(a,c,"word subject","Hear ",'lang="ko"')+']</td><td>'+escapeHTML(t)+'</td></tr>').join("")+'</tbody></table>'

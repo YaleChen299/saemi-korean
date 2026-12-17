@@ -244,7 +244,7 @@ lessonLocales["zh-Hans"] = {
       "Pointing to things": "指示事物",
       "Use 이것 for this thing near you, 그것 for that thing near the listener or already mentioned, and 저것 for that thing over there. Listen for these common spoken contractions.": "이것 指说话人身边的东西，그것 指听话人身边或刚提过的东西，저것 指远离双方的东西。听听它们常见的口语缩合形式。",
       "Point to the menu and say 이걸 주세요. The polite ending makes this a handy request even if you don’t know the name of the drink.": "指着菜单说 이걸 주세요（请给我这个）。即使不知道饮品名称，也能这样礼貌点单。",
-      "Start with 논문을 읽어요. Add the time and place one at a time to say “Today I read a paper at the library.” Read it aloud, then turn off the topic 저는. What can a listener still understand from context?": "先找到句子里不能去掉的 논문을 읽어요。依次加上时间和地点，说“我今天在图书馆读论文”。读出整句，再去掉话题 저는。即使不说“我”，听的人还能从上下文理解什么？",
+      "Tap 논문을 and 읽어요 to hear the object and verb. Add the time and place, then say “Today I read a paper at the library.” Play the whole sentence to compare. Remove 저는 and try again. Who is reading now?": "分别点 논문을 和 읽어요，听听哪一块是宾语，哪一块是动词。加上时间和地点，试着说“我今天在图书馆读论文”，再播放整句对照。去掉 저는 再说一遍：听的人还能猜出是谁在读吗？",
       "Why does the place take 에서?": "为什么地点后用 에서？",
       "Use 에 for where something exists, and 에서 for where an activity happens. The position of the verb stays stable as the sentence grows.": "表示某物存在于何处用 에，表示活动发生在哪里用 에서。句子扩展后，动词仍在末尾。",
       "Remove the dictionary ending 다. The last vowel in the stem 읽 is ㅣ, so the polite present ending here is 어요. When speaking, 읽어요 sounds like 일거요.": "去掉词典形词尾 다。읽 的元音是 ㅣ，所以礼貌现在时接 어요。읽어요 读作 [일거요]。",

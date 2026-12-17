@@ -30,6 +30,12 @@ function registerControl(block,index){
 function showRegister(block){
   if(block.register)modal("Speech level",'<p>'+prose(block.register.note)+'</p>')
 }
+// A chunk can be a syllable in a word or a phrase in a sentence.
+function chunkButton(phrase,label,index,detail="",style=""){
+  const caption=lessonTranslation(label)
+  return speakBtn(phrase,'<small>'+escapeHTML(caption)+'</small><span lang="ko">'+escapeHTML(phrase)+'</span>'+detail,
+    "chunk chunk-"+index%3+" "+style,caption+" · ")
+}
 function chunkReader(block){
   if(!block.chunks)return ""
   const words=block.line.split(" ")
@@ -37,6 +43,6 @@ function chunkReader(block){
   return '<div class="chunks role-chunks">'+block.chunks.map(([role,count],i)=>{
     const phrase=words.slice(offset,offset+count).join(" ")
     offset+=count
-    return speakBtn(phrase,'<small>'+escapeHTML(lessonTranslation(role))+'</small><span lang="ko">'+escapeHTML(phrase)+'</span>',"chunk chunk-"+i%3)
+    return chunkButton(phrase,role,i)
   }).join("")+'</div>'
 }

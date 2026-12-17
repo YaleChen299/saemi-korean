@@ -100,7 +100,7 @@ window.HARU_LESSONS.push({
     {
       label:"Sentence builder",title:"Build a longer sentence",
       blocks:[
-        {type:"text",text:"Start with 논문을 읽어요. Add the time and place one at a time to say “Today I read a paper at the library.” Read it aloud, then turn off the topic 저는. What can a listener still understand from context?"},
+        {type:"text",text:"Tap 논문을 and 읽어요 to hear the object and verb. Add the time and place, then say “Today I read a paper at the library.” Play the whole sentence to compare. Remove 저는 and try again. Who is reading now?"},
         {type:"builder",parts:[
           ["topic","저는","I",true],["time","오늘","today",false],["place","도서관에서","at the library",false],
           ["object","논문을","a research paper",true],["manner","열심히","diligently",false],["verb","읽어요","read",true]

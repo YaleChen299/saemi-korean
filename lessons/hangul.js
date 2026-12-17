@@ -12,7 +12,7 @@ window.HARU_LESSONS.push({
       blocks:[
         {"type": "bridge", "text": "Read 하루 one square at a time. You’ll use the same skill to tell a classmate your name."},
         {type:"text",text:"The word 하루 means “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?"},
-        {type:"syllables",words:[
+        {type:"syllables",readChunks:true,words:[
           ["하루","a day","ha ru","day"],["나무","tree","na mu","tree"],["바다","sea","ba da","sea"]
         ]},
         {type:"composer"},
