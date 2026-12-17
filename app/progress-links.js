@@ -79,7 +79,7 @@ async function decodeProgress(hash){
     const [id,version,section,done,marked,best,criteria,packed]=row
     const item=library.find(l=>l.id===id)
     valid(item&&item.version===version&&!lessons.has(id)&&index(section,item.sections.length)&&indices(done,item.sections.length))
-    valid(Array.isArray(marked)&&marked.length<=item.words.length+item.sections.length&&new Set(marked).size===marked.length&&marked.every(k=>typeof k==="string"&&/^[sw](0|[1-9]\d*)$/.test(k)&&index(Number(k.slice(1)),k[0]==="w"?item.words.length:item.sections.length)))
+    valid(Array.isArray(marked)&&marked.length<=item.words.length+item.sections.length+vocabulary.words.size&&new Set(marked).size===marked.length&&marked.every(k=>typeof k==="string"&&(k.startsWith("v:")?vocabulary.words.has(k.slice(2)):/^[sw](0|[1-9]\d*)$/.test(k)&&index(Number(k.slice(1)),k[0]==="w"?item.words.length:item.sections.length))))
     const questions=item.quiz.flatMap(g=>g.items)
     valid(best===null||index(best,questions.length+1))
     const count=Math.max(0,...item.sections.flatMap(s=>s.blocks.map(b=>b.criteria?.length||0)))

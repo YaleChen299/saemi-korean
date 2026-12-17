@@ -37,7 +37,8 @@ function render(){
   $("#status").classList.remove("show")
   $("#tabs").innerHTML=btn("library",icon("grid",19)+"Course","","",'aria-haspopup="dialog"')+[["lesson","book","Lesson"],["vocab","cards","Vocabulary"],["quiz","quiz","Quiz"]].map(([id,ic,name])=>
     btn("mode",icon(ic,20)+name,mode===id?"active":"",id,mode===id?'aria-current="page"':'')).join("")
-  $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length?'<span class="pin"></span>':'')
+  refreshSavedWords()
+  $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
   if(mode==="lesson"){renderHero();study.innerHTML=sectionPage()}
   else{
     $("#hero").innerHTML=""
@@ -62,16 +63,22 @@ function view(page,num=section,top=false){
   render();jump(top)
 }
 function bookmark(id,label){
-  const on=state.marked.includes(id)
+  if(id.startsWith("w"))id="v:"+savedKey(id,lesson)
+  const on=id.startsWith("v:")?savedWords.has(id.slice(2)):state.marked.includes(id)
   const title=(on?"Remove bookmark for ":"Bookmark ")+label
   return btn("mark",icon("bookmark",21),"ico mark"+(on?" marked":""),id,'aria-label="'+attr(title)+'" title="'+attr(title)+'" aria-pressed="'+on+'"')
 }
 function savedModal(){
-  const entries=state.marked.map(id=>{
+  refreshSavedWords()
+  const entries=state.marked.filter(id=>id.startsWith("s")).map(id=>{
     const idx=Number(id.slice(1)),isWord=id.startsWith("w")
     const content=isWord?word(lesson.words[idx][0])+'<span>'+escapeHTML(lesson.words[idx][1])+'</span>':btn("section",escapeHTML(lesson.sections[idx].title),"text-btn",idx)
     return '<div class="saved-row">'+content+bookmark(id,"this item")+'</div>'
   })
+  for(const key of savedWords){
+    const entry=vocabulary.words.get(key)
+    entries.push('<div class="saved-row">'+btn("savedWord",wordLabel(entry)+" · "+escapeHTML(wordMeaning(entry)),"text-btn",key)+bookmark("v:"+key,entry.ko)+'</div>')
+  }
   modal("Saved items",entries.length?entries.join(""):'<p>Use the bookmark on a section or vocabulary entry to keep it here for review.</p>'+btn("mode","Browse vocabulary","primary","vocab"))
 }
 function meter(n,d){
@@ -382,18 +389,30 @@ function handleAction(el){
       break
     case "mark":{
       const on=el.getAttribute("aria-pressed")==="true"
-      state.marked=state.marked.filter(k=>k!==value)
-      if(!on)state.marked.push(value)
+      if(value.startsWith("v:")){
+        refreshSavedWords()
+        setWordSaved(value.slice(2),!on)
+      }else{
+        state.marked=state.marked.filter(k=>k!==value)
+        if(!on)state.marked.push(value)
+      }
       save()
       const dialogOpen=$("#dialog").open
       const scroll=$("#dialog").scrollTop
       const top=scrollY
+      refreshSavedWords()
       if(mode==="vocab")renderWords()
       else if(mode==="lesson")study.querySelector(".heading .mark").outerHTML=bookmark("s"+section,lesson.sections[section].title)
-      $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length?'<span class="pin"></span>':'')
+      refreshSavedWords()
+  $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
       if(dialogOpen){savedModal();$("#dialog").scrollTop=scroll}
       else {window.scrollTo(0,top);notify(on?"Bookmark removed":"Saved for review")}
       document.querySelector((dialogOpen?"dialog ":"#study ")+'[data-action="mark"][data-value="'+value+'"]')?.focus({preventScroll:true})
+      break
+    }
+    case "savedWord":{
+      $("#dialog").close()
+      followWord("wordPage",value,$("#saved"))
       break
     }
     case "saved":savedModal();break

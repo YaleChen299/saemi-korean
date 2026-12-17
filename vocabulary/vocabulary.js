@@ -100,6 +100,37 @@ let vocabTab="local",vocabDetail=null
 const wordBatchSize=30
 let wordLimit=wordBatchSize
 const vocabTrail=[]
+// Read legacy lesson-index bookmarks alongside stable dictionary sense keys.
+let savedWords=new Set()
+function savedKey(mark,owner){
+  if(mark.startsWith("v:"))return mark.slice(2)
+  if(mark.startsWith("w"))return vocabulary.byLesson.get(owner.id)[Number(mark.slice(1))]?.entry.key
+}
+function refreshSavedWords(){
+  savedWords=new Set()
+  for(const owner of library){
+    const progress=owner===lesson?state:loadLocal(owner.id+"-v"+owner.version,null)
+    for(const mark of progress?.marked||[]){
+      const key=savedKey(mark,owner)
+      if(vocabulary.words.has(key))savedWords.add(key)
+    }
+  }
+}
+function setWordSaved(key,saveWord){
+  if(saveWord){
+    if(!savedWords.has(key))state.marked.push("v:"+key)
+  }else{
+    for(const owner of library){
+      const storageKey=owner.id+"-v"+owner.version
+      const progress=owner===lesson?state:loadLocal(storageKey,null)
+      if(!progress)continue
+      const marked=progress.marked.filter(mark=>savedKey(mark,owner)!==key)
+      if(marked.length===progress.marked.length)continue
+      progress.marked=marked
+      if(owner!==lesson)persist(storageKey,progress)
+    }
+  }
+}
 function resetVocabulary(tab="local"){
   wordLimit=wordBatchSize
   vocabTab=tab
@@ -267,7 +298,7 @@ function renderWords(append=false){
     const list=vocabulary.byLesson.get(lesson.id)
     total=list.length
     rows=list.filter(({entry,index,group})=>wordMatch(entry)&&(!category||
-      (category==="Saved"?state.marked.includes("w"+index):category===group))).map(row=>wordCard(row.entry,row))
+      (category==="Saved"?savedWords.has(entry.key):category===group))).map(row=>wordCard(row.entry,row))
   }
   $("#found").textContent=(matchCount??rows.length)+" / "+total+" "+unit
   if(append){
@@ -327,7 +358,7 @@ function wordPage(entry){
   const links=occurrences.map(r=>btn("openLesson",unitName(r.l)+" · "+escapeHTML(wordMeaning(entry,r.en)),"",r.l.id)).join("")
   const external=(label,url)=>'<a href="'+attr(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(lessonTranslation(label))+' ↗</a>'
   return '<article class="word-study" data-lesson="'+attr((current.l||lesson).id)+'">'+tagline(origin)+'<div class="spread"><div class="form-line">'+wordSound(entry)+wordForm(entry)+
-    '<strong>'+escapeHTML(wordMeaning(entry,current.en))+'</strong></div>'+(row?bookmark("w"+row.index,ko):"")+'</div>'+guide(ko,current.l)+
+    '<strong>'+escapeHTML(wordMeaning(entry,current.en))+'</strong></div>'+bookmark("v:"+entry.key,ko)+'</div>'+guide(ko,current.l)+
     (note&&note!==entry.hanja&&note!==origin?'<p>'+prose(note)+'</p>':"")+componentLinks(entry,true)+
     '<div class="word-sources">'+external("Korean Basic Dictionary",dictionaryLink(entry))+(source?external(source[0],source[1]):"")+'</div>'+
     (meanings.length?'<h3>Hanja with a similar meaning</h3><div class="components">'+meanings.map(f=>rootButton(f,true)).join("")+'</div>':"")+
