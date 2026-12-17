@@ -23,14 +23,12 @@ function teachingBlock(b,i){
 function exchangeRows(block){
   return block.speakers?block.rows.map(([ko,en],i)=>[block.speakers[i],ko,en]):block.rows
 }
-function registerControl(block){
-  const formal=exchangeRows(block).some(([,ko])=>/니다[.!?]?|니까[?]/.test(ko))
-  return btn("registerNote",formal?"해요체 · 하십시오체":"해요체","root-link",formal?"mixed":"polite")
+function registerControl(block,index){
+  if(!block.register)return ""
+  return btn("registerNote",escapeHTML(block.register.level),"root-link",index,'aria-haspopup="dialog"')
 }
-function showRegister(mode){
-  modal("Speech level",'<p>'+prose("The 요 ending lets classmates or strangers speak politely in an everyday conversation.")+'</p>'+
-    (mode==="mixed"?'<p>'+prose("You may also hear a formal expression such as 감사합니다 in an otherwise everyday conversation.")+'</p>':"")+
-    '<p>'+prose("In 계세요, 시 also shows respect for the person being discussed. Decide who is listening and whom you are describing separately.")+'</p>')
+function showRegister(block){
+  if(block.register)modal("Speech level",'<p>'+prose(block.register.note)+'</p>')
 }
 function chunkReader(block){
   if(!block.chunks)return ""

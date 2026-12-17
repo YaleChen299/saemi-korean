@@ -23,7 +23,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "The spelling 꽃 stays on the page. Predict what your ear will hear at a pause, before a particle and inside a compound."},
         {type: "text", text: "Listen to the conversation for two things: what the soup is like and what part of the flower catches the speaker’s eye. Then replay the words 국물 and 꽃잎 in context."},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "Compare 국물이 맛있어요 and 꽃잎이 예뻐요. The sounds inside the nouns change when read aloud, but both replies address the listener politely with 요."},
           rows: [["A", "국물이 어때요?", "How’s the broth?"], ["B", "국물이 맛있어요.", "The broth is delicious."], ["A", "저 꽃이 보여요?", "Can you see that flower?"], ["B", "네, 꽃잎이 예뻐요.", "Yes, the petals are pretty."]]
         },
         {"type": "breakdown", "chunks": [["Response", 1], ["Subject", 1], ["Predicate", 1]], "line": "네, 꽃잎이 예뻐요.", "parts": ["네 · yes", "꽃 + 잎 + 이 · petal, subject", "예쁘 + 어요 · is pretty"]},

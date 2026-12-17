@@ -23,7 +23,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "A hiking photo can start two different conversations: what happened on that trip, and whether you’ve ever tried hiking."},
         {type: "text", text: "Has the speaker hiked in Korea? Listen for the answer and the advice that follows. When will the speaker check the weather?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "가 보세요 offers the listener a polite suggestion to try hiking. 확인할게요 is the other speaker’s own promise to check the weather. Say each line from the right person’s point of view."},
           rows: [
             ["A", "한국에서 등산해 본 적이 있어요?", "Have you ever gone hiking in Korea?"],
             ["B", "아니요, 아직 없어요.", "No, not yet."],

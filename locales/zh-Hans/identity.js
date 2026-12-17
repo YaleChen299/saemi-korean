@@ -87,5 +87,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["identity"], {
   "In this full form 학생 takes 이 before 아니에요. Use 없어요 when something is missing.": "这个完整句式在 학생 后接 이，再说 아니에요。要说“没有某件东西”，用 없어요。",
   "Identify an object you own, then say what is inside your bag.": "说出一样属于你的东西，再说包里装着什么。",
   "Identifying a person": "介绍身份",
-  "For a positive identification, attach the ending to the noun. In the full negative pattern, write 아니에요 separately.": "肯定句的词尾紧接名词。换成完整的否定句式，아니에요 要分写。"
+  "For a positive identification, attach the ending to the noun. In the full negative pattern, write 아니에요 separately.": "肯定句的词尾紧接名词。换成完整的否定句式，아니에요 要分写。",
+  "누구 거예요? asks whose it is. 제 거예요 answers “It’s mine” using the modest 제 for “my” and the same polite ending.": "누구 거예요? 是在问“这是谁的？”。回答 제 거예요 时，用谦称 제 说“我的”，句尾也保留了 요。"
 })

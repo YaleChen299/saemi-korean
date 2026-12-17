@@ -100,5 +100,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["questions"], {
   "Use 누가 for the subject of this question.": "这句里“谁”是主语，要用 누가。",
   "Point to two real things at different distances and answer as your partner.": "指着两件远近不同的实物提问，再换成对方的身份回答。",
   "Question forms you hear": "听懂疑问句里的缩略形式",
-  "Ask who bought something with 누가; ask where they bought it with 어디서. Keep the question word in the slot the answer would occupy.": "问谁买的用 누가，问在哪儿买的用 어디서。疑问词放在答案原本会出现的位置。"
+  "Ask who bought something with 누가; ask where they bought it with 어디서. Keep the question word in the slot the answer would occupy.": "问谁买的用 누가，问在哪儿买的用 어디서。疑问词放在答案原本会出现的位置。",
+  "제 노트예요 uses the modest 제 for “my.” When the other speaker follows up with 어디에서 샀어요?, the question stays in the same everyday polite style.": "说“我的笔记本”时用了谦称 제。对方接着问 어디에서 샀어요?（在哪儿买的？），仍然用日常交谈的礼貌口吻。"
 })

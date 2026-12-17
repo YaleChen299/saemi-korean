@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Several bags look alike. Describe yours precisely enough that someone else can pick it out."},
         {type: "text", text: "Listen to the lost-property conversation. Which two features let you pick out the bag before anyone points to it?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "작은 검은색 가방이요 is a short answer to 어떤 가방을 찾아요? The listener already knows you mean the missing bag, and 이요 keeps the noun phrase polite."},
           rows: [["A", "어떤 가방을 찾아요?", "What kind of bag are you looking for?"], ["B", "작은 검은색 가방이요.", "A small black bag."], ["A", "저기 있는 가방이에요?", "Is it the bag over there?"], ["B", "네, 맞아요.", "Yes, that’s right."]]
         },
         {"type": "breakdown", "chunks": [["Description", 1], ["Object", 1], ["Predicate", 1]], "line": "어떤 가방을 찾아요?", "parts": ["어떤 · what kind of", "가방 + 을 · bag, object", "찾 + 아요 · are you looking for"]},

@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "You know how to swim but can’t go today. Distinguish your skill, your wish and the obstacle in your schedule."},
         {type: "text", text: "Listen for two separate answers: which sport does the speaker want to learn, and why can’t they go today?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "In 같이 갈 수 있어요?, the speaker invites the other person along. The reply 못 가요 keeps the polite ending even while declining and giving a reason."},
           rows: [
             ["A", "무슨 운동을 배우고 싶어요?", "What sport would you like to learn?"],
             ["B", "클라이밍을 배우고 싶어요.", "I’d like to learn climbing."],

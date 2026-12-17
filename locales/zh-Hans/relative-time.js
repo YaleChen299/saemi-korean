@@ -81,5 +81,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["relative-time"], {
   "읽은 locates the reading before now. 지금 읽는 책 identifies the book in progress.": "읽은 表示已经读过。换成 지금 읽는 책，就是眼下正在读的那本。",
   "Choose a past event to identify a book, then say what you will do with it tomorrow.": "先用过去的事说明是哪本书，再说你明天打算用它做什么。",
   "Time inside a noun phrase": "修饰名词时怎样表达时间？",
-  "Choose the modifier for the reading event. Choose the ending of the main verb separately for what happens to that book.": "先按读书的时间选定语词尾，再按主句要表达的事情选句末词尾。"
+  "Choose the modifier for the reading event. Choose the ending of the main verb separately for what happens to that book.": "先按读书的时间选定语词尾，再按主句要表达的事情选句末词尾。",
+  "In 지금 읽는 책이 뭐예요?, 읽는 describes the book. The polite ending belongs on the main question 뭐예요, even though 읽는 comes first.": "在 지금 읽는 책이 뭐예요? 里，읽는 修饰 책，意思是“正在读的书”。对听话人的礼貌体现在整句末尾的 뭐예요 上。"
 })

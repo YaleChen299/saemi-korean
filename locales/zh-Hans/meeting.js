@@ -93,5 +93,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["meeting"], {
   "이따 봐요 points to later today. Use 내일 when the plan is for tomorrow.": "이따 봐요 是“待会儿见”。约的是明天，就直接说 내일。",
   "Confirm the time, venue and headcount. Your partner should be able to order one drink per person.": "确认时间、地点和人数，让对方能按人数每人点一杯。",
   "Confirm the revised plan": "核对改过的安排",
-  "Repeat the meeting time, the meeting place and the number of people. A partner should be able to use your reply to place the order.": "把时间、地点和人数复述一遍。让同伴只听你的回答就能按人数点单。"
+  "Repeat the meeting time, the meeting place and the number of people. A partner should be able to use your reply to place the order.": "把时间、地点和人数复述一遍。让同伴只听你的回答就能按人数点单。",
+  "The classmates suggest meeting with 만나요 and say goodbye with 이따 봐요. Both keep 요, so the revised plan sounds friendly and polite.": "两位同学用 만나요 商量见面，告别时说 이따 봐요（待会儿见）。都保留了 요，语气亲切又有礼貌。"
 })

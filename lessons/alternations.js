@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "You know 어요. Why does it give 들어요 with 듣다 but 받아요 with 받다? Compare two verbs with the same final letter."},
         {type: "text", text: "B talks about listening to music and feeling cold. Listen for 들어요 and 추워요. Later you will work back from these everyday forms to 듣다 and 춥다."},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "Compare 걸어요? and 들어요. The stems change, but both speakers keep the polite 요 ending while talking about their routines."},
           rows: [["A", "매일 공원에서 걸어요?", "Do you walk in the park every day?"], ["B", "네, 음악도 들어요.", "Yes, I listen to music too."], ["A", "오늘은 추워요?", "Is it cold today?"], ["B", "네, 조금 추워요.", "Yes, a little."]]
         },
         {"type": "breakdown", "chunks": [["Response", 1], ["Added item", 1], ["Predicate", 1]], "line": "네, 음악도 들어요.", "parts": ["네 · yes", "음악 + 도 · music too", "듣 + 어요 → 들어요 · listen"]},

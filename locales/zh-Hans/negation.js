@@ -95,5 +95,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["negation"], {
   "못 makes the obstacle explicit. 안 갔어요 simply says you didn’t go.": "못 明说是没能去。只说 안 갔어요，对方只能知道你没去。",
   "Tell a classmate one choice and one obstacle. Answer their follow-up about yesterday.": "说一件你自己决定没做的事，再说一件因为有阻碍没能做的事，接着回答同学的追问。",
   "Choice, obstacle and past time": "选择、阻碍和过去时",
-  "못 can express inability. For a past report using long negation, put the past ending on 않다.": "못 可以表示做不到。用长否定说过去的事时，把过去时词尾加在 않다 上。"
+  "못 can express inability. For a past report using long negation, put the past ending on 않다.": "못 可以表示做不到。用长否定说过去的事时，把过去时词尾加在 않다 上。",
+  "After 못 갔어요, the listener asks just 왜요? Keep 요 when asking this short follow-up in a polite conversation.": "听到 못 갔어요（没能去），对方接着问 왜요?（为什么呢？）。即使只追问一句，留着 요 也能保持两人原来的礼貌口吻。"
 })

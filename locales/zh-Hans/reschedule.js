@@ -80,5 +80,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["reschedule"], {
   "A question such as 바꿀까요? would reopen the decision. 시작합니다 reports what was agreed.": "바꿀까요? 是在重新征求意见；시작합니다 则是在通知对方已经商定的安排。",
   "Ask a classmate first. Then announce the agreed plan, including one detail that stays the same.": "先征求同学的意见，再宣布商定的安排，并指出一项照旧的细节。",
   "Negotiate, then announce": "先商量，再通知",
-  "로 points to the new day. Once the decision is settled, use an announcement ending and give the exact time.": "로 标出改到哪一天。确定后改用通知的语气，说清具体时间。"
+  "로 points to the new day. Once the decision is settled, use an announcement ending and give the exact time.": "로 标出改到哪一天。确定后改用通知的语气，说清具体时间。",
+  "A is speaking to a classmate in 연락드릴게요. The ending is a polite promise to the classmate. 교수님께 and 드리다 show respect for the professor who will receive the message. B uses the formal 감사합니다 to say thanks.": "A 说 연락드릴게요，是在向同学承诺“我来联系”。要联系的人是教授，所以用了 교수님께 和谦敬的 드리다。B 道谢时换用了更正式的 감사합니다。"
 })

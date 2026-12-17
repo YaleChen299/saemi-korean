@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "The café is closed. Your friend needs to know which details have changed and which still stand."},
         {type: "text", text: "Two classmates need a new place to meet. Before opening the translations, find the time they keep and the place they choose. Listen for 그럼 when one friend suggests a solution."},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "The classmates suggest meeting with 만나요 and say goodbye with 이따 봐요. Both keep 요, so the revised plan sounds friendly and polite."},
           rows: [
             ["A", "오늘 몇 시에 만나요?", "What time are we meeting today?"],
             ["B", "세 시에 만나요. 카페가 닫혔어요.", "Let’s meet at three. The café is closed."],

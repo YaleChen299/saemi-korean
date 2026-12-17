@@ -91,5 +91,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["calendar"], {
   "Use 내일 directly. A clock time takes 에, as in 두 시에 만나요.": "내일 直接用。换成具体钟点时要加 에，比如 두 시에 만나요。",
   "Give a real time span. Have a friend ask you for the starting time alone.": "报一个真实的时间段，再让对方单独问你几点开始。",
   "Clock time or duration?": "钟点还是时间段？",
-  "Read the hour first, then the minutes. For a span, say its starting and ending times with 부터 and 까지.": "先报小时，再报分钟。报时间段时，在起点后加 부터，在终点后加 까지。"
+  "Read the hour first, then the minutes. For a span, say its starting and ending times with 부터 and 까지.": "先报小时，再报分钟。报时间段时，在起点后加 부터，在终点后加 까지。",
+  "In 몇 시에 끝나요?, the question is for the listener, but the thing that ends is the class. 요 marks politeness toward the person being asked.": "몇 시에 끝나요? 问的是“几点下课？”。结束的是课，句尾的 요 表示对听话人的礼貌。"
 })

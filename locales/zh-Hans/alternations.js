@@ -105,5 +105,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["alternations"], {
   "Learn 듣다 with 들어요. For comparison, 받다 keeps its ㄷ in 받아요.": "把 듣다 和 들어요 成对记；作对照，받다 在 받아요 里保留 ㄷ。",
   "Describe a walk and what you listen to. Add a third line using a regular verb.": "说说你在哪里散步、听什么，再用一个规则动词补一句。",
   "Does this stem change?": "这个词干会变吗？",
-  "The final ㄷ alone cannot predict the polite form. Learn each verb with an example; then put a different ending on the same stem.": "光看收音 ㄷ 还不能确定礼貌形。把动词和例句一起记，再给同一个词干换词尾试试。"
+  "The final ㄷ alone cannot predict the polite form. Learn each verb with an example; then put a different ending on the same stem.": "光看收音 ㄷ 还不能确定礼貌形。把动词和例句一起记，再给同一个词干换词尾试试。",
+  "Compare 걸어요? and 들어요. The stems change, but both speakers keep the polite 요 ending while talking about their routines.": "读一读 걸어요? 和 들어요。两个动词的词干都有变化，说话时却都用 요 收尾，语气一样礼貌。"
 })

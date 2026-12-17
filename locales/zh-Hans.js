@@ -616,8 +616,5 @@ Object.assign(lessonLocales["zh-Hans"].shared, {
   "Degree": "程度",
   "Past experience": "以往经历",
   "Speech level": "说话的礼貌程度",
-  "The 요 ending lets classmates or strangers speak politely in an everyday conversation.": "在日常对话里，句末用 요，跟同学或刚认识的人说话都显得有礼貌。",
-  "You may also hear a formal expression such as 감사합니다 in an otherwise everyday conversation.": "听听说话人用到的正式表达，例如 감사합니다 的句末。",
-  "In 계세요, 시 also shows respect for the person being discussed. Decide who is listening and whom you are describing separately.": "계세요 还用 시 表示对所谈论的人的尊敬。先分清楚：你在跟谁说话，又是在说谁的事？",
   "Hangul letters and stroke order": "韩文字母与笔顺"
 })

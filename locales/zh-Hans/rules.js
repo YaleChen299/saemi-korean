@@ -79,5 +79,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["rules"], {
   "You are giving permission to skip the action. 맡기면 안 돼요 would forbid checking the bag.": "你是在允许对方不寄存。맡기면 안 돼요 则是禁止寄存。",
   "Write two gallery signs. Have a visitor ask about an optional action and answer aloud.": "写两条展馆告示，再请“游客”询问一件可做可不做的事，由你口头回答。",
   "Read a rule aloud": "把规定说清楚",
-  "Find the action before deciding whether the visitor may do it, must avoid it or has to do it.": "先找出动作，再分辨游客可以做、不能做，还是必须做。"
+  "Find the action before deciding whether the visitor may do it, must avoid it or has to do it.": "先找出动作，再分辨游客可以做、不能做，还是必须做。",
+  "The visitor asks 찍어도 돼요? for permission. The reply 쓰면 안 돼요 states a firm rule while still speaking politely to the visitor.": "参观者用 찍어도 돼요? 询问能不能拍照。答话的人用 쓰면 안 돼요 说明不能用闪光灯。规定很明确，语气依然礼貌。"
 })

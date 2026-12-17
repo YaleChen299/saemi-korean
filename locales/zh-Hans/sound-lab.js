@@ -150,5 +150,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["sound-lab"], {
   "꽃이 links into the particle 이. In 꽃잎, a different boundary leads to the reading [꼰닙].": "꽃이 是 꽃 后接助词 이，发生连音；꽃잎 是复合词，读作 [꼰닙]。",
   "Predict each reading aloud. Explain one boundary, then check it against the guide.": "依次说出你预测的读音，解释其中一个边界，再打开读音提示核对。",
   "What follows the final consonant?": "收音后接的是什么？",
-  "Identify the boundary first. 이 is a particle; 잎 is another noun in a compound. The same written 꽃 calls for different readings.": "先认清边界：이 是助词，잎 是组成复合词的另一个名词。写的都是 꽃，读法却不同。"
+  "Identify the boundary first. 이 is a particle; 잎 is another noun in a compound. The same written 꽃 calls for different readings.": "先认清边界：이 是助词，잎 是组成复合词的另一个名词。写的都是 꽃，读法却不同。",
+  "Compare 국물이 맛있어요 and 꽃잎이 예뻐요. The sounds inside the nouns change when read aloud, but both replies address the listener politely with 요.": "把 국물이 맛있어요 和 꽃잎이 예뻐요 读一遍。前面的名词念起来都有音变，两句话结尾的 요 则都是对听话人表示礼貌。"
 })

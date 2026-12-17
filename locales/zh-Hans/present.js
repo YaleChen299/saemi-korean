@@ -101,5 +101,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["present"], {
   "Remove 다 first. 시 and 어 combine to give 셔.": "先去掉 다。시 和 어 合起来成为 셔。",
   "Name your own drink. Ask your partner the same thing, then add one other morning activity.": "说说你早上喝什么，再问对方。最后补充一件你早上做的事。",
   "Choosing a polite ending": "怎样选礼貌词尾",
-  "Find the last vowel of the stem. Try 앉아요 beside 먹어요, then learn 해요 as the form of 하다.": "先找词干最后一个元音。对照 앉아요 和 먹어요，再单独记住 하다 的礼貌形 해요。"
+  "Find the last vowel of the stem. Try 앉아요 beside 먹어요, then learn 해요 as the form of 하다.": "先找词干最后一个元音。对照 앉아요 和 먹어요，再单独记住 하다 的礼貌形 해요。",
+  "A asks 뭐 해요? and B answers 마셔요. Questions and statements can both end in 요. Try giving your own morning routine in the same style.": "A 用 뭐 해요? 提问，B 用 마셔요 回答。问句和陈述句都可以用 요 收尾。试着也用这种口吻说说你早上做什么。"
 })

@@ -52,6 +52,10 @@ for(const lesson of lessons){
         block.type==="contrast"?[block.chinese,block.japanese]:
         block.type==="frame"?[block.prompt]:
         block.type==="task"&&block.followUp?[block.prompt,block.followUp,...(block.speakers||[])]:[]
+      if(block.type==="exchange" || (block.type==="examples" && block.speakers)){
+        assert.ok(block.register?.level && block.register.note, "Missing dialogue register note in "+lesson.id)
+        labels.push(block.register.note)
+      }
       for(const source of labels)assert.ok(translations?.[source]||chinese.shared[source]||chinese.catalog[source],"Missing Chinese activity text: "+source)
     }
     const teachingText=[section.title,...section.blocks.flatMap(b=>b.text?[b.text,b.title].filter(Boolean):[])]

@@ -79,5 +79,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["day-out"], {
   "갈까요 invites a decision. After your partner agrees, offer to book with 예매할게요.": "갈까요 是在征求意见。等对方同意后，再用 예매할게요 主动揽下订票的事。",
   "Use 갈까요 to suggest a show and 할게요 to offer to book. For the separate update to the professor, try 저희는 ___에 갑니다.": "提议换个展时可以用 갈까요，主动订票时可以用 할게요。最后单独向教授说明安排时，可以说 저희는 ___에 갑니다。",
   "Build a new outing": "换一个出游方案",
-  "Identify an alternative by what you want to do or where it is. Then compare the cost and volunteer to book it.": "用想做的事或地点说明备选的是哪场展览，再比价并主动提出订票。"
+  "Identify an alternative by what you want to do or where it is. Then compare the cost and volunteer to book it.": "用想做的事或地点说明备选的是哪场展览，再比价并主动提出订票。",
+  "갈까요? lets the friend weigh in on the replacement exhibition. 제가 표를 예매할게요 then makes booking the speaker’s responsibility. Keep 요 in both turns of the conversation.": "用 갈까요? 提议改看另一个展，让朋友也拿主意。接着说 제가 표를 예매할게요，就是把订票的事揽下来。两句都用 요 收尾。"
 })

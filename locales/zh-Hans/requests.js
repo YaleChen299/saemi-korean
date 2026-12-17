@@ -90,5 +90,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["requests"], {
 
 Object.assign(lessonLocales["zh-Hans"].lessons.requests,{
   "For 김밥, both [김밥] and [김빱] are standard. Listen for the second syllable.":"김밥 可以读作 [김밥]，也可以读作 [김빱]，两种都是标准读音。注意听第二个音节。",
-  "Two accepted readings of 김밥":"김밥 的两种标准读音"
+  "Two accepted readings of 김밥":"김밥 的两种标准读音",
+  "저기요 gets the server’s attention. 메뉴 좀 보여 주세요 asks them to do something, and 좀 softens the request. Try the same ending when asking for takeaway.": "先用 저기요 招呼店员，再说 메뉴 좀 보여 주세요（麻烦给我看看菜单）。좀 让请求更委婉。请店员打包时，也可以用 주세요 收尾。"
 })

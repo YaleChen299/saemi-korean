@@ -88,5 +88,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["connections"], {
   "Here 같이 가요 is an invitation. Use 있으니까 to lead into it.": "这里 같이 가요 是提议，前面用 있으니까 引出理由。",
   "Explain yesterday’s absence and give a reason for a new invitation today.": "解释昨天为什么没能去，再说一个理由，邀请对方今天一起去。",
   "Choose a connection": "选择两句话的连接方式",
-  "Read the two clauses separately first. Are you adding, contrasting, explaining an outcome or giving a reason for a suggestion?": "先分别读出两个小句。它们是在补充、转折、解释结果，还是在为提议给出理由？"
+  "Read the two clauses separately first. Are you adding, contrasting, explaining an outcome or giving a reason for a suggestion?": "先分别读出两个小句。它们是在补充、转折、解释结果，还是在为提议给出理由？",
+  "어제 왜 못 왔어요? asks why the listener couldn’t come. In the reply 일이 많아서 못 갔어요, the reason leads into a polite ending on the final verb.": "어제 왜 못 왔어요? 问对方昨天为什么没来。回答 일이 많아서 못 갔어요 时，先用 아서 交代原因，再用礼貌的 갔어요 收尾。"
 })

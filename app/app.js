@@ -143,7 +143,7 @@ function blockHTML(b,i){
     case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+prose(b.text)+'</p>'
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
-    case "examples":return (b.speakers?registerControl(b)+btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
+    case "examples":return (b.speakers?registerControl(b,i)+btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"')+btn("rolePlay","Speaking practice","text-btn",i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
     case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
     case "composer":return hangulComposer.html()
     case "syllables":return syllableDiagram(b.words,v??0,i)
@@ -357,7 +357,7 @@ function handleAction(el){
       modal(lessonTranslation(b.label),'<p lang="ko">'+escapeHTML(b.formula)+'</p><p>'+prose(b.note)+'</p>')
       break
     }
-    case "registerNote":showRegister(value);break
+    case "registerNote":showRegister(getBlock(n));break
     case "compareLanguage":persist("compare-language",value.split("-")[1]);redrawWidget(i,'[data-value="'+value+'"]');break
     case "drawStrokes":hangulComposer.draw(el.closest(".composer"));break
     case "dismiss":$("#status").classList.remove("show");break

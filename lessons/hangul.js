@@ -99,7 +99,7 @@ window.HARU_LESSONS.push({
       label:"First conversation",title:"Meet a classmate",
       blocks:[
         {type:"text",text:"Play Yuna’s first two lines. Answer as Minjun before you listen to his reply. Then switch roles."},
-        {type:"examples",speakers:["유나","유나","민준","민준","유나","민준"],rows:[
+        {type:"examples", register: {level: "해요체", note: "When Yuna and Minjun first meet, both say 안녕하세요. Try introducing yourself with your own name and keeping the polite ending in 예요 or 이에요."},speakers:["유나","유나","민준","민준","유나","민준"],rows:[
           ["안녕하세요!","Yuna · Hello!",["plain"]],
           ["제 이름은 유나예요.","Yuna · My name is Yuna.",["plain","topic","verb"]],
           ["안녕하세요!","Minjun · Hello!",["plain"]],

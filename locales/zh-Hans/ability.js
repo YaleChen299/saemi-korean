@@ -85,5 +85,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["ability"], {
   "For your own wish, say 배우고 싶어요. Here you are reporting your friend’s wish from the outside.": "自己的愿望说 배우고 싶어요。这里你是在描述朋友表现出来的意愿。",
   "Name a hobby you want to learn, one you already do, and whether you can go today.": "各说一种想学的和已经会的爱好，再说今天去不去得了。",
   "Wish or ability?": "愿望还是能力？",
-  "The first form tells someone what you want to learn. The second says learning it is possible. Add a reason if your schedule prevents it today.": "前一句说想学什么，后一句说有条件学。今天时间不允许的话，再补一句原因。"
+  "The first form tells someone what you want to learn. The second says learning it is possible. Add a reason if your schedule prevents it today.": "前一句说想学什么，后一句说有条件学。今天时间不允许的话，再补一句原因。",
+  "In 같이 갈 수 있어요?, the speaker invites the other person along. The reply 못 가요 keeps the polite ending even while declining and giving a reason.": "对方问 같이 갈 수 있어요?（能一起去吗？）。回答的人先解释今天有课，再用 못 가요 婉拒，句尾仍然保留 요。"
 })

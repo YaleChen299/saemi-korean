@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "A notebook sits beside you and a bag sits across the shop. Point to each without moving either object."},
         {type: "text", text: "A notices something B bought. Listen for two different questions. Which answer names an object, and which names a place?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "제 노트예요 uses the modest 제 for “my.” When the other speaker follows up with 어디에서 샀어요?, the question stays in the same everyday polite style."},
           rows: [["A", "이건 뭐예요?", "What’s this?"], ["B", "제 노트예요.", "It’s my notebook."], ["A", "어디에서 샀어요?", "Where did you buy it?"], ["B", "학교 앞 문구점에서 샀어요.", "I bought it at the stationery store in front of the school."]]
         },
         {"type": "breakdown", "chunks": [["Activity site", 1], ["Past predicate", 1]], "line": "어디에서 샀어요?", "parts": ["어디 + 에서 · at what place", "사 + 았어요 · bought"]},

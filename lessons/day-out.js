@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "The tickets you planned to buy are gone. Use what you know to keep the outing possible for both people and stay within budget."},
         {type: "text", text: "The friends lose their first choice of exhibition. Find their alternative and listen for who offers to book it."},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "갈까요? lets the friend weigh in on the replacement exhibition. 제가 표를 예매할게요 then makes booking the speaker’s responsibility. Keep 요 in both turns of the conversation."},
           rows: [
             ["A", "가고 싶은 전시회는 표가 매진됐어요.", "The exhibition I want to see has sold out."],
             ["B", "그럼 도서관 옆에 있는 전시회에 갈까요?", "Then shall we go to the exhibition next to the library?"],

@@ -181,5 +181,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["hangul"], {
   "준 ends in ㄴ. Compare 유나예요, where 나 ends in a vowel.": "준 有收音 ㄴ，所以接 이에요；유나 的 나 以元音结尾，接 예요。",
   "Say your name, then introduce someone whose name ends differently.": "先介绍自己，再选一个末尾发音不同的名字，替对方做自我介绍。",
   "Vowel placement": "元音写在哪里",
-  "In 하, ㅏ goes to the right of ㅎ. In 루, ㅜ goes underneath ㄹ. Read each completed square as one syllable.": "하 的 ㅏ 写在 ㅎ 右边，루 的 ㅜ 写在 ㄹ 下边。每个完整方块读一个音节。"
+  "In 하, ㅏ goes to the right of ㅎ. In 루, ㅜ goes underneath ㄹ. Read each completed square as one syllable.": "하 的 ㅏ 写在 ㅎ 右边，루 的 ㅜ 写在 ㄹ 下边。每个完整方块读一个音节。",
+  "When Yuna and Minjun first meet, both say 안녕하세요. Try introducing yourself with your own name and keeping the polite ending in 예요 or 이에요.": "初次见面，两人都用 안녕하세요 打招呼。换成自己的名字介绍一遍，记得用礼貌的句尾 예요 或 이에요。"
 })

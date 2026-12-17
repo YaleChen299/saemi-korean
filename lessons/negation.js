@@ -21,7 +21,7 @@ window.HARU_LESSONS.push({
       blocks: [
         {"type": "bridge", "text": "Two people missed the same meeting. One stayed home by choice; the other had no time. Make the difference audible."},
         {type: "text", text: "Did B choose to miss the gathering, or was something in the way? Listen to the last two replies and identify the obstacle."},
-        {"type": "exchange", "rows": [["A", "어제 모임에 갔어요?", "Did you go to the gathering yesterday?"], ["B", "아니요, 못 갔어요.", "No, I couldn’t go."], ["A", "왜요?", "Why?"], ["B", "시간이 없었어요.", "I didn’t have time."]]},
+        {"type": "exchange", register: {level: "해요체", note: "After 못 갔어요, the listener asks just 왜요? Keep 요 when asking this short follow-up in a polite conversation."}, "rows": [["A", "어제 모임에 갔어요?", "Did you go to the gathering yesterday?"], ["B", "아니요, 못 갔어요.", "No, I couldn’t go."], ["A", "왜요?", "Why?"], ["B", "시간이 없었어요.", "I didn’t have time."]]},
         {"type": "breakdown", "chunks": [["Subject", 1], ["Past predicate", 1]], "line": "시간이 없었어요.", "parts": ["시간 + 이 · time, subject", "없 + 었어요 · there was none"]},
         {"type": "tip", "title": "In conversation", "text": "안 can simply report that an event did not happen."}
       ]

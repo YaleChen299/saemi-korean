@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "At a café you may want a thing or you may need the server to do something. Listen for what comes before 주세요."},
         {type: "text", text: "At this counter, the customer asks for the menu, orders food, and asks for takeaway. Find the Korean request for each step. Which two ask the server to do something?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "저기요 gets the server’s attention. 메뉴 좀 보여 주세요 asks them to do something, and 좀 softens the request. Try the same ending when asking for takeaway."},
           rows: [["A", "저기요, 메뉴 좀 보여 주세요.", "Excuse me, could I see the menu?"], ["B", "네, 여기 있어요.", "Sure, here you are."], ["A", "김밥 두 줄 주세요. 포장해 주세요.", "Two rolls of gimbap, please. Please pack them to go."]]
         },
         {"type": "breakdown", "chunks": [["Item", 1], ["Quantity", 2], ["Request", 1]], "line": "김밥 두 줄 주세요.", "parts": ["김밥 · rice rolls", "두 · two", "줄 · roll counter", "주 + 세요 · please give me"]},

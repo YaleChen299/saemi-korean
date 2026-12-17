@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Read one timetable twice: tell a friend when class starts, then tell them how long it lasts."},
         {type: "text", text: "You want to attend this class. Listen for when it starts and ends. How much time would you need to keep free that afternoon?"},
         {
-          type: "exchange",
+          type: "exchange", register: {level: "해요체", note: "In 몇 시에 끝나요?, the question is for the listener, but the thing that ends is the class. 요 marks politeness toward the person being asked."},
           rows: [["A", "수업이 몇 시에 시작해요?", "What time does class start?"], ["B", "오후 두 시 반에 시작해요.", "It starts at 2:30 p.m."], ["A", "몇 시에 끝나요?", "When does it finish?"], ["B", "네 시에 끝나요.", "It finishes at four."]]
         },
         {"type": "breakdown", "chunks": [["Time", 4], ["Predicate", 1]], "line": "오후 두 시 반에 시작해요.", "parts": ["오후 · in the afternoon", "두 · two", "시 · o’clock", "반 + 에 · at half past", "시작 + 해요 · starts"]},

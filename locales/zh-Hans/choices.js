@@ -88,5 +88,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["choices"], {
   "별 카페 is the reference point. Moving 보다 to 나무 카페 would change the comparison.": "별 카페 是比较的参照。把 보다 移到 나무 카페 后面，比较关系就变了。",
   "Compare two places you know. Then change the criterion from price to distance or noise.": "比较两个你熟悉的地方。先比价格，再改比距离或安静程度。",
   "A reference point or a whole group?": "和谁比，还是在一组里选？",
-  "보다 names the reference for a comparison. To pick one café out of three, use 제일 and say which quality matters.": "보다 标出比较对象。三家店里要选一家时，用 제일，并说出你看重的特点。"
+  "보다 names the reference for a comparison. To pick one café out of three, use 제일 and say which quality matters.": "보다 标出比较对象。三家店里要选一家时，用 제일，并说出你看重的特点。",
+  "The follow-up 가격은 어때요? switches from noise to price. Keep 요 when you ask for the second comparison, just as the speaker does in the first question.": "追问价格时，说 가격은 어때요?（那价格呢？）。话题从安静程度转到了价格，句尾仍然用 요，和前一句提问的口吻一致。"
 })

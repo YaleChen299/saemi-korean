@@ -82,5 +82,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["places"], {
   "Use 로 after ㄹ. Compare 버스로 and 책으로.": "ㄹ 后面接 로。可以对照 버스로 和 책으로。",
   "Pick a landmark, a meeting spot and a way to get there. Give the directions without pointing.": "选一个地标、碰面地点和交通方式。不用手指，只用韩语说清楚。",
   "Which location particle?": "地点后接哪个助词？",
-  "The landmark and position stay the same. The verb tells you whether this is a location or the site of an activity.": "参照物和方位都没变。要看后面的动词：是说明在哪儿，还是说明在哪儿做事。"
+  "The landmark and position stay the same. The verb tells you whether this is a location or the site of an activity.": "参照物和方位都没变。要看后面的动词：是说明在哪儿，还是说明在哪儿做事。",
+  "도서관에 어떻게 가요? is a polite way to ask for directions. The other person can answer briefly with 버스로 가요 and keep the same tone.": "问路时可以说 도서관에 어떻게 가요?。对方只用 버스로 가요（坐公交车去）来答，虽然简短，语气同样礼貌。"
 })

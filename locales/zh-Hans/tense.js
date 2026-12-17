@@ -90,5 +90,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["tense"], {
   "읽을 describes the intended action. Leave a space before 거예요.": "읽을 表示打算做的动作，与后面的 거예요 分写。",
   "Use one real activity in three time frames. Let your endings tell the listener which is which.": "用同一项活动说出过去、现在和计划，让听的人从词尾分辨时间。",
   "Three times for one action": "一个动作，三种时间",
-  "Use 어제, 지금 and 내일 as cues. Say the three forms in that order and point out where the speaker marks each time.": "依次看着 어제、지금、내일 说出三种形式，指出每句在哪里体现时间。"
+  "Use 어제, 지금 and 내일 as cues. Say the three forms in that order and point out where the speaker marks each time.": "依次看着 어제、지금、내일 说出三种形式，指出每句在哪里体现时间。",
+  "지금은요? leaves the action understood. The speaker can ask a short follow-up and still sound polite by keeping 요.": "지금은요? 就是“那现在呢？”。之前问过在做什么，这里不用再说一遍动词。问得简短，句尾的 요 仍然保留了礼貌。"
 })
