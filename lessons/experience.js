@@ -14,6 +14,7 @@ window.HARU_LESSONS.push({
   artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
+  dialogueSenses: {"가": "가다"},
   sections: [
     {
       label: "Conversation",

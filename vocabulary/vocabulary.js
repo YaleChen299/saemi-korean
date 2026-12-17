@@ -10,6 +10,10 @@ function buildVocabulary(lessons){
     const hanja=familyCharacters[key]||form.replace(/[^\p{Script=Han}]/gu,"")
     return [key,{key,ko:key.split("#")[0],en,form,hanja,variants,id,note:familyNotes[key]}]
   }))
+  for(const {key,en,form,origin,note} of dialogueWords){
+    supplements.set(key,{key,ko:key.split("#")[0],en,form,origin,note,
+      hanja:form.replace(/[^\p{Script=Han}]/gu,""),variants:[]})
+  }
   function addWord(info){
     const {key,hanja,variants,...rest}=info
     const entry={key,hanja,...rest,variant:variants.join(" / "),
@@ -61,6 +65,9 @@ function buildVocabulary(lessons){
       for(const k of keys)if(k!==key&&words.has(k))entry.together.add(words.get(k))
     }
   }
+  for(const {key,examples} of dialogueWords){
+    for(const [ko,en] of examples)addExample([key],ko,en)
+  }
   for(const row of wordExamples)addExample(...row)
   for(const row of familyExamples)addExample(...row)
   for(const l of lessons)for(const [key,info] of Object.entries(l.wordDetails||{})){
@@ -102,7 +109,7 @@ function resetVocabulary(tab="local"){
 }
 function followWord(kind,key,trigger){
   // Preserve filters and keyboard position even after several word → root → word hops.
-  vocabTrail.push({detail:vocabDetail,from:mode,top:scrollY,action:trigger.dataset.action,value:key,
+  vocabTrail.push({detail:vocabDetail,from:mode,top:scrollY,triggerId:trigger.id,action:trigger.dataset.action,value:key,
     card:trigger.closest(".vocab-entry")?.querySelector(".open-word")?.dataset.value})
   vocabDetail={kind,key}
   view("vocab",section,true)
@@ -112,7 +119,7 @@ function backToWords(){
   vocabDetail=previous.detail
   mode=previous.from
   render()
-  const target=[...study.querySelectorAll("[data-action]")].find(b=>
+  const target=(previous.triggerId&&document.getElementById(previous.triggerId))||[...study.querySelectorAll("[data-action]")].find(b=>
     b.dataset.action===previous.action&&b.dataset.value===previous.value&&
     (!previous.card||b.closest(".vocab-entry")?.querySelector(".open-word")?.dataset.value===previous.card))
   if(target){
@@ -120,6 +127,38 @@ function backToWords(){
     target.focus({preventScroll:true})
   }else study.focus({preventScroll:true})
   window.scrollTo(0,previous.top)
+}
+function dialogueEntry(surface,owner){
+  const key=owner.dialogueSenses?.[surface]??dialogueForms[surface]??surface
+  return vocabulary.words.get(key)
+}
+function dialogueMeaning(sentence,blockIndex,rowIndex){
+  let wordIndex=0
+  return sentence.split(/([가-힣]+)/u).map(surface=>{
+    if(!/^[가-힣]+$/u.test(surface))return escapeHTML(surface)
+    const entry=dialogueEntry(surface,lesson)
+    if(!entry)return escapeHTML(surface)
+    let label=escapeHTML(surface)
+    if(entry.hanja){
+      // Keep particles and endings outside the annotation when the stem is visible.
+      const prefix=entry.ko.slice(0,entry.hanja.length)
+      const boundary=entry.form.startsWith(entry.hanja)&&surface.startsWith(prefix)?prefix.length:
+        surface.startsWith(entry.ko)?entry.ko.length:surface.length
+      label=escapeHTML(surface.slice(0,boundary))+'<span class="inline-hanja">['+escapeHTML(entry.hanja)+']</span>'+escapeHTML(surface.slice(boundary))
+    }
+    return btn("previewWord",label,"word meaning-word",entry.key,
+      'lang="ko" aria-haspopup="dialog" id="meaning-'+blockIndex+'-'+rowIndex+'-'+wordIndex+++'"')
+  }).join("")
+}
+function previewWord(trigger){
+  const entry=vocabulary.words.get(trigger.dataset.value)
+  const note=entry.note||localRow(entry)?.hint||entry.occurrences[0]?.hint
+  const example=entry.examples[0]
+  trigger.focus({preventScroll:true})
+  modal(entry.ko,'<div class="form-line">'+wordForm(entry)+'<strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+
+    (note&&note!==entry.hanja?'<p>'+escapeHTML(lessonTranslation(note))+'</p>':"")+
+    (example?'<p><span lang="ko">'+escapeHTML(example[0])+'</span><br>'+escapeHTML(lessonTranslation(example[1]))+'</p>':"")+
+    btn("exploreWord","Explore vocabulary entry","primary",trigger.id))
 }
 function wordLabel(entry){
   return '<span lang="ko">'+escapeHTML(entry.ko)+'</span>'

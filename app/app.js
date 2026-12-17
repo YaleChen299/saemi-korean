@@ -362,6 +362,13 @@ function handleAction(el){
     case "openLesson":start(value);jump(true);break
     case "mode":if(value==="vocab")resetVocabulary();view(value,section,true);break
     case "wordTab":resetVocabulary(value);view("vocab",section,true);break
+    case "previewWord":stopSound();previewWord(el);break
+    case "exploreWord":{
+      const trigger=document.getElementById(value)
+      $("#dialog").close()
+      if(trigger)followWord("wordPage",trigger.dataset.value,trigger)
+      break
+    }
     case "wordPage":case "family":followWord(action,value,el);break
     case "wordBack":backToWords();break
     case "menu":menu=!menu;el.setAttribute("aria-expanded",menu);el.closest("aside").classList.toggle("expanded",menu);break
