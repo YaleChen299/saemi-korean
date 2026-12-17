@@ -24,10 +24,10 @@ window.HARU_LESSONS.push({
         {
           type: "exchange", register: {level: "해요체", note: "The visitor asks 찍어도 돼요? for permission. The reply 쓰면 안 돼요 states a firm rule while still speaking politely to the visitor."},
           rows: [
-            ["A", "여기서 사진을 찍어도 돼요?", "May I take photos here?"],
-            ["B", "네, 플래시는 쓰면 안 돼요.", "Yes, but you can’t use flash."],
-            ["A", "가방을 맡겨야 해요?", "Do I have to check my bag?"],
-            ["B", "아니요, 안 맡겨도 돼요.", "No, you don’t have to."]
+            ["Visitor", "여기서 사진을 찍어도 돼요?", "May I take photos here?"],
+            ["Gallery attendant", "네, 플래시는 쓰면 안 돼요.", "Yes, but you can’t use flash."],
+            ["Visitor", "가방을 맡겨야 해요?", "Do I have to check my bag?"],
+            ["Gallery attendant", "아니요, 안 맡겨도 돼요.", "No, you don’t have to."]
           ]
         },
         {"type": "breakdown", "chunks": [["Object", 1], ["Requirement", 2]], "line": "가방을 맡겨야 해요?", "parts": ["가방 + 을 · bag, object", "맡기 + 어야 · must check", "해요 · completes the obligation"]},

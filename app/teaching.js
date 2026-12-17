@@ -27,7 +27,7 @@ function exchangeRows(block){
 function dialogueSpeakerName(role){
   if(role==="A")return "유나 (A)"
   if(role==="B")return "민준 (B)"
-  return role
+  return lessonTranslation(role)
 }
 function dialogueSpeakerLabel(role){
   const punctuation=explanationLanguage==="zh-Hans"?"：":":"

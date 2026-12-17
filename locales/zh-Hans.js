@@ -1,6 +1,13 @@
 // Simplified Chinese teaching copy, grouped by lesson ID and original source text.
 lessonLocales["zh-Hans"] = {
-  "catalog": {},
+  "catalog": {
+    "Customer": "顾客",
+    "Barista": "咖啡师",
+    "Visitor": "参观者",
+    "Gallery attendant": "展馆工作人员",
+    "Lost-property clerk": "失物招领处工作人员",
+    "Bag owner": "失主"
+  },
   "name": "简体中文",
   "titles": {
     "hangul": ["学韩文字母", "与日常问候"],
