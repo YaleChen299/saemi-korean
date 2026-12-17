@@ -232,7 +232,7 @@ function singleChoices(q,r){
 }
 function tileChoices(q,r){
   const used=r?r.picked:picked
-  const entry=(i,chosen)=>'<div class="piece">'+btn(chosen?"unpick":"pick",'<span lang="ko">'+escapeHTML(q.tiles[i])+'</span>',"",i,r?"disabled":"")+listen(q.tiles[i],16)+'</div>'
+  const entry=(i,chosen)=>'<div class="piece">'+btn(chosen?"unpick":"pick",'<span lang="ko">'+escapeHTML(q.tiles[i])+'</span>',"",i,r?"disabled":"")+(r?listen(q.tiles[i],16):"")+'</div>'
   return '<p class="small">Tap tiles in order. Tap a chosen tile to remove it.</p><div class="slot">'+(used.length?used.map(i=>entry(i,true)).join(""):'<span>Your sentence</span>')+'</div><div class="tray">'+range(q.tiles.length).filter(i=>!used.includes(i)).map(i=>entry(i,false)).join("")+'</div>'
 }
 function quizStep(scroll=false){
