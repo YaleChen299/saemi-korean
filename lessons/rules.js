@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A gallery signboard",
       blocks: [
+        {type: "text", text: "At the gallery, what can you do with a camera? What can you decide for yourself about your bag? Listen to the answers before checking the text."},
         {
           type: "exchange",
           rows: [
@@ -73,17 +74,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Design a sign",
-      blocks: [{"type": "text", "text": "Set the rules for a fictional gallery. Is the action allowed? Can a visitor skip it? At least one choice must stay open."}, {"type": "practice", "kind": "rules", "rows": []}]
+      blocks: [{"type": "text", "text": "Choose bag check. Leave both answers at Yes and tell a visitor whether they need to leave their bag. Then set “May they skip it?” to No and say the new rule. For flash, allow skipping first, then forbid using it."}, {"type": "practice", "kind": "rules", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen for 안. Does it come before the action or after 면?"},
+        {"type": "text", "text": "Compare clips 2 and 3. Which lets you skip an action and which forbids it? Check whether 안 comes before the action or after 하면, then repeat both without looking."},
         {"type": "ear", "rows": [["해도 돼요", "you may"], ["안 해도 돼요", "you don’t have to"], ["하면 안 돼요", "you mustn’t"], ["맡기다", "check a bag"]]},
         {
           type: "task",
-          prompt: "Give a friend one gallery rule of each kind. Then answer a question about something optional without accidentally forbidding it.",
+          followUp: "Your gallery now requires bag check but allows photos. Explain both rules to a visitor who remembers the old policy.",
+          prompt: "Be the guide at your own gallery. In Korean, tell a visitor one thing they may do, one they must not do and one they must do. They ask if they have to leave their bag: tell them it is optional.",
           answer: "사진을 찍어도 돼요. 플래시를 쓰면 안 돼요. 표를 보여 줘야 해요. 가방은 안 맡겨도 돼요.",
           meaning: "Photos are allowed. Flash is prohibited. Tickets must be shown. Checking your bag is optional.",
           criteria: ["Did you distinguish permission, prohibition, obligation and permission to skip?"]

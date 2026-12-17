@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Three cafés on one street",
       blocks: [
+        {type: "text", text: "Listen for two different recommendations. Which café is quieter, and which costs less? The same café need not win both comparisons."},
         {
           type: "exchange",
           rows: [
@@ -65,7 +66,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Which claim holds?",
       blocks: [
-        {"type": "text", "text": "These are fictional prices and walking times. Lower noise is quieter. Pick two cafés and a feature, predict the result, then swap the reference point."},
+        {"type": "text", "text": "Pick two cafés and compare their prices. Read the Korean claim and decide from the table whether it is true. Check, then swap the two cafés and read it again. For quietness, the lower noise number wins."},
         {"type": "practice", "kind": "choices", "rows": []}
       ]
     },
@@ -73,11 +74,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which form of 가깝다 belongs before a noun?"},
+        {"type": "text", "text": "Which of clips 1 and 2 can you put before 카페 to say “a nearby café”? Say the phrase and check. Listen again to the other clip and use it to end a sentence instead."},
         {"type": "ear", "rows": [["가까워요", "is close"], ["가까운", "nearby"], ["가격은", "as for the price"], ["밖에", "only, with a negative"]]},
         {
           type: "task",
-          prompt: "Choose a café for a quiet study session and another for a low-cost outing. Give a complete comparison for each.",
+          followUp: "A friend has only a few minutes to walk. Recommend a café based on distance and compare it with a second café.",
+          prompt: "Use the café table to make two recommendations in Korean. Pick one place for a friend who wants quiet and one for someone on a budget. Name the alternative in each comparison and put 보다 after it.",
           answer: "나무 카페가 별 카페보다 더 조용해요. 별 카페가 나무 카페보다 더 싸요.",
           meaning: "Namu is quieter than Byeol. Byeol is cheaper than Namu.",
           criteria: ["Does 보다 follow the reference café in each comparison?"]

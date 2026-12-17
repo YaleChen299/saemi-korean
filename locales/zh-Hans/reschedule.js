@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "This time the day stays the same but the room changes. Tell a classmate, then give the professor the update.": "这次日期不变，只换教室。先跟同学说，再正式通知教授。",
   "workshop": "工作坊",
   "Friday": "星期五",
   "Change": "变动",
@@ -22,7 +23,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "I’ll get in touch": "我来联系您",
   "is the same": "一样",
   "is the same · formal": "一样（正式说法）",
-  "Produce a short peer exchange and a two-sentence formal update.": "先和同伴简短商量一下，再用两句话正式通知教授。",
+  "Role-play a Friday clash. Tell a classmate why you cannot come, propose another day, and agree who will contact the professor. Then address the professor directly in two formal sentences: give the new day and time, and confirm the venue.": "假设周五时间冲突。先跟同学解释为什么不能去，另提一天，商量谁联系教授。再直接对教授说两句正式的话：说明改到哪天几点，确认地点不变。",
   "I have class on Friday. Shall we switch to Saturday? Yes, I’ll contact the professor. Professor, the meeting starts on Saturday at 3 p.m. The venue is unchanged.": "我周五有课，去不了。改到周六好吗？好，我来联系教授。教授，聚会周六下午三点开始，地点不变。",
   "I gave a reason.": "我说明了改期的原因。",
   "I confirmed the revised time.": "我确认了改期后的时间。",

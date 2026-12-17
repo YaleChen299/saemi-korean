@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Your gallery now requires bag check but allows photos. Explain both rules to a visitor who remembers the old policy.": "现在改成必须存包、可以拍照。向一位只知道旧规定的游客说明这两件事。",
   "camera": "摄影机",
   "photo": "照片",
   "Permission": "权限",
@@ -24,7 +25,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "you don’t have to": "可以不做",
   "you mustn’t": "不能做",
   "check a bag": "寄存",
-  "Give a friend one gallery rule of each kind. Then answer a question about something optional without accidentally forbidding it.": "给朋友介绍美术馆的规定：什么可以做、什么不能做、什么必须做？再回答一件可做可不做的事，留意“可以不做”和“不能做”的区别。",
+  "Be the guide at your own gallery. In Korean, tell a visitor one thing they may do, one they must not do and one they must do. They ask if they have to leave their bag: tell them it is optional.": "假设你在给游客介绍馆内规定。用韩语各说一件可以做、禁止做和必须做的事。游客又问“一定要存包吗？”，请告诉对方存不存都可以。",
   "Photos are allowed. Flash is prohibited. Tickets must be shown. Checking your bag is optional.": "可以拍照，但不能用闪光灯。请出示门票。包可以不寄存。",
   "Did you distinguish permission, prohibition, obligation and permission to skip?": "“可以做”“不能做”“必须做”和“可以不做”，这四种意思都表达清楚了吗？",
   "take a photo": "拍摄",

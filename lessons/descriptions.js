@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "On the lost-property shelf",
       blocks: [
+        {type: "text", text: "Listen to the lost-property conversation. Which two features let you pick out the bag before anyone points to it?"},
         {
           type: "exchange",
           rows: [["A", "어떤 가방을 찾아요?", "What kind of bag are you looking for?"], ["B", "작은 검은색 가방이요.", "A small black bag."], ["A", "저기 있는 가방이에요?", "Is it the bag over there?"], ["B", "네, 맞아요.", "Yes, that’s right."]]
@@ -65,17 +66,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Find the right bag",
-      blocks: [{"type": "text", "text": "Choose a size and a color. Change the sentence into a description and see which shelf position matches."}, {"type": "practice", "kind": "descriptions", "rows": []}]
+      blocks: [{"type": "text", "text": "Choose a size and a color. Find the matching bag on the shelf. Starting from 가방이 작아요 or 가방이 커요, move the size description before 가방, add the color and say which bag it is. Reveal the description to check."}, {"type": "practice", "kind": "descriptions", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Compare the readings of 읽 before a consonant and before a vowel."},
+        {"type": "text", "text": "Listen to clips 1 and 2. Which form can go straight before 가방? Try it aloud. Then compare clips 3 and 4: which form could you put before 책 to describe a book you read?"},
         {"type": "ear", "rows": [["작아요", "is small"], ["작은", "small, before a noun"], ["읽는", "reading"], ["읽어요", "read"]]},
         {
           type: "task",
-          prompt: "Describe an object using one quality and an action. Have the listener select the unique matching object.",
+          followUp: "Pick a different object and a different action. Give two clues that would distinguish it from another object of the same color.",
+          prompt: "Imagine several similar things on a shelf. Identify yours in Korean without pointing. Give a visible feature in one sentence and use an action before the noun in another, such as “the bag I’m looking for.”",
           answer: "작은 검은색 가방이에요. 제가 찾는 가방이에요.",
           meaning: "It’s the small black bag. It’s the bag I’m looking for.",
           criteria: ["Did you use a quality and an action to identify one item?"]

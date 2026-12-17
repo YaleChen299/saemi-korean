@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "You now have little time. Change the final suggestion and its reason so they fit the new situation.": "现在时间很紧。重新想一个适合的建议，并说明理由。",
   "connections": "连接",
   "Events": "活动",
   "& reasons": "原因",
@@ -32,7 +33,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "because of eating": "因为吃了……",
   "by doing": "通过做……",
   "because there is a lot": "因为多……",
-  "Describe an outing in three connected lines. Include a cause, a contrast and a suggestion. Identify each link aloud.": "用三句连贯的话说说一次出游。说明原因，说出一处转折，再提个建议。读出每句里起连接作用的词尾。",
+  "Tell a friend about an outing in three lines. Explain why you went somewhere, contrast two things about the place, then give a reason for a suggestion. Choose your own place and details.": "用三句话说一次出门的经历。先解释为什么去了某个地方，再说这个地方两点形成反差的特点，最后给个理由，向朋友提个建议。地点和细节自己选。",
   "I went to the café because it rained. It’s expensive but quiet. Since we have time, let’s study together.": "下雨了，所以我去了咖啡馆。那里虽然贵，但很安静。既然有空，我们一起学习吧。",
   "Which ending supplies a reason for a past action and which supports a proposal?": "哪个词尾解释了之前为什么这么做？哪个词尾为接下来的建议说明理由？",
   "work": "工作",

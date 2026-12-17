@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Imagine you and the professor are leaving. Tell a friend who is going, then announce both departures formally.": "换成你和教授要走了。先告诉朋友谁要走，再向大家正式宣布。",
   "tiger": "老虎",
   "Politeness": "礼貌",
   "& respect": "尊重",
@@ -20,7 +21,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "goes · respectful and formal": "去（敬语，正式说法）",
   "eat · formal": "吃（正式说法）",
   "live · formal": "住（正式说法）",
-  "Describe your own arrival and your teacher’s arrival, first to a classmate and then in a formal announcement. Explain both changes.": "先告诉同学你到了、老师也到了，再把这两句话改成正式通知。说说哪些地方需要改，为什么。",
+  "Tell a classmate two pieces of news in Korean: you arrived, and your teacher arrived. Now announce the same two arrivals formally. Say all four lines before comparing. Which ending changed for the audience? Which part shows respect for the teacher?": "用韩语告诉同学两件事：你到了，老师也到了。再把同样的消息改成正式通知。先说完四句，再看参考说法。哪一部分随听者改变？哪一部分是在尊敬老师？",
   "I arrived. The teacher arrived. The last two lines give the same news formally.": "我来了。老师来了。后两句用更正式的语气表达同样的意思。",
   "Did you use subject honorification only for the teacher and formal endings for both announcements?": "说老师到场时用了敬语吗？改成正式通知后，两句话都换成正式的句尾了吗？",
   "research office": "研究室",

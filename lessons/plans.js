@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Outside the cinema",
       blocks: [
+        {type: "text", text: "Who suggests the film, who suggests a time, and who takes responsibility for the tickets? Listen for the ending on the last line."},
         {
           type: "exchange",
           rows: [
@@ -56,7 +57,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Who takes the ticket?",
       blocks: [
-        {"type": "text", "text": "Keep 가 fixed. Choose what the next turn needs to do, then reveal the ending."},
+        {"type": "text", "text": "Start with the ticket for Saturday and say your plan with 가다. Now choose the cues for suggesting and volunteering. Before revealing each answer, decide: am I asking what we should do, or offering to do it myself?"},
         {
           type: "practice",
           kind: "plans",
@@ -73,11 +74,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Compare the sound of ㄱ in the promise with its spelling."},
+        {"type": "text", "text": "In clips 1 and 2, which speaker invites a decision and which makes a commitment? Open the transcripts and compare 갈까요 with 갈게요. Repeat the contrast using 예매하다."},
         {"type": "ear", "rows": [["갈까요", "shall we go?"], ["갈게요", "I’ll go"], ["예매할게요", "I’ll buy tickets"], ["갈 거예요", "plan to go"]]},
         {
           type: "task",
-          prompt: "Arrange an outing across four turns. Include a suggestion, an alternative time, agreement and a volunteer for one job.",
+          followUp: "Your friend has already bought the tickets. Suggest a meeting place and offer to do something else.",
+          prompt: "Play both friends. Invite the other person to an outing, have them propose a time, agree, then volunteer for one job such as booking the tickets. Give each turn in Korean before opening the model.",
           answer: "같이 영화 볼까요? 네, 네 시는 어때요? 좋아요. 제가 예매할게요.",
           meaning: "Shall we see a film together? Sure, how about four? Sounds good. I’ll get the tickets.",
           criteria: ["Did the listener have a chance to choose before someone made a commitment?"]

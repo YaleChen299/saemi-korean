@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Three reading shelves",
       blocks: [
+        {type: "text", text: "Listen for when the speaker bought the Korean book and when they are reading it. What do they say about the next book?"},
         {
           type: "exchange",
           rows: [
@@ -69,7 +70,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Two timelines",
       blocks: [
-        {"type": "text", "text": "Move a title among the three reading shelves. Then change the time when you recommend the book. Watch the modifier and the main predicate separately."},
+        {"type": "text", "text": "Choose the finished book and tomorrow’s recommendation. Say “Tomorrow I’ll recommend the book I read yesterday.” Change only the reading time, then only the recommendation time. Check which verb ending changes each time."},
         {"type": "practice", "kind": "relative-time", "rows": []}
       ]
     },
@@ -77,11 +78,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which form belongs on each shelf? Match the sound to its time."},
+        {"type": "text", "text": "Listen to clips 1–3. After each, add 책 aloud and decide whether the reading is finished, ongoing or still ahead. Open the transcripts to check the final syllable."},
         {"type": "ear", "rows": [["읽은", "completed"], ["읽는", "ongoing"], ["읽을", "intended"], ["읽을 책", "book to read"]]},
         {
           type: "task",
-          prompt: "Use one noun in three time frames. Then make one sentence in which the modifying action and main action occur on different days.",
+          followUp: "Imagine recommending today something you will read tomorrow. Say the whole sentence and point out the time of each action.",
+          prompt: "Choose a book or film. Describe it three ways: one you finished yesterday, one you are enjoying now, and one you plan to read or watch tomorrow. Then make a full sentence about buying it on one day and reading or watching it on another.",
           answer: "어제 읽은 책. 지금 읽는 책. 내일 읽을 책. 어제 산 책을 내일 읽을 거예요.",
           meaning: "The book I read yesterday, the one I’m reading now and the one I’ll read tomorrow. Tomorrow I’ll read the book I bought yesterday.",
           criteria: ["Did you identify the purchase time independently of the reading time?"]

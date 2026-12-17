@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Imagine recommending today something you will read tomorrow. Say the whole sentence and point out the time of each action.": "假设你今天就要推荐明天才会读的书。说出整句，再指出推荐和读书各是什么时候。",
   "novel": "小说",
   "next": "下一个",
   "Which book,": "哪本书？",
@@ -24,7 +25,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "ongoing": "正在读的",
   "intended": "打算读的",
   "book to read": "要读的书",
-  "Use one noun in three time frames. Then make one sentence in which the modifying action and main action occur on different days.": "用过去、现在和将来的动作分别修饰同一个名词。再造一个句子，让修饰名词的动作和句子的主要动作发生在不同的日子。",
+  "Choose a book or film. Describe it three ways: one you finished yesterday, one you are enjoying now, and one you plan to read or watch tomorrow. Then make a full sentence about buying it on one day and reading or watching it on another.": "选书或电影，用三个短语分别说“昨天读完或看完的”“现在正在读或看的”“明天打算读或看的”。再说一个完整的句子，把购买和阅读或观看安排在不同的日子。",
   "The book I read yesterday, the one I’m reading now and the one I’ll read tomorrow. Tomorrow I’ll read the book I bought yesterday.": "昨天看过的书，现在正在看的书，明天要看的书。我明天打算看昨天买的那本书。",
   "Did you identify the purchase time independently of the reading time?": "听的人能分清书是哪天买的、又是哪天读的吗？",
   "borrow": "借入",

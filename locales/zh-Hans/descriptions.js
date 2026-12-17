@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Pick a different object and a different action. Give two clues that would distinguish it from another object of the same color.": "换一样东西和一个动作。说出两条线索，让人能把它跟同色的另一件东西区分开来。",
   "look for": "寻找",
   "current book": "正在读的书",
   "Describe": "说明",
@@ -23,7 +24,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "A person making bread.": "做面包的人。",
   "is small": "很小",
   "small, before a noun": "小的（修饰名词）",
-  "Describe an object using one quality and an action. Have the listener select the unique matching object.": "用一个特征和一个动作来描述一样东西，让对方凭这两条线索把它找出来。",
+  "Imagine several similar things on a shelf. Identify yours in Korean without pointing. Give a visible feature in one sentence and use an action before the noun in another, such as “the bag I’m looking for.”": "架子上放着几件相似的东西。不用手指，试着用韩语让人认出你要的那件。第一句说外观，第二句用一个动作修饰名词，比如“我正在找的包”。",
   "It’s the small black bag. It’s the bag I’m looking for.": "是个黑色的小包。这就是我在找的那个包。",
   "Did you use a quality and an action to identify one item?": "凭你说的特征和动作，对方能确定你指的是哪一样东西吗？",
   "be small": "小",

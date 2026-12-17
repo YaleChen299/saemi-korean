@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Your friend has already bought the tickets. Suggest a meeting place and offer to do something else.": "朋友已经买好票了。另提一个见面地点，再主动负责一件别的事。",
   "ticket": "票",
   "booking": "预订",
   "plans": "计划",
@@ -32,7 +33,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "I’ll go": "我去吧",
   "I’ll buy tickets": "我来订票",
   "plan to go": "打算去",
-  "Arrange an outing across four turns. Include a suggestion, an alternative time, agreement and a volunteer for one job.": "用四轮对话约一次出游。先提出建议，再商量另一个时间。约好以后，由一人主动揽下一件事。",
+  "Play both friends. Invite the other person to an outing, have them propose a time, agree, then volunteer for one job such as booking the tickets. Give each turn in Korean before opening the model.": "一人分饰两个朋友。先约对方出门，让对方提个时间，然后表示同意，最后主动揽下一件事，比如订票。先用韩语说完这四轮，再看参考对话。",
   "Shall we see a film together? Sure, how about four? Sounds good. I’ll get the tickets.": "一起看电影好吗？好啊，四点怎么样？行，我来订票。",
   "Did the listener have a chance to choose before someone made a commitment?": "有人主动揽下任务之前，对方有机会表达自己的想法吗？",
   "film": "胶片",

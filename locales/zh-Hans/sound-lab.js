@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Use 꽃잎이 in a new sentence about a flower. Say the whole sentence, then explain which sound links to 이.": "用 꽃잎이 另说一句描写花的话。先读整句，再解释哪个音连到了 이 的开头。",
   "soup": "汤",
   "broth": "汤汁",
   "Korean": "韩语",
@@ -62,8 +63,8 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "beverage": "饮料",
   "reading, before a noun": "正在读的（修饰名词）",
   "to close, passive": "关上（被动）",
-  "Annotate one new phrase from the course. Give its spelling, boundary, reading, rule and category. Then explain why 꽃이 and 꽃잎 diverge.": "从课程里另选一个短语，写出原来的拼写，标出音节或词素相接的位置，再注明读音、规则和类别。最后解释为什么 꽃이 和 꽃잎 的读法不同。",
-  "수업이 and 꽃이 show 연음 (§13). In 꽃잎, ㄴ 첨가 is 첨가 (§29). Final neutralization and 비음화 both belong to 교체 (§§9, 18).": "수업이 和 꽃이 都有连音（第 13 条）。꽃잎 中增加 ㄴ 属于增音（第 29 条）。收音中和与鼻音化都属于替换（第 9、18 条）。",
+  "Choose a phrase from a different lesson and use it in a Korean sentence of your own. Say it aloud, then write the target phrase, mark where its parts meet, and give its reading and rule group. Compare your method with the model and explain why 꽃이 and 꽃잎 sound different.": "从另一课选一个短语，用它自己造一句韩语并读出来。再单独写下这个短语，标出两部分相接的位置，注明读音和规则类别。对照参考分析，最后说说为什么 꽃이 和 꽃잎 的读音不同。",
+  "“Class has ended.” In 수업이 and 꽃이, the final consonant links to 이 (§13). In 꽃잎, ㄴ insertion adds a sound (§29); final neutralization and nasal assimilation replace sounds (§§9, 18).": "“下课了。”수업이 和 꽃이 里的收音都连到 이 的开头（第 13 条）。꽃잎 里多出的 ㄴ 属于增音（第 29 条）；收音中和与鼻音化则都属于替换（第 9、18 条）。",
   "Did you identify the boundary, preserve the spelling and justify the bracketed reading?": "你保留原来的拼写、标出了两部分相接的位置，并解释了方括号里的读音吗？",
   "Can you name the group for each sound change and explain which sound simply moves?": "你能说出每种音变属于哪一类，并指出哪个音只是换了位置吗？",
   "국 + 물 · soup + water": "국（汤）加 물（水），指汤汁。",

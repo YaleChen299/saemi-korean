@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "An autumn photo album",
       blocks: [
+        {type: "text", text: "Has the speaker hiked in Korea? Listen for the answer and the advice that follows. When will the speaker check the weather?"},
         {
           type: "exchange",
           rows: [
@@ -58,17 +59,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Fill the photo album",
-      blocks: [{"type": "text", "text": "Move a hike from your wish list to the album. Choose whether the weather check or the rest goes first. Explain your order."}, {"type": "practice", "kind": "experience", "rows": []}]
+      blocks: [{"type": "text", "text": "Select the wish list, then the photo album. Ask a question for each: do you want to hike, or have you ever hiked? Next decide whether checking the weather or resting after the hike comes first. Check and say the two actions in order."}, {"type": "practice", "kind": "experience", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which extra verb marks a past attempt?"},
+        {"type": "text", "text": "Compare clips 1 and 2. Which could be a reply meaning “I tried eating it”? Open the transcript and find the part that adds the idea of trying. Use it with another action."},
         {"type": "ear", "rows": [["먹어", "eat"], ["먹어 봤어요", "tried eating"], ["적이", "occasion + subject"], ["확인할게요", "I’ll check"]]},
         {
           type: "task",
-          prompt: "Ask about a past experience. Follow up with either a suggestion for a first try or a question about the last visit. Include one time relation.",
+          followUp: "Give the opposite answer this time. Change your follow-up so it makes sense for this friend.",
+          prompt: "Ask a friend whether they have ever done an activity you choose. Play their part too: if they say no, suggest a first try; if they say yes, ask about the last time. Include something to do before or after the activity.",
           answer: "한국에서 등산해 본 적이 있어요? 아직 없어요. 그럼 가을에 한번 가 보세요. 가기 전에 날씨를 확인하세요.",
           meaning: "Have you hiked in Korea? Not yet. Then try going in autumn. Check the weather before you go.",
           criteria: ["Did your follow-up fit the answer and specify when to check the weather?"]

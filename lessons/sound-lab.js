@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A flower by the soup bowl",
       blocks: [
+        {type: "text", text: "Listen to the conversation for two things: what the soup is like and what part of the flower catches the speaker’s eye. Then replay the words 국물 and 꽃잎 in context."},
         {
           type: "exchange",
           rows: [["A", "국물이 어때요?", "How’s the broth?"], ["B", "국물이 맛있어요.", "The broth is delicious."], ["A", "저 꽃이 보여요?", "Can you see that flower?"], ["B", "네, 꽃잎이 예뻐요.", "Yes, the petals are pretty."]]
@@ -102,7 +103,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Test a boundary",
       blocks: [
-        {"type": "text", "text": "Choose what follows the stem or noun. Predict the new sound before revealing it. The numbers refer to the articles of 표준 발음법."},
+        {"type": "text", "text": "Try 꽃이 and 꽃잎 in the first activity. Look at what follows 꽃, predict the reading, then reveal it. In the A/B activity, find the word for “petal.” In the classification below, choose one example, say what happened to the target sound and select its group. Use the feedback to check your reasoning."},
         {type:"practice", kind:"sound-lab", rows:[]},
         {type:"practice", kind:"classify", rows:[
           ["국물","Focus on the ㄱ of 국. It sounds like ㅇ. What happened?","nasal","Before ㅁ, one final stop becomes a nasal. The number of sounds stays the same."],
@@ -124,7 +125,7 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen before opening the transcripts. For each clip, identify the next sound or the pause. Name the specific rule and its group. If you hear more than one change, explain each in turn."},
+        {"type": "text", "text": "Start with clips 1–4. Which word means “petal,” and how does it sound with 이 after it? Check the transcripts. Pick another clip and explain one step in its pronunciation before opening its reading."},
         {
           type: "ear",
           rows: [
@@ -148,9 +149,10 @@ window.HARU_LESSONS.push({
         },
         {
           type: "task",
-          prompt: "Annotate one new phrase from the course. Give its spelling, boundary, reading, rule and category. Then explain why 꽃이 and 꽃잎 diverge.",
-          answer: "수업 + 이 → 수업이 [수어비]. 꽃 + 이 → 꽃이 [꼬치]. 꽃 + 잎 → 꽃잎 [꼰닙].",
-          meaning: "수업이 and 꽃이 show 연음 (§13). In 꽃잎, ㄴ 첨가 is 첨가 (§29). Final neutralization and 비음화 both belong to 교체 (§§9, 18).",
+          followUp: "Use 꽃잎이 in a new sentence about a flower. Say the whole sentence, then explain which sound links to 이.",
+          prompt: "Choose a phrase from a different lesson and use it in a Korean sentence of your own. Say it aloud, then write the target phrase, mark where its parts meet, and give its reading and rule group. Compare your method with the model and explain why 꽃이 and 꽃잎 sound different.",
+          answer: "수업이 끝났어요. 수업 + 이 → 수업이 [수어비]. 꽃 + 이 → 꽃이 [꼬치]. 꽃 + 잎 → 꽃잎 [꼰닙].",
+          meaning: "“Class has ended.” In 수업이 and 꽃이, the final consonant links to 이 (§13). In 꽃잎, ㄴ insertion adds a sound (§29); final neutralization and nasal assimilation replace sounds (§§9, 18).",
           criteria: ["Did you identify the boundary, preserve the spelling and justify the bracketed reading?", "Can you name the group for each sound change and explain which sound simply moves?"]
         }
       ]

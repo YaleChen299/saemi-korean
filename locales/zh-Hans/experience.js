@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Give the opposite answer this time. Change your follow-up so it makes sense for this friend.": "这次让朋友给出相反的回答。根据新回答换一句合适的追问或建议。",
   "hiking": "登山",
   "A first": "第一次 第一次来",
   "Have you ever gone hiking in Korea?": "你在韩国爬过山吗？",
@@ -23,7 +24,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "tried eating": "尝过了",
   "occasion + subject": "经历＋主格助词",
   "I’ll check": "我来确认一下",
-  "Ask about a past experience. Follow up with either a suggestion for a first try or a question about the last visit. Include one time relation.": "问对方以前有没有爬过山。如果没有，就建议对方试试；如果有，就问问上次的经历。用一句话交代两件事的先后顺序。",
+  "Ask a friend whether they have ever done an activity you choose. Play their part too: if they say no, suggest a first try; if they say yes, ask about the last time. Include something to do before or after the activity.": "选一件活动，问朋友以前有没有做过。自己也扮演回答的人：如果没有，就建议试试；如果有，就追问上一次的经历。再说一件活动之前或之后要做的事。",
   "Have you hiked in Korea? Not yet. Then try going in autumn. Check the weather before you go.": "你在韩国爬过山吗？还没有。那就秋天去试试吧。去之前记得看看天气。",
   "Did your follow-up fit the answer and specify when to check the weather?": "你是根据对方的回答接着说的吗？有没有说清什么时候看天气预报？",
   "autumn": "秋天",

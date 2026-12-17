@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "In a professor’s office",
       blocks: [
+        {type: "text", text: "Find out where the professor is and where Minji is. Listen for the two ways of saying someone is in a place."},
         {
           type: "exchange",
           rows: [["A", "교수님은 지금 어디에 계세요?", "Where is the professor now?"], ["B", "연구실에 계세요.", "In the office."], ["A", "민지 씨도 연구실에 있어요?", "Is Minji in the office too?"], ["B", "아니요, 도서관에 있어요.", "No, she’s in the library."]]
@@ -62,17 +63,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Two independent choices",
-      blocks: [{"type": "text", "text": "Choose a subject and a listener. Read across the chart to change style and down to change the subject."}, {"type": "practice", "kind": "respect", "rows": []}]
+      blocks: [{"type": "text", "text": "Choose yourself as the subject and a classmate as the listener. Say “I go.” Keep the listener and change the subject to the professor. Then keep the professor and switch to a formal audience. Check which part of the verb changed each time."}, {"type": "practice", "kind": "respect", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which sound replaces ㅂ when ㄴ follows?"},
+        {"type": "text", "text": "Compare clips 1 and 2. Which form of “go” shows respect for the person going? Open both transcripts and find 시. Listen again for how the written ㅂ sounds before ㄴ."},
         {"type": "ear", "rows": [["갑니다", "I go · formal"], ["가십니다", "goes · respectful and formal"], ["먹습니다", "eat · formal"], ["삽니다", "live · formal"]]},
         {
           type: "task",
-          prompt: "Describe your own arrival and your teacher’s arrival, first to a classmate and then in a formal announcement. Explain both changes.",
+          followUp: "Imagine you and the professor are leaving. Tell a friend who is going, then announce both departures formally.",
+          prompt: "Tell a classmate two pieces of news in Korean: you arrived, and your teacher arrived. Now announce the same two arrivals formally. Say all four lines before comparing. Which ending changed for the audience? Which part shows respect for the teacher?",
           answer: "제가 왔어요. 선생님이 오셨어요. 제가 왔습니다. 선생님께서 오셨습니다.",
           meaning: "I arrived. The teacher arrived. The last two lines give the same news formally.",
           criteria: ["Did you use subject honorification only for the teacher and formal endings for both announcements?"]

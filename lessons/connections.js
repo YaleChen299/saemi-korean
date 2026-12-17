@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A rainy study day",
       blocks: [
+        {type: "text", text: "Why did the speaker miss yesterday’s outing? What makes today different? Listen for the reason before each main verb."},
         {
           type: "exchange",
           rows: [
@@ -59,7 +60,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Link the panels",
       blocks: [
-        {"type": "text", "text": "Rain starts on the way to study. Choose what you want the listener to infer. The first two tell different stories with the same events."},
+        {"type": "text", "text": "Choose the sequence cue, then the reason cue. Use the same rain and café visit twice: first list the events, then say the rain explains the visit. Reveal both lines. For the suggestion cue, give a reason before inviting your friend to study."},
         {
           type: "practice",
           kind: "connections",
@@ -76,11 +77,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Find the vowel combinations that also occur in polite endings."},
+        {"type": "text", "text": "In clips 1–4, identify the verb behind each form: 가다, 오다, 먹다 or 하다. Open the transcripts, then finish one of the forms with a main action to make a sentence."},
         {"type": "ear", "rows": [["가서", "go and …"], ["와서", "come and …"], ["먹어서", "because of eating"], ["해서", "by doing"], ["많아서", "because there is a lot"]]},
         {
           type: "task",
-          prompt: "Describe an outing in three connected lines. Include a cause, a contrast and a suggestion. Identify each link aloud.",
+          followUp: "You now have little time. Change the final suggestion and its reason so they fit the new situation.",
+          prompt: "Tell a friend about an outing in three lines. Explain why you went somewhere, contrast two things about the place, then give a reason for a suggestion. Choose your own place and details.",
           answer: "비가 와서 카페에 갔어요. 비싸지만 조용해요. 시간이 있으니까 같이 공부해요.",
           meaning: "I went to the café because it rained. It’s expensive but quiet. Since we have time, let’s study together.",
           criteria: ["Which ending supplies a reason for a past action and which supports a proposal?"]

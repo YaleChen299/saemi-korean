@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "One friend now wants water instead of coffee. Confirm the new order in Korean and tell the server how many cups of each drink you need.": "这次一位朋友想把咖啡换成水。用韩语重新点单，告诉店员两种饮料各要几杯。",
   "photography": "摄影",
   "admission": "门票",
   "A day": "一天时间",
@@ -18,7 +19,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "three p.m.": "下午三点。",
   "four thousand won": "四千韩元",
   "sold out": "卖光了",
-  "Write the agreed itinerary, one corrective message, the order and a five-sentence recap.": "写下商量好的行程，发一条消息说明计划有变，再写出点单时要说的话。最后用五句话回顾这次出游。",
+  "Speak first as the organiser: agree on a meeting time and place, explain that the first show sold out, suggest the replacement and order drinks for two. Then tell a friend about the day in five sentences: where you went, a contrast, a past experience, what you did together and a plan for next time.": "先当组织者：约好几点、在哪儿见，说明原来的展览没票了，提议换一个，再给两个人点饮料。然后假设出游已经结束，用五句话讲给朋友听：去了哪里、原本的期待和实际感受有什么不同、以前有没有类似经历、两人一起做了什么、下次有什么打算。",
   "Meet at the station at 2:30. The tickets sold out, so shall we see the paintings at three? Two coffees, please. Yesterday I went to the exhibition beside the library. I wanted photographs but enjoyed the paintings too. It was my first such show. I had coffee with a friend. Next time I’ll see photographs.": "两点半在车站门口见。票卖光了，我们三点去看画展好吗？麻烦来两杯咖啡。昨天我去看了图书馆旁边的展览。本来想看摄影作品，不过画也很好看。我以前没看过这样的展览。后来我和朋友去咖啡馆喝了咖啡。下次我打算去看摄影展。",
   "My times and total match the revised plan.": "我写的时间和总花费都跟改后的行程一致。",
   "My recap has a modifier, contrast, past, experience and plan.": "回顾行程时，我用上了修饰名词的说法、转折和过去时，也谈到了自己的经历和下一次的打算。",

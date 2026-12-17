@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A campus workshop",
       blocks: [
+        {type: "text", text: "Find the reason Friday is impossible. Then listen for three details: the replacement day, who will contact the professor and whether the room changes."},
         {
           type: "exchange",
           rows: [
@@ -62,7 +63,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Send the right update",
       blocks: [
-        {"type": "text", "text": "Choose your room and a new day for the three o’clock workshop. Rehearse the proposal, then switch to a formal message. Nothing is sent."},
+        {"type": "text", "text": "Choose the room already booked and a new day. With a classmate, explain the Friday conflict and propose that day. Now tell the professor the revised day, time and room in formal Korean. Reveal the notice after you try."},
         {"type": "practice", "kind": "reschedule", "rows": []}
       ]
     },
@@ -70,11 +71,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen twice. Follow ㄴ next to ㄹ and then the sound of 게."},
+        {"type": "text", "text": "Clips 1 and 2 share 연락. Which is a complete promise to contact someone respectfully? In clips 3 and 4, which ending suits a formal notice saying the venue is unchanged?"},
         {"type": "ear", "rows": [["연락", "contact"], ["연락드릴게요", "I’ll get in touch"], ["같아요", "is the same"], ["같습니다", "is the same · formal"]]},
         {
           type: "task",
-          prompt: "Produce a short peer exchange and a two-sentence formal update.",
+          followUp: "This time the day stays the same but the room changes. Tell a classmate, then give the professor the update.",
+          prompt: "Role-play a Friday clash. Tell a classmate why you cannot come, propose another day, and agree who will contact the professor. Then address the professor directly in two formal sentences: give the new day and time, and confirm the venue.",
           answer: "금요일에는 수업이 있어서 못 가요. 토요일로 바꿀까요? 네, 제가 교수님께 연락드릴게요. 교수님, 모임은 토요일 오후 세 시에 시작합니다. 장소는 같습니다.",
           meaning: "I have class on Friday. Shall we switch to Saturday? Yes, I’ll contact the professor. Professor, the meeting starts on Saturday at 3 p.m. The venue is unchanged.",
           criteria: ["I gave a reason.", "I confirmed the revised time.", "I kept the venue fixed.", "I honored the recipient and switched styles."]

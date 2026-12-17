@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the climbing gym",
       blocks: [
+        {type: "text", text: "Listen for two separate answers: which sport does the speaker want to learn, and why can’t they go today?"},
         {
           type: "exchange",
           rows: [
@@ -55,17 +56,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "One hobby, three answers",
-      blocks: [{"type": "text", "text": "Pick a sport, then separate a wish, a skill and a conflict with today’s class."}, {"type": "practice", "kind": "ability", "rows": []}]
+      blocks: [{"type": "text", "text": "Choose swimming. Say that you want to learn it, then that you already know how. Select the matching meaning each time. Finally choose the schedule option and switch between a free day and a class day. Does the skill itself change?"}, {"type": "practice", "kind": "ability", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen to the end of each answer to decide whether the person can go."},
+        {"type": "text", "text": "Clips 2 and 3 are replies to an invitation. Which reply means you can come? Listen to the word after 수, then open the transcripts to check. Compare with the wish in clip 1."},
         {"type": "ear", "rows": [["싶어요", "want to"], ["갈 수 있어요", "can go"], ["갈 수 없어요", "cannot go"], ["수업이", "class + subject"]]},
         {
           type: "task",
-          prompt: "Name a hobby you want to learn, something you already know how to do and one reason you cannot join today.",
+          followUp: "This time you are free. Accept the invitation and suggest doing something you already know how to do.",
+          prompt: "A friend invites you to try a sport today. Name a sport you want to learn, name one you can already do, and explain a specific reason you cannot join today. Make the three lines about yourself.",
           answer: "클라이밍을 배우고 싶어요. 수영을 할 수 있어요. 오늘은 수업이 있어서 못 가요.",
           meaning: "I want to learn climbing. I can swim. I can’t join today because I have class.",
           criteria: ["Did you separate a skill from a temporary obstacle?"]

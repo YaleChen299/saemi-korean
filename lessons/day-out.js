@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Your two-person day pass",
       blocks: [
+        {type: "text", text: "The friends lose their first choice of exhibition. Find their alternative and listen for who offers to book it."},
         {
           type: "exchange",
           rows: [
@@ -62,7 +63,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Plan, repair and pay",
       blocks: [
-        {"type": "text", "text": "Choose how to get to the photo show. Open the ticket update, choose a replacement and confirm the route. Order a drink for each person. Predict the amount left from 18,000 won and compare it with the receipt."},
+        {"type": "text", "text": "You have 18,000 won for two people. Pick how to get there, then open the ticket update. Choose a show that still has seats. Order one drink per person. Before looking at the receipt, work out two tickets plus two drinks and say how much money is left."},
         {"type": "practice", "kind": "day-out", "rows": []}
       ]
     },
@@ -70,11 +71,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Repeat the new time, admission fee and amount left. Notice the linking in 옆에."},
+        {"type": "text", "text": "Listen to clips 3–5 as if you were buying tickets. Pick out the time, the price and the phrase that tells you the tickets are gone. Open the transcripts to check what each number refers to."},
         {"type": "ear", "rows": [["옆에", "next to"], ["입장료", "admission"], ["오후 세 시", "three p.m."], ["사천 원", "four thousand won"], ["매진됐어요", "sold out"]]},
         {
           type: "task",
-          prompt: "Write the agreed itinerary, one corrective message, the order and a five-sentence recap.",
+          followUp: "One friend now wants water instead of coffee. Confirm the new order in Korean and tell the server how many cups of each drink you need.",
+          prompt: "Speak first as the organiser: agree on a meeting time and place, explain that the first show sold out, suggest the replacement and order drinks for two. Then tell a friend about the day in five sentences: where you went, a contrast, a past experience, what you did together and a plan for next time.",
           answer: "두 시 반에 역 앞에서 만나요. 표가 매진돼서 세 시에 그림 전시회에 갈까요? 커피 두 잔 주세요. 어제 도서관 옆에 있는 전시회에 갔어요. 사진을 보고 싶었지만 그림도 좋았어요. 이런 전시회에 가 본 적이 없었어요. 친구하고 카페에서 커피를 마셨어요. 다음에는 사진 전시회에 갈 거예요.",
           meaning: "Meet at the station at 2:30. The tickets sold out, so shall we see the paintings at three? Two coffees, please. Yesterday I went to the exhibition beside the library. I wanted photographs but enjoyed the paintings too. It was my first such show. I had coffee with a friend. Next time I’ll see photographs.",
           criteria: [

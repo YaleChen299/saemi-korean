@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "This time you are free. Accept the invitation and suggest doing something you already know how to do.": "这次你有空了。答应邀请，再提议一起做一件你已经会做的事。",
   "hill": "山顶",
   "climbing": "攀岩",
   "Wishes": "愿望",
@@ -21,7 +22,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "can go": "能去",
   "cannot go": "去不了",
   "class + subject": "课＋主格助词",
-  "Name a hobby you want to learn, something you already know how to do and one reason you cannot join today.": "说说你想学什么、已经会做什么，再解释今天为什么没法参加。",
+  "A friend invites you to try a sport today. Name a sport you want to learn, name one you can already do, and explain a specific reason you cannot join today. Make the three lines about yourself.": "朋友今天约你去运动。用韩语说三句跟自己有关的话：你想学什么、已经会什么、今天有什么事去不了。",
   "I want to learn climbing. I can swim. I can’t join today because I have class.": "我想学攀岩。我会游泳。今天我有课，去不了。",
   "Did you separate a skill from a temporary obstacle?": "听的人能分清你是不会做，还是会做但今天没法参加吗？",
   "sport or exercise": "运动",

@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "A friend has only a few minutes to walk. Recommend a café based on distance and compare it with a second café.": "朋友只有几分钟可以走路。按路程推荐一家咖啡馆，再跟另一家比较。",
   "Compare": "比较",
   "your choices": "你的选择",
   "Which café is quieter?": "哪家咖啡馆更安静？",
@@ -21,7 +22,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "nearby": "附近的",
   "as for the price": "至于价格",
   "only, with a negative": "只有（和否定形式搭配）",
-  "Choose a café for a quiet study session and another for a low-cost outing. Give a complete comparison for each.": "想安静地学习，去哪家咖啡馆？想少花点钱，又选哪家？两次都用完整的比较句说明理由。",
+  "Use the café table to make two recommendations in Korean. Pick one place for a friend who wants quiet and one for someone on a budget. Name the alternative in each comparison and put 보다 after it.": "根据表格做两次推荐：给想安静学习的朋友选一家，再给想省钱的朋友选一家。每次都说清楚跟哪家比，把 보다 放在作为比较标准的店名后。",
   "Namu is quieter than Byeol. Byeol is cheaper than Namu.": "Namu 比 Byeol 安静，Byeol 比 Namu 便宜。",
   "Does 보다 follow the reference café in each comparison?": "两个比较句里，보다 都放在用来作比较的那家咖啡馆后面了吗？",
   "cash": "现金",
