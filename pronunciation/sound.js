@@ -60,7 +60,9 @@ function playKorean(text,button){
     if(!synth||!window.SpeechSynthesisUtterance)return unavailable()
     try{
       const list=voices()
-      const v=list.find(v=>v.voiceURI===settings.voice)||list.find(v=>v.localService)||list[0]
+      const v=list.find(v=>settings.voice&&v.voiceURI===settings.voice)
+        ||list.find(v=>/google/i.test(v.name)||/google/i.test(v.voiceURI))
+        ||list.find(v=>v.localService)||list[0]
       if(!v&&synth.getVoices().length)return unavailable()
       const msg=new SpeechSynthesisUtterance(owner.speech?.[text]||reading.sound)
       msg.lang="ko-KR"
@@ -85,7 +87,7 @@ function renderSound(){
   $("#audio").innerHTML=icon("headphones",21)+'<span>Audio</span>'+(settings.rate===1?'':'<b>'+settings.rate+'×</b>')+icon('down',16)
   const voiceList=voices()
   $("#soundPanel").innerHTML='<strong>Playback speed</strong><div class="rate">'+rates.map(r=>btn("rate",r+"×",settings.rate===r?"on":"",r,"aria-pressed="+(settings.rate===r))).join("")+'</div>'+
-    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">Uses a Korean voice from your device.</p>')+
+    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">Uses a Korean voice from your device.</p>')+
     btn("guides",icon(settings.guides?"check":"book",17)+(settings.guides?"Hide sound guides":"Show sound guides"),"text-btn","","aria-pressed="+!!settings.guides)+
     '<div class="spread">'+speakBtn(lesson.korean,icon("sound",18)+"Test audio","text-btn")+btn("help","Help","text-btn")+'</div>'
   translateView($("#audio"))

@@ -2146,6 +2146,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "on": "打开",
   "Korean voice": "韩语语音",
   "Automatic": "自动",
+  "Automatic (prefer Google)": "自动（优先使用 Google 语音）",
   "selected": "选中",
   "Uses a Korean voice from your device.": "用你设备里的韩语",
   "guides": "指南",
