@@ -32,7 +32,6 @@ function playKorean(text,button){
   // Course-wide word cards can belong to a different lesson from the current one.
   const id=button.closest("[data-lesson]")?.dataset.lesson
   const owner=id?window.HARU_LESSONS.find(l=>l.id===id):lesson
-  const reading=pronunciation(text,owner)
   const transcript=button.dataset.action==="listenOnly"||button.closest(".reading-guide[open]")?"":guideLine(text,false,false,owner)
   if(transcript&&!$("#dialog").open)notify(btn("dismiss",icon("close",18),"ico dismiss","","aria-label=\"Dismiss pronunciation\"")+transcript,6500)
   const token=audioToken
@@ -64,7 +63,7 @@ function playKorean(text,button){
         ||list.find(v=>/google/i.test(v.name)||/google/i.test(v.voiceURI))
         ||list.find(v=>v.localService)||list[0]
       if(!v&&synth.getVoices().length)return unavailable()
-      const msg=new SpeechSynthesisUtterance(owner.speech?.[text]||reading.sound)
+      const msg=new SpeechSynthesisUtterance(owner.speech?.[text]||letterSpeech[text]||text)
       msg.lang="ko-KR"
       if(v)msg.voice=v
       msg.rate=settings.rate
