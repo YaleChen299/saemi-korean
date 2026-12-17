@@ -23,6 +23,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "Couldn't read that progress. Nothing was imported.": "无法读取学习进度，未导入任何记录。",
   "Could not save progress in this browser.": "当前浏览器无法保存学习进度。",
   "Progress imported for this visit only.": "进度已导入，仅在本次访问期间保留。",
+  "Your quiz was updated in another tab.": "已显示另一个标签页中最新的测验进度。",
   "Progress imported.": "学习进度已导入。",
   "This Sunday is Dad’s birthday.": "这个星期天是爸爸的生日。",
   "Mom’s birthday is in November.": "妈妈的生日在十一月。",

@@ -11,7 +11,7 @@ let previewRequest=0
 function progressSnapshot(){
   const rows=[]
   for(const item of library){
-    const saved=item===lesson?state:loadLocal(item.id+"-v"+item.version,null)
+    const saved=loadLocal(item.id+"-v"+item.version,item===lesson?state:null)
     if(!saved)continue
     const q=saved.quiz
     const quiz=q?[q.ids.length===item.quiz.flatMap(g=>g.items).length&&q.ids.every((id,i)=>id===i)?null:q.ids,

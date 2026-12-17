@@ -2,7 +2,7 @@
 function courseIndex(){
   stopSound()
   $("#status").classList.remove("show")
-  const progress=l=>l===lesson?state:loadLocal(l.id+"-v"+l.version,{})
+  const progress=l=>loadLocal(l.id+"-v"+l.version,l===lesson?state:{})
   const units=library.filter(l=>l.number!=="00")
   const done=l=>progress(l).done?.length===l.sections.length
   const count=units.filter(done).length,next=units.find(l=>!done(l))

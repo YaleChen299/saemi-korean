@@ -287,6 +287,37 @@ function sources(){
     (refs.length?'<h3>References</h3>'+refs.map(([author,title,url])=>'<p><a rel="noopener noreferrer" target="_blank" href="'+attr(url)+'">'+escapeHTML(title)+'</a><br><span class="small">'+escapeHTML(author)+'</span></p>').join(""):"")+
     '<p class="small">Rubik by Hubert &amp; Fischer · <a href="assets/OFL.txt" target="_blank" rel="noopener">SIL Open Font License</a></p>')
 }
+const quizActions=new Set(["pick","unpick","check","previousQ","nextQ","retry","restart"])
+const progressActions=new Set([...quizActions,"mark","complete","home","allRules","section","mode","importProgress"])
+
+// Read, change and write under one shared lock so two tabs cannot save stale copies.
+function withLatestProgress(control,apply){
+  function update(){
+    if(!control.isConnected)return
+    const latest=loadLocal(idKey(),state)
+    const quizChanged=mode==="quiz"&&JSON.stringify(latest.quiz)!==JSON.stringify(state.quiz)
+    state=latest
+    if(quizChanged){
+      picked=[]
+      render()
+      if(quizActions.has(control.dataset.action)){
+        notify("Your quiz was updated in another tab.")
+        return
+      }
+    }
+    apply()
+  }
+  if(!navigator.locks)return update()
+  let acquired=false
+  return navigator.locks.request("saemi-lesson-progress",()=>{
+    acquired=true
+    update()
+  }).catch(error=>{
+    // Some private or file contexts expose locks but deny access to them.
+    if(!acquired&&error.name==="SecurityError")return update()
+    throw error
+  })
+}
 document.addEventListener("click",event=>{
   const el=event.target.closest("button[data-action]")
   if(!event.target.closest(".relative"))soundPanel(false)
@@ -295,6 +326,10 @@ document.addEventListener("click",event=>{
     const rect=event.target.getBoundingClientRect()
     if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)event.target.close()
   }return}
+  if(progressActions.has(el.dataset.action))withLatestProgress(el,()=>handleAction(el))
+  else handleAction(el)
+})
+function handleAction(el){
   const {action,value=''}=el.dataset
   const n=Number(value), [i,j]=value.split("-").map(Number)
   if(action==="rule"){showRule(value);return}
@@ -334,8 +369,9 @@ document.addEventListener("click",event=>{
       else view("lesson",section+1)
       break
     case "mark":{
-      const on=state.marked.includes(value)
-      state.marked=on?state.marked.filter(k=>k!==value):[...state.marked,value]
+      const on=el.getAttribute("aria-pressed")==="true"
+      state.marked=state.marked.filter(k=>k!==value)
+      if(!on)state.marked.push(value)
       save()
       const dialogOpen=$("#dialog").open
       const scroll=$("#dialog").scrollTop
@@ -371,7 +407,7 @@ document.addEventListener("click",event=>{
     case "close":stopSound();break
     case "pick":case "unpick":case "check":case "previousQ":case "nextQ":case "retry":case "restart":quizAction(action,n);break
   }
-})
+}
 document.addEventListener("input",e=>{if(e.target.id==="search"){query=e.target.value;renderWords()}})
 document.addEventListener("change",e=>{
   if(e.target.id==="lesson-language"&&Object.hasOwn(lessonLocales,e.target.value)){
@@ -386,7 +422,14 @@ document.addEventListener("change",e=>{
     $("#lesson-language").focus({preventScroll:true})
     return
   }
-  if(e.target.matches("[data-criterion]")){state.criteria??={};state.criteria[e.target.dataset.criterion]=e.target.checked;save()}
+  if(e.target.matches("[data-criterion]")){
+    const input=e.target,checked=input.checked
+    withLatestProgress(input,()=>{
+      state.criteria??={}
+      state.criteria[input.dataset.criterion]=checked
+      save()
+    })
+  }
   if(e.target.id==="voice"){settings.voice=e.target.value;persist("audio",settings)}})
 document.addEventListener("focusin",e=>{
   if(!e.target.closest("#appearance"))appearance.panel(false)
