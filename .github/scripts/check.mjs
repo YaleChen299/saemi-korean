@@ -11,7 +11,10 @@ const scripts=[...source.matchAll(/<script src="([^"]+)">/g)].map(m=>m[1])
 function asset(file){
   assert.ok(fs.existsSync(path.join(root,file)), 'Missing file '+file)
 }
-for(const match of source.matchAll(/(?:src|href)="([^"#]+)"/g))asset(match[1])
+for(const [,attribute,target] of source.matchAll(/(src|href)="([^"#]+)"/g)){
+  if(attribute==="href"&&target.startsWith("https://"))continue
+  asset(target)
+}
 for(const dir of ['lessons','locales/zh-Hans']){
   const registered=scripts.filter(file=>file.startsWith(dir+'/')).sort()
   const files=fs.readdirSync(path.join(root,dir)).filter(name=>name.endsWith('.js'))
