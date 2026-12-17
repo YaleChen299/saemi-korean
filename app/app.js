@@ -219,11 +219,12 @@ function quizPage(){
   if(test.finished)return reviewPage(test)
   const id=test.ids[test.index],q=items[id],n=test.ids.length,r=test.results[test.index]
   const canSubmit=q.tiles?picked.length>0:picked.length===1
+  const promptAudio=!!r||q.audioBeforeAnswer!=="none"
   const questionNo=test.index+1
   return '<section class="panel quiz-panel"><div class="spread"><h2>Lesson quiz</h2><span class="count">'+questionNo+' / '+n+'</span></div>'+
     meter(test.results.length,n)+tagline(String.fromCharCode(65+q.group)+" · "+q.category)+
-    '<h3>'+prose(q.ask)+'</h3>'+
-    (q.line?'<div class="question-line">'+prose(q.line).replace("__",'<span class="blank" aria-label="blank"></span>')+(!q.line.includes("__")?listen(q.line):"")+'</div>':"")+
+    '<h3>'+prose(q.ask,promptAudio)+'</h3>'+
+    (q.line?'<div class="question-line">'+prose(q.line,promptAudio).replace("__",'<span class="blank" aria-label="blank"></span>')+(promptAudio&&!q.line.includes("__")?listen(q.line):"")+'</div>':"")+
     (q.tiles?tileChoices(q,r):singleChoices(q,r))+
     (r?'<div role="status" class="feedback '+(r.ok?"good":"oops")+'"><strong>'+icon(r.ok?"check":"close",21)+(r.ok?"Correct!":"Here’s the answer")+'</strong>'+answerInfo(q)+'</div>':"")+
     '<div class="actions">'+(test.index>0?btn("previousQ","Previous question","secondary"):"")+
@@ -234,7 +235,7 @@ function singleChoices(q,r){
     const selected=r?r.picked[0]===j:picked[0]===j
     const status=r?(j===q.answer?" correct":selected?" incorrect":""):(selected?" selected":"")
     return '<div class="choice'+status+'">'+btn("pick",'<span class="radio">'+(r&&j===q.answer?icon("check",18):r&&selected?icon("close",18):String.fromCharCode(65+j))+'</span><span>'+escapeHTML(grammarHanja[opt]?grammarText(opt):opt)+'</span>',"",j,'aria-pressed="'+selected+'" '+(r?"disabled":""))+
-      ((r||lesson.id!=="hangul")&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(opt)?listen(opt.replace(/[\[\]]/g,"")):"")+'</div>'
+      ((r||!q.audioBeforeAnswer)&&/[가-힣ㄱ-ㅎㅏ-ㅣ]/.test(opt)?listen(opt.replace(/[\[\]]/g,"")):"")+'</div>'
   }).join("")+'</div>'
 }
 function tileChoices(q,r){

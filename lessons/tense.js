@@ -114,7 +114,7 @@ window.HARU_LESSONS.push({
       items: [
         {"ask": "Yesterday you watched a movie. Complete 어제 영화를 __", "options": ["봐요", "봤어요", "볼까요"], "answer": 1, "why": "보 + 았어요 contracts to 봤어요."},
         {"ask": "Mark reading explicitly as in progress.", "options": ["읽었어요", "읽을 거예요", "읽고 있어요"], "answer": 2, "why": "고 있어요 focuses on the ongoing action."},
-        {"ask": "Choose the correctly spaced plan.", "options": ["먹을거예요", "먹을 거예요", "먹 을거예요"], "answer": 1, "why": "을 stays on 먹. 거예요 starts a new written word."}
+        {"audioBeforeAnswer": "none", "ask": "Choose the correctly spaced plan.", "options": ["먹을거예요", "먹을 거예요", "먹 을거예요"], "answer": 1, "why": "을 stays on 먹. 거예요 starts a new written word."}
       ]
     },
     {

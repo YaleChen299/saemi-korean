@@ -102,7 +102,7 @@ window.HARU_LESSONS.push({
       name: "Form",
       items: [
         {"ask": "Change 배우다 to “I want to learn.”", "options": ["배울 수 있어요.", "배우고 싶어요.", "배우고 있어요."], "answer": 1, "why": "고 싶어요 expresses desire."},
-        {"ask": "Show the correct spacing for “can make.”", "options": ["만들을 수 있어요", "만들수있어요", "만들 수 있어요"], "answer": 2, "why": "Keep ㄹ and leave spaces around 수."},
+        {"audioBeforeAnswer": "none", "ask": "Show the correct spacing for “can make.”", "options": ["만들을 수 있어요", "만들수있어요", "만들 수 있어요"], "answer": 2, "why": "Keep ㄹ and leave spaces around 수."},
         {"ask": "Report a friend’s observable desire.", "options": ["친구가 가고 싶어 해요.", "친구가 가고 있어요.", "친구가 갈 수 없어요."], "answer": 0, "why": "싶어 해요 reports someone else’s wish."}
       ]
     },

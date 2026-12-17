@@ -107,7 +107,7 @@ window.HARU_LESSONS.push({
       items: [
         {"ask": "Order three books. Complete 책 __ 권.", "options": ["셋", "세", "삼"], "answer": 1, "why": "셋 becomes 세 before 권."},
         {"ask": "Count exactly twenty items.", "options": ["스물 개", "스무 개", "이십 명"], "answer": 1, "why": "스물 shortens to 스무 here."},
-        {"ask": "Read 12,000 won.", "options": ["천이백 원", "만 이천 원", "이만 천 원"], "answer": 1, "why": "One unit of 만 and two of 천 make 12,000."}
+        {"audioBeforeAnswer": "none", "ask": "Read 12,000 won.", "options": ["천이백 원", "만 이천 원", "이만 천 원"], "answer": 1, "why": "One unit of 만 and two of 천 make 12,000."}
       ]
     },
     {

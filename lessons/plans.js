@@ -115,7 +115,7 @@ window.HARU_LESSONS.push({
       items: [
         {"ask": "Suggest eating together.", "options": ["같이 먹을까요?", "같이 먹었어요?", "같이 먹어요."], "answer": 0, "why": "을까요 invites a joint decision in question form."},
         {"ask": "Volunteer to buy the tickets in advance.", "options": ["제가 예매할게요.", "제가 예매했어요.", "같이 볼까요?"], "answer": 0, "why": "ㄹ게요 commits the speaker to a task."},
-        {"ask": "Choose the standard written promise.", "options": ["갈께요", "갈게요", "갈까요"], "answer": 1, "why": "Write 게 even though you hear [께]."}
+        {"audioBeforeAnswer": "none", "ask": "Choose the standard written promise.", "options": ["갈께요", "갈게요", "갈까요"], "answer": 1, "why": "Write 게 even though you hear [께]."}
       ]
     },
     {

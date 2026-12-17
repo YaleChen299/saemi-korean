@@ -184,6 +184,7 @@ function checkLesson(lesson,label=lesson.id){
     assert.equal(new Set(lesson.words.map(w=>w[0])).size,lesson.words.length,lesson.id)
   }
   for(const q of questions){
+    assert.ok(q.audioBeforeAnswer===undefined||["none","prompt"].includes(q.audioBeforeAnswer),"Unknown quiz audio policy: "+q.ask)
     assert.ok(q.ask&&q.why)
     if(q.tiles){
       assert.ok(q.order.length && q.order.every(i=>q.tiles[i]))

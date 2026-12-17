@@ -126,7 +126,7 @@ window.HARU_LESSONS.push({
           answer: 1,
           why: "Preserve 세 시 and update the place."
         },
-        {"ask": "Which spelling fits “Let’s go together”?", "options": ["같이 가요.", "가치 가요.", "같이 봐요."], "answer": 0, "why": "같이 means together. 가치 means value."},
+        {"audioBeforeAnswer": "none", "ask": "Which spelling fits “Let’s go together”?", "options": ["같이 가요.", "가치 가요.", "같이 봐요."], "answer": 0, "why": "같이 means together. 가치 means value."},
         {
           ask: "In the opening conversation, what does this turn mean?",
           options: ["What time are we meeting today?", "Sounds good. See you later.", "Let’s meet at three. The café is closed."],

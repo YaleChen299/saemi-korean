@@ -190,17 +190,17 @@ window.HARU_LESSONS.push({
     {
       name: "Form",
       items: [
-        {"ask": "Choose the sound of 꽃 with the subject marker 이.", "options": ["[꼰닙]", "[꼳]", "[꼬치]"], "answer": 2, "why": "연음 (§13) moves the original ㅊ to the next syllable. Its position changes without substitution."},
-        {"ask": "What makes the first final consonant in 국물 sound like ㅇ?", "options": ["The following ㅁ", "The vowel ㅜ", "The final ㄹ"], "answer": 0, "why": "Before ㅁ, final ㄱ becomes ㅇ. This is 비음화 (§18), a type of 교체."},
-        {"ask": "Choose the reading of 읽는.", "options": ["[일근]", "[잉는]", "[일글]"], "answer": 1, "why": "First 자음군 단순화 removes ㄹ (탈락, §11). Then 비음화 changes the remaining ㄱ to ㅇ before ㄴ (교체, §18)."}
+        {"audioBeforeAnswer": "none", "ask": "Choose the sound of 꽃 with the subject marker 이.", "options": ["[꼰닙]", "[꼳]", "[꼬치]"], "answer": 2, "why": "연음 (§13) moves the original ㅊ to the next syllable. Its position changes without substitution."},
+        {"audioBeforeAnswer": "none", "ask": "What makes the first final consonant in 국물 sound like ㅇ?", "options": ["The following ㅁ", "The vowel ㅜ", "The final ㄹ"], "answer": 0, "why": "Before ㅁ, final ㄱ becomes ㅇ. This is 비음화 (§18), a type of 교체."},
+        {"audioBeforeAnswer": "none", "ask": "Choose the reading of 읽는.", "options": ["[일근]", "[잉는]", "[일글]"], "answer": 1, "why": "First 자음군 단순화 removes ㄹ (탈락, §11). Then 비음화 changes the remaining ㄱ to ㅇ before ㄴ (교체, §18)."}
       ]
     },
     {
       name: "Context",
       items: [
-        {"ask": "Which example involves palatalization of ㅌ?", "options": ["같이", "꽃이", "국물"], "answer": 0, "why": "구개음화 (§17) is 교체. In 같이, ㅌ meets the suffix 이 and yields ㅊ. 꽃이 already contains ㅊ."},
+        {"audioBeforeAnswer": "none", "ask": "Which example involves palatalization of ㅌ?", "options": ["같이", "꽃이", "국물"], "answer": 0, "why": "구개음화 (§17) is 교체. In 같이, ㅌ meets the suffix 이 and yields ㅊ. 꽃이 already contains ㅊ."},
         {
-          ask: "A classmate wrote 갈께요 after hearing a promise. Choose the spelling.",
+          "audioBeforeAnswer": "none", ask: "A classmate wrote 갈께요 after hearing a promise. Choose the spelling.",
           options: ["갈께요", "갈까요", "갈게요"],
           answer: 2,
           why: "Write 갈게요. The ending begins with ㄹ, and ㄱ becomes ㄲ in [갈께요]. This is 된소리되기 (교체, §27)."
@@ -231,10 +231,10 @@ window.HARU_LESSONS.push({
     {
       name: "Review & transfer",
       items: [
-        {"ask": "Which rule gives 연락 its two adjacent ㄹ sounds?", "options": ["비음화", "구개음화", "유음화"], "answer": 2, "why": "The ㄴ next to ㄹ becomes ㄹ, so 연락 sounds like [열락]. This is liquid assimilation (교체, §20). Compare 국물 [궁물], where the new sound is nasal."},
-        {"ask": "Which pair shows what happens to ㅎ in 좋다 and 좋아요, in that order?", "options": ["[조타] and [조아요]", "[조다] and [조하요]", "[조타] and [조하요]"], "answer": 0, "why": "Both readings follow §12. In 좋다, ㅎ and ㄷ combine into ㅌ (축약). In 좋아요, the ㅎ drops before a vowel (탈락)."},
+        {"audioBeforeAnswer": "none", "ask": "Which rule gives 연락 its two adjacent ㄹ sounds?", "options": ["비음화", "구개음화", "유음화"], "answer": 2, "why": "The ㄴ next to ㄹ becomes ㄹ, so 연락 sounds like [열락]. This is liquid assimilation (교체, §20). Compare 국물 [궁물], where the new sound is nasal."},
+        {"audioBeforeAnswer": "none", "ask": "Which pair shows what happens to ㅎ in 좋다 and 좋아요, in that order?", "options": ["[조타] and [조아요]", "[조다] and [조하요]", "[조타] and [조하요]"], "answer": 0, "why": "Both readings follow §12. In 좋다, ㅎ and ㄷ combine into ㅌ (축약). In 좋아요, the ㅎ drops before a vowel (탈락)."},
         {
-          ask: "Which reading fits this sentence when spoken in one breath?",
+          "audioBeforeAnswer": "none", ask: "Which reading fits this sentence when spoken in one breath?",
           options: ["[바 머거요]", "[밤 머거요]", "[밤 멍어요]"],
           answer: 1,
           why: "The ㅂ of 밥 becomes ㅁ before the ㅁ of 먹 (§18). The ㄱ in 먹 then links to the vowel ending (§13). Keep 밥 먹어요 in writing.",

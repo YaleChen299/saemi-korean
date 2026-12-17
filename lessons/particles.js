@@ -220,7 +220,7 @@ window.HARU_LESSONS.push({
     ]},
     {name:"Grammar in context",items:[
       {ask:"Why does time take 이 here?",line:"저는 시간이 없어요.",options:["It is a direct object.","Time is what is absent.","All time words take 이."],answer:1,why:"없다 describes absence. 시간이 is the subject. The topic 저는 tells us who lacks time."},
-      {ask:"Which spelling in sound brackets represents the usual pronunciation?",line:"꽃이",options:["[꼬치]","[꼬시]","[꼰니]"],answer:0,why:"The final ㅊ links to the vowel in 이. The spelling stays 꽃이."},
+      {"audioBeforeAnswer": "none", ask:"Which spelling in sound brackets represents the usual pronunciation?",line:"꽃이",options:["[꼬치]","[꼬시]","[꼰니]"],answer:0,why:"The final ㅊ links to the vowel in 이. The spelling stays 꽃이."},
       {ask:"What does 이걸 stand for in this request?",line:"이걸 주세요.",options:["이것은","이것이","이것을"],answer:2,why:"The thing you are asking for is the direct object. 이것을 contracts to 이걸."},
       {ask:"Why does this café question sound natural?",line:"커피 마셔요?",options:["Coffee is the subject.","마시다 never takes an object.","Context lets the speaker leave out the object marker."],answer:2,why:"커피 is still the object. Casual conversation often leaves out a predictable 를."}
     ]}

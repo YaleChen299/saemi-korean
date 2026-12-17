@@ -152,7 +152,7 @@ window.HARU_LESSONS.push({
       name: "Context",
       items: [
         {"ask": "You walk in the park. Use 걷다.", "options": ["걸어요", "걷어요", "걸아요"], "answer": 0, "why": "ㄷ alternates here before 어요."},
-        {"ask": "Which polite form keeps a written ㅎ that disappears in speech?", "options": ["그래요", "파래요", "좋아요"], "answer": 2, "why": "좋다 keeps its spelling. Pronounce 좋아요 as [조아요]."},
+        {"audioBeforeAnswer": "none", "ask": "Which polite form keeps a written ㅎ that disappears in speech?", "options": ["그래요", "파래요", "좋아요"], "answer": 2, "why": "좋다 keeps its spelling. Pronounce 좋아요 as [조아요]."},
         {
           ask: "In the opening conversation, what does this turn mean?",
           options: ["Do you walk in the park every day?", "Yes, I listen to music too.", "Yes, a little."],
