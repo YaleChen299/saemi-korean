@@ -24,20 +24,37 @@ function lessonTranslation(source) {
 
 // Rendered labels may combine icons, counters and text. Only visit display text and accessibility attributes.
 function translateView(root) {
-  if(explanationLanguage==="en" || !root)return
+  if(!root)return
+  const localize=explanationLanguage!=="en"
+  const letters=[]
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT)
   let node=root
   do{
     if(node.nodeType===Node.TEXT_NODE){
-      if(node.parentElement?.closest('[lang="ko"], [translate="no"], #voice option[value]:not([value=""])'))continue
-      const value=lessonTranslation(node.data)
-      if(value!==node.data)node.data=value
-    }else{
+      if(localize && !node.parentElement?.closest('[lang="ko"], [translate="no"], #voice option[value]:not([value=""])')){
+        const value=lessonTranslation(node.data)
+        if(value!==node.data)node.data=value
+      }
+      if(/[ㄱ-ㅎㅏ-ㅣ]/u.test(node.data) && !node.parentElement.closest(".jamo-chip, select, textarea, svg, [contenteditable]"))letters.push(node)
+    }else if(localize){
       for(const key of ["aria-label","placeholder","alt","title"]){
         if(node.hasAttribute(key))node.setAttribute(key,lessonTranslation(node.getAttribute(key)))
       }
     }
   }while(node=walker.nextNode())
+  for(const text of letters){
+    // Preserve syllables, attached endings and runs of letters shown as a single form.
+    const parts=text.data.split(/([가-힣ㄱ-ㅎㅏ-ㅣ]+)/u)
+    if(!parts.some(part=>/^[ㄱ-ㅎㅏ-ㅣ]$/.test(part)))continue
+    text.replaceWith(...parts.map(part=>{
+      if(!/^[ㄱ-ㅎㅏ-ㅣ]$/.test(part))return part
+      const chip=document.createElement("span")
+      chip.className="jamo-chip"
+      chip.lang="ko"
+      chip.textContent=part
+      return chip
+    }))
+  }
 }
 
 function renderSiteLanguage(){
