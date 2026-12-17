@@ -38,7 +38,7 @@ window.HARU_LESSONS.push({
       label: "Pattern",
       title: "Find the missing detail",
       blocks: [
-        {"type": "patternPeek", "label": "Confirm the revised plan", "formula": "그럼 ___에서 만나요 / ___ 명이에요", "note": "Repeat the meeting time, the meeting place and the number of people. A partner should be able to use your reply to place the order."},
+        {"type": "patternPeek", "label": "Confirm the revised plan", "formula": "그럼 ___ 시에 ___ 앞에서 만나요. ___ 명이에요.", "note": "Repeat the meeting time, the meeting place and the number of people. A partner should be able to use your reply to place the order."},
         {
           type: "text",
           text: "Ask 누가 for the person doing the action. Ask 누구하고 for a companion. 하고 joins either noun shape. Use 이랑 after a consonant and 랑 after a vowel. Check the time and number of people separately."
