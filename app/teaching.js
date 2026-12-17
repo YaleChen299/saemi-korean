@@ -29,9 +29,17 @@ function dialogueSpeakerName(role){
   if(role==="B")return "민준 (B)"
   return lessonTranslation(role)
 }
+// Cells in the four-column portrait sheet, shared by both explanation languages.
+const speakerPortraits=new Map([
+  ["유나",0],["A",0],["민준",1],["B",1],["Customer",2],["Barista",3],
+  ["Lost-property clerk",4],["Bag owner",5],["Visitor",6],["Gallery attendant",7]
+])
 function dialogueSpeakerLabel(role){
   const punctuation=explanationLanguage==="zh-Hans"?"：":":"
-  return '<strong class="dialogue-speaker">'+icon("person",16)+'<span>'+escapeHTML(dialogueSpeakerName(role))+punctuation+'</span></strong>'
+  const cell=speakerPortraits.get(role)
+  const portrait=cell===undefined?icon("person",16):
+    '<span aria-hidden="true" class="speaker-portrait" style="background-position:'+((cell%4)*100/3)+'% '+(cell<4?0:100)+'%"></span>'
+  return '<strong class="dialogue-speaker">'+portrait+'<span>'+escapeHTML(dialogueSpeakerName(role))+punctuation+'</span></strong>'
 }
 function conversationControls(block,index){
   const playback=block.rows.length>1
