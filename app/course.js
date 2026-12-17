@@ -30,7 +30,7 @@ function courseBlock(b,i,v){
       '<div class="sound-path"><b lang="ko">'+escapeHTML(boundary)+'</b>'+
       '<ol>'+steps.map(([key,change])=>'<li>'+ruleLabel(key)+' <span>'+escapeHTML(change)+'</span></li>').join("")+'</ol>'+
       soundSample(example)+'</div>').join("")
-    case "ear":return b.rows.map(([k,en],j)=>'<div class="hear">'+btn("listenOnly",icon("sound",18)+" "+(j+1),"primary compact","",'data-clip="'+attr(k)+'" aria-label="Listen to clip '+(j+1)+'"')+
+    case "ear":return b.rows.map(([k,en],j)=>'<div class="hear">'+btn("listenOnly",icon("sound",18)+" "+(j+1),"primary compact","",'data-clip="'+attr(k)+'" aria-label="'+attr(lessonTranslation("Listen to clip {number}").replace("{number}",j+1))+'"')+
       show("Show transcript",'<p>'+word(k)+' · '+escapeHTML(lessonTranslation(en))+'</p>'+guideLine(k,true))+'</div>').join("")
     case "task":return '<h3>'+(Number(lesson.number)%6===0?"Checkpoint "+(Number(lesson.number)/6):"Your turn")+'</h3><p>'+prose(b.prompt)+'</p>'+
       show("Compare with a possible answer",b.answer.match(/[^.!?]+[.!?]?/g).map(k=>'<div class="sample"><div>'+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+'<p>'+escapeHTML(b.meaning)+'</p>')+
@@ -99,7 +99,7 @@ function practice(b,i,s={}){
       const marks=[x,y,z].map((v,j)=>v===Number(s.change===j+1))
       const total=marks.filter(Boolean).length
       return line(changes[s.change])+choices("Time","x",things[0])+choices("Venue","y",things[1])+choices("Group","z",things[2])+
-        reveal(heading(total+" / 3 details correct")+text(["Time","Venue","Group"].filter((_,j)=>!marks[j]).map(t=>"Check "+t.toLowerCase()+" again.").join(" "))+
+        reveal(heading(lessonTranslation("{count} / 3 details correct").replace("{count}",total))+text(["Check time again.","Check venue again.","Check group again."].filter((_,j)=>!marks[j]).map(lessonTranslation).join(" "))+
           (total===3?line(things[0][x]+"에 "+things[1][y]+"에서 만나요.")+line("커피 "+amount(z+1,"잔")+" 주세요."):""),"Confirm plan")+
         action("reset",1,"Start again","text-btn")
     }

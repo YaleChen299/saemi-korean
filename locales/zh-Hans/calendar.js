@@ -1,5 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
-  "afternoon": "午 间",
+  "afternoon": "下午",
   "class": "课",
   "Dates, clocks": "日期、时钟",
   "& appointments": "任命",
@@ -26,9 +26,9 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "October": "十月",
   "what time": "几点",
   "finishes": "结束",
-  "Propose a weekday meeting, give the start and end times and tell your partner how long to reserve.": "和同伴约在工作日见面，说清楚几点开始、几点结束，以及需要留出多长时间。",
+  "Propose a weekday meeting, give the start and end times and tell your partner how long to reserve.": "选一个工作日约同伴见面。告诉对方几点开始、几点结束，一共要留出多长时间。",
   "Let’s meet at 2:30 p.m. on Friday. We’ll finish at four. It’s an hour and a half.": "我们周五下午两点半见，到四点结束，一共一个半小时。",
-  "Did you specify a weekday, part of day, two clock times and the interval?": "您是否指定了工作日，一天的一部分，两个钟点和间隔？",
+  "Did you specify a weekday, part of day, two clock times and the interval?": "对方听得出是星期几、上午还是下午、几点开始、几点结束，以及一共多长时间吗？",
   "a.m.": "上午",
   "p.m.": "下午",
   "minute": "分钟",
