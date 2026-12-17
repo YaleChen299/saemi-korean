@@ -33,8 +33,8 @@ const aboutCopy={
 }
 function aboutPage(){
   const copy=aboutCopy[explanationLanguage]||aboutCopy.en
-  return '<article class="panel course-about"><img class="saemi-light" src="assets/saemi-light.webp" width="800" height="533" alt="'+attr(copy.logo)+'"><img class="saemi-dark" src="assets/saemi-dark.webp" width="800" height="533" alt="'+attr(copy.logo)+'">'+
-    '<h1>'+copy.title+'</h1><p>'+copy.intro+'</p>'+
+  return '<article class="panel course-about"><h1>'+copy.title+'</h1><p>'+copy.intro+'</p>'+
+    '<img class="saemi-light" src="assets/saemi-light.webp" width="800" height="533" alt="'+attr(copy.logo)+'"><img class="saemi-dark" src="assets/saemi-dark.webp" width="800" height="533" alt="'+attr(copy.logo)+'">'+
     '<h2>'+copy.family+'</h2><p>'+copy.familyText+'</p><div class="actions">'+
     btn("family",copy.familyLink,"secondary","學")+btn("family",copy.nextLink,"secondary","生")+'</div>'+
     '<h2>'+copy.sound+'</h2><p>'+copy.soundText+'</p><div class="actions">'+
