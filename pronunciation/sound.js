@@ -18,18 +18,31 @@ const voices=()=>synth?.getVoices().filter(v=>/^ko([-_]|$)/i.test(v.lang))||[]
 synth?.getVoices()
 let activeAudio=null, audioToken=0, playingButton, speechTimer
 let pendingVoiceRetry=null
+function setDialoguePlaying(button,playing){
+  button.setAttribute("aria-pressed",String(playing))
+  button.innerHTML=icon(playing?"close":"play",16)+escapeHTML(lessonTranslation(playing?"Stop dialogue":"Play all"))
+}
+function playExchange(rows,button){
+  if(playingButton===button){stopSound();return}
+  function turn(i){
+    if(i===rows.length||!button.isConnected)return
+    playKorean(rows[i][1],button,()=>turn(i+1))
+  }
+  turn(0)
+}
 function stopSound(){
   if(pendingVoiceRetry)synth?.removeEventListener?.("voiceschanged",pendingVoiceRetry)
   pendingVoiceRetry=null
   ++audioToken
   clearTimeout(speechTimer)
+  if(playingButton?.dataset.action==="playExchange")setDialoguePlaying(playingButton,false)
   playingButton?.classList.remove("playing")
   playingButton=null
   if(activeAudio instanceof Audio){activeAudio.pause();activeAudio.removeAttribute("src")}
   else if(activeAudio)synth?.cancel()
   activeAudio=null
 }
-function playKorean(text,button){
+function playKorean(text,button,onEnded){
   const same=playingButton===button
   stopSound()
   if(same){$("#status").classList.remove("show");return}
@@ -42,11 +55,13 @@ function playKorean(text,button){
   const token=audioToken
   playingButton=button
   button.classList.add("playing")
+  if(onEnded)setDialoguePlaying(button,true)
   function done(){
     if(token!==audioToken)return
     clearTimeout(speechTimer)
     button.classList.remove("playing")
     playingButton=activeAudio=null
+    if(onEnded){setDialoguePlaying(button,false);onEnded()}
   }
   function unavailable(){
     if(token!==audioToken)return

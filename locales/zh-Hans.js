@@ -30,6 +30,8 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "Play all":"播放整段对话",
+    "Stop dialogue":"停止播放",
     "읽 + 어요 (vowel: ㅣ /i/)":"읽 + 어요（词干元音：ㅣ /i/）",
     "마시 + 어요 (vowel: ㅣ /i/)":"마시 + 어요（词干元音：ㅣ /i/）",
     "쓰 + 어요 (vowel: ㅡ)":"쓰 + 어요（词干元音：ㅡ）",

@@ -354,6 +354,7 @@ function handleAction(el){
     case "importProgress":importProgress();break
     case "library":courseIndex();break
     case "exercise":exerciseAction(value);break
+    case "playExchange":playExchange(getBlock(n).rows,el);break
     case "listenOnly":$("#status").classList.remove("show");playKorean(el.dataset.clip,el);break
     case "guides":
       settings.guides=!settings.guides;persist("audio",settings);renderSound()

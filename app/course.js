@@ -32,7 +32,7 @@ function courseIndex(){
 function courseBlock(b,i,v){
   const show=(label,inside)=>'<details><summary>'+escapeHTML(label)+icon("down",16)+'</summary>'+inside+'</details>'
   switch(b.type){
-    case "exchange":return sceneStrip()+b.rows.map(([who,k,en],rowIndex)=>
+    case "exchange":return sceneStrip()+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"'):"")+b.rows.map(([who,k,en],rowIndex)=>
       '<div class="dialogue"><b>'+who+'</b><div><div class="korean">'+prose(k)+'</div>'+show("Meaning",'<p class="annotated-sentence" lang="ko">'+dialogueMeaning(k,i,rowIndex)+'</p><p>'+escapeHTML(lessonTranslation(en))+'</p>')+guide(k)+'</div>'+listen(k)+'</div>').join("")
     case "breakdown":return '<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
       '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'+sentence(b.line)+guide(b.line)
