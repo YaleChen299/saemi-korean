@@ -85,19 +85,21 @@ window.HARU_LESSONS.push({
             {"clip": "두 시 반에 역 앞에서 만나요. 표는 제가 예매할게요.", "ask": "What does the listener need to do?", "options": ["Book the tickets and meet inside the gallery.", "Meet at the station at three.", "Meet outside the station at two thirty; the speaker will book."], "answer": 2, "why": "두 시 반에 역 앞에서 gives the meeting time and place. 제가 예매할게요 assigns the tickets to the speaker."}
           ]
         },
-        {"type": "frame", "line": "그럼 ___에 갈까요? 제가 ___할게요. 모두 ___ 원이에요.", "prompt": "Act out six turns: a setback, an alternative, a comparison, a promise, an order and a total. Give the professor one formal update."},
+        {"type": "frame", "line": "그럼 ___에 갈까요? 제가 ___할게요. 모두 ___ 원이에요.", "prompt": "Use 갈까요 to suggest a show and 할게요 to offer to book. For the separate update to the professor, try 저희는 ___에 갑니다."},
         {
           type: "task",
-          followUp: "One friend now wants water instead of coffee. Confirm the new order in Korean and tell the server how many cups of each drink you need.",
-          prompt: "Speak first as the organiser: agree on a meeting time and place, explain that the first show sold out, suggest the replacement and order drinks for two. Then tell a friend about the day in five sentences: where you went, a contrast, a past experience, what you did together and a plan for next time.",
-          answer: "두 시 반에 역 앞에서 만나요. 표가 매진돼서 세 시에 그림 전시회에 갈까요? 커피 두 잔 주세요. 어제 도서관 옆에 있는 전시회에 갔어요. 사진을 보고 싶었지만 그림도 좋았어요. 이런 전시회에 가 본 적이 없었어요. 친구하고 카페에서 커피를 마셨어요. 다음에는 사진 전시회에 갈 거예요.",
-          meaning: "Meet at the station at 2:30. The tickets sold out, so shall we see the paintings at three? Two coffees, please. Yesterday I went to the exhibition beside the library. I wanted photographs but enjoyed the paintings too. It was my first such show. I had coffee with a friend. Next time I’ll see photographs.",
+          followUpTitle: "Optional recap",
+          followUp: "Tell a friend what happened in your own words. Which exhibition did you see, and what would you like to do next time?",
+          prompt: "Act out six lines. With a friend, explain why the photo show is off, suggest the three o’clock painting show, compare prices and offer to book. At the café, order two coffees. Then tell your friend the total for tickets and drinks (8,000 + 6,000 won). Finally, tell your professor the revised plan in one formal sentence.",
+          speakers: ["A", "B", "A", "B", "A", "B", "A to the professor"],
+          answer: "사진 전시회 표가 매진됐어요. 그럼 세 시에 그림 전시회에 갈까요? 좋아요, 그림 전시회가 더 싸요. 제가 표를 예매할게요. 커피 두 잔 주세요. 표하고 커피까지 모두 만 사천 원이에요. 교수님, 저희는 세 시에 그림 전시회에 갑니다.",
+          meaning: "The photo show has sold out. Shall we see the paintings at three instead? Sounds good, the painting show is cheaper. I’ll book the tickets. Two coffees, please. The tickets and coffee come to 14,000 won. Professor, we’re going to the painting exhibition at three.",
           criteria: [
-            "My times and total match the revised plan.",
-            "My recap has a modifier, contrast, past, experience and plan.",
-            "My register suits each listener.",
-            "I can read the changed time and price clearly.",
-            "I gave a reason and proposed an alternative."
+            "I gave the new start time and the total for two people.",
+            "I said which show was cheaper and offered to book.",
+            "I used a formal ending in my update to the professor.",
+            "I ordered two coffees politely.",
+            "I explained why we changed shows and suggested the painting exhibition."
           ]
         },
         {"type": "bridge", "text": "Return to a word family from your outing and use a different member in a new sentence. Save the words you want to recall tomorrow.", "next": true}

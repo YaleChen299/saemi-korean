@@ -64,7 +64,7 @@ function courseBlock(b,i,v){
       const prompts=["I’ve tried my own answer. Compare","Put the model away and try a new prompt","Compare again"]
       const compare=btn("exercise",prompts[v?.attempt||0],"secondary",[i,"attempt",comparing?2:1].join(":"),'aria-expanded="'+comparing+'"')
       if(comparing)return prompt+compare+sample+criteria
-      if(v?.attempt===2)return '<h3>Change one detail</h3><p>'+prose(b.followUp)+'</p>'+compare
+      if(v?.attempt===2)return '<h3>'+escapeHTML(lessonTranslation(b.followUpTitle || "Change one detail"))+'</h3><p>'+prose(b.followUp)+'</p>'+compare
       return prompt+compare
     }
     case "practice":return practice(b,i,v)
