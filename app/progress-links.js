@@ -189,29 +189,40 @@ async function previewProgress(source){
 }
 function importProgress(){
   if(!pendingProgress||!$("#dialog").open||!$("#dialog [data-action=importProgress]"))return
+  const updates=new Map()
+  for(const [id,incoming] of pendingProgress.lessons){
+    const key=id+"-v"+library.find(l=>l.id===id).version
+    const local=loadLocal(key,{})
+    const best=Math.max(local.best??-1,incoming.best??-1)
+    const merged={...local,...incoming,best:best<0?null:best,quiz:incoming.quiz??local.quiz??null,
+      done:[...new Set([...(local.done||[]),...incoming.done])],marked:[...new Set([...(local.marked||[]),...incoming.marked])],
+      criteria:{...local.criteria,...incoming.criteria}}
+    updates.set(key,JSON.stringify(merged))
+  }
+  // Keep the disk copy atomic. If storage fails, retain the whole import for this visit.
   const backup=new Map()
+  let sessionOnly=false
   try{
-    for(const [id,incoming] of pendingProgress.lessons){
-      const key="haru:"+id+"-v"+library.find(l=>l.id===id).version
-      const previous=localStorage.getItem(key)
-      const local=JSON.parse(previous)||{}
-      const best=Math.max(local.best??-1,incoming.best??-1)
-      const merged={...local,...incoming,best:best<0?null:best,quiz:incoming.quiz??local.quiz??null,
-        done:[...new Set([...(local.done||[]),...incoming.done])],marked:[...new Set([...(local.marked||[]),...incoming.marked])],
-        criteria:{...local.criteria,...incoming.criteria}}
-      localStorage.setItem(key,JSON.stringify(merged))
+    for(const [key,data] of updates){
+      const previous=localStorage.getItem("haru:"+key)
+      localStorage.setItem("haru:"+key,data)
       backup.set(key,previous)
     }
+    for(const key of updates.keys())sessionValues.delete(key)
   }catch{
-    for(const [key,value] of backup){if(value===null)localStorage.removeItem(key);else localStorage.setItem(key,value)}
-    notify("Could not save progress in this browser.");return
+    for(const [key,value] of backup){
+      if(value===null)localStorage.removeItem("haru:"+key)
+      else localStorage.setItem("haru:"+key,value)
+    }
+    for(const [key,data] of updates)sessionValues.set(key,data)
+    sessionOnly=true
   }
   const last=pendingProgress.last
   pendingProgress=null
   $("#dialog").close()
   try{history.replaceState(null,"",location.href.split("#")[0])}catch{}
   start(last)
-  notify("Progress imported.")
+  notify(sessionOnly?"Progress imported for this visit only.":"Progress imported.")
 }
 
 document.addEventListener("change",async event=>{

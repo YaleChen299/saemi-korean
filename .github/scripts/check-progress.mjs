@@ -5,6 +5,14 @@ import vm from 'node:vm'
 import {gzipSync} from 'node:zlib'
 
 export async function checkProgress(library){
+  const blocked={getItem(){throw Error("Storage unavailable")},setItem(){throw Error("Storage unavailable")}}
+  const memory=vm.createContext({localStorage:blocked})
+  vm.runInContext(fs.readFileSync(new URL('../../app/ui.js',import.meta.url),'utf8'),memory)
+  memory.notify=()=>{}
+  memory.persist('one',{marked:['s0']})
+  memory.persist('two',{done:[0]})
+  assert.deepEqual(Array.from(memory.loadLocal('one',{}).marked),['s0'])
+  assert.deepEqual(Array.from(memory.loadLocal('two',{}).done),[0])
   const file=new URL('../../app/progress-links.js',import.meta.url)
   const location={hash:'',href:'https://example.org/korean/'}
   const emptyDialog={open:false,close(){this.open=false}}

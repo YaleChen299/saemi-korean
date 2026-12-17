@@ -60,11 +60,18 @@ function modal(title,html){
   translateView(d)
   if(!d.open)d.showModal()
 }
+const sessionValues=new Map()
 function loadLocal(key,fallback){
+  if(sessionValues.has(key))return JSON.parse(sessionValues.get(key))
   try{return JSON.parse(localStorage.getItem("haru:"+key))??fallback}catch{return fallback}
 }
 function persist(key,value){
-  try{localStorage.setItem("haru:"+key,JSON.stringify(value))}catch{
+  const data=JSON.stringify(value)
+  try{
+    localStorage.setItem("haru:"+key,data)
+    sessionValues.delete(key)
+  }catch{
+    sessionValues.set(key,data)
     if(!persist.warned){notify("This browser only keeps progress for this visit.");persist.warned=true}
   }
 }
