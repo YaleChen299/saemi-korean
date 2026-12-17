@@ -75,6 +75,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 1 and 2. Which form can go straight before 가방? Try it aloud. Then compare clips 3 and 4: which form could you put before 책 to describe a book you read?"},
         {"type": "ear", "rows": [["작아요", "is small"], ["작은", "small, before a noun"], ["읽는", "reading"], ["읽어요", "read"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "작은 가방 말고 큰 흰색 가방을 주세요.", "ask": "Which bag should you hand over?", "options": ["The small white bag.", "The large white bag.", "The large black bag."], "answer": 1, "why": "말고 rules out the small bag. Listen to the two clues before 가방: 큰 and 흰색."},
+            {"clip": "책을 읽는 사람이 제 친구예요.", "ask": "Which person is the speaker’s friend?", "options": ["The person reading a book.", "The person buying a book.", "The person writing a book."], "answer": 0, "why": "책을 읽는 describes 사람. The clue that identifies the friend is the action of reading."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Pick a different object and a different action. Give two clues that would distinguish it from another object of the same color.",
           prompt: "Imagine several similar things on a shelf. Identify yours in Korean without pointing. Give a visible feature in one sentence and use an action before the noun in another, such as “the bag I’m looking for.”",

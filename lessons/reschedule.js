@@ -74,6 +74,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Clips 1 and 2 share 연락. Which is a complete promise to contact someone respectfully? In clips 3 and 4, which ending suits a formal notice saying the venue is unchanged?"},
         {"type": "ear", "rows": [["연락", "contact"], ["연락드릴게요", "I’ll get in touch"], ["같아요", "is the same"], ["같습니다", "is the same · formal"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "모임은 일요일 오후 세 시로 바뀌었어요. 장소는 같아요.", "ask": "What should you change in the calendar?", "options": ["Move the meeting to Sunday at three; keep the room.", "Keep the day and change the room.", "Move the meeting to Saturday at three."], "answer": 0, "why": "일요일 오후 세 시 is the revised appointment. 장소는 같아요 confirms the venue stays the same."},
+            {"clip": "제가 교수님께 연락드릴게요. 친구한테는 알려 주세요.", "ask": "Who will contact the professor?", "options": ["The listener.", "The friend.", "The speaker."], "answer": 2, "why": "제가 … 연락드릴게요 is a promise by the speaker. The request in the next sentence concerns the friend."}
+          ]
+        },
+        {
           type: "task",
           followUp: "This time the day stays the same but the room changes. Tell a classmate, then give the professor the update.",
           prompt: "Role-play a Friday clash. Tell a classmate why you cannot come, propose another day, and agree who will contact the professor. Then address the professor directly in two formal sentences: give the new day and time, and confirm the venue.",

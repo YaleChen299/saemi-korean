@@ -80,6 +80,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "In clips 1–4, identify the verb behind each form: 가다, 오다, 먹다 or 하다. Open the transcripts, then finish one of the forms with a main action to make a sentence."},
         {"type": "ear", "rows": [["가서", "go and …"], ["와서", "come and …"], ["먹어서", "because of eating"], ["해서", "by doing"], ["많아서", "because there is a lot"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "비가 와서 카페에 갔어요. 비싸지만 조용했어요.", "ask": "Why did the speaker go to the café?", "options": ["The prices were low.", "It was raining.", "A friend worked there."], "answer": 1, "why": "비가 와서 gives the reason. 비싸지만 introduces the later contrast between price and quiet."},
+            {"clip": "오늘은 시간이 있으니까 같이 공부해요.", "ask": "What is the speaker proposing?", "options": ["Study together today.", "Explain why yesterday was busy.", "Study alone tomorrow."], "answer": 0, "why": "시간이 있으니까 gives a reason for the invitation. 같이 공부해요 is what the speaker wants to do together."}
+          ]
+        },
+        {
           type: "task",
           followUp: "You now have little time. Change the final suggestion and its reason so they fit the new situation.",
           prompt: "Tell a friend about an outing in three lines. Explain why you went somewhere, contrast two things about the place, then give a reason for a suggestion. Choose your own place and details.",

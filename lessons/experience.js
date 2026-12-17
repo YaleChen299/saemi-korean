@@ -68,6 +68,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2. Which could be a reply meaning “I tried eating it”? Open the transcript and find the part that adds the idea of trying. Use it with another action."},
         {"type": "ear", "rows": [["먹어", "eat"], ["먹어 봤어요", "tried eating"], ["적이", "occasion + subject"], ["확인할게요", "I’ll check"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "한국에서 등산해 본 적은 없어요. 가을에 한번 가 보고 싶어요.", "ask": "What is true of the speaker?", "options": ["They hiked in Korea last autumn.", "They want to try hiking in Korea for the first time.", "They never want to hike."], "answer": 1, "why": "적은 없어요 says there is no past experience. 가 보고 싶어요 expresses a wish to try."},
+            {"clip": "등산하기 전에 날씨를 확인하고 등산한 후에 쉬어요.", "ask": "When does the speaker check the weather?", "options": ["Before the hike.", "While resting afterwards.", "After reaching the top."], "answer": 0, "why": "전에 puts the weather check before hiking. 후에 introduces the rest afterwards."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Give the opposite answer this time. Change your follow-up so it makes sense for this friend.",
           prompt: "Ask a friend whether they have ever done an activity you choose. Play their part too: if they say no, suggest a first try; if they say yes, ask about the last time. Include something to do before or after the activity.",

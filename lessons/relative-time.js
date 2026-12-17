@@ -81,6 +81,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 1–3. After each, add 책 aloud and decide whether the reading is finished, ongoing or still ahead. Open the transcripts to check the final syllable."},
         {"type": "ear", "rows": [["읽은", "completed"], ["읽는", "ongoing"], ["읽을", "intended"], ["읽을 책", "book to read"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "어제 산 책을 내일 읽을 거예요.", "ask": "Which event has already happened?", "options": ["Reading and buying the book.", "Reading the book.", "Buying the book."], "answer": 2, "why": "어제 산 describes the book that was bought yesterday. 내일 읽을 거예요 puts the reading tomorrow."},
+            {"clip": "지금 읽는 책을 어제 추천했어요.", "ask": "When did the speaker recommend the book?", "options": ["Tomorrow.", "Yesterday.", "Right now."], "answer": 1, "why": "지금 goes with 읽는. The time attached to 추천했어요 is 어제."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Imagine recommending today something you will read tomorrow. Say the whole sentence and point out the time of each action.",
           prompt: "Choose a book or film. Describe it three ways: one you finished yesterday, one you are enjoying now, and one you plan to read or watch tomorrow. Then make a full sentence about buying it on one day and reading or watching it on another.",

@@ -65,6 +65,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Clips 2 and 3 are replies to an invitation. Which reply means you can come? Listen to the word after 수, then open the transcripts to check. Compare with the wish in clip 1."},
         {"type": "ear", "rows": [["싶어요", "want to"], ["갈 수 있어요", "can go"], ["갈 수 없어요", "cannot go"], ["수업이", "class + subject"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "수영은 할 수 있어요. 오늘은 수업이 있어서 못 가요.", "ask": "What keeps this person from swimming today?", "options": ["A class conflicts with the outing.", "They cannot swim yet.", "They would rather go climbing."], "answer": 0, "why": "할 수 있어요 says the speaker can swim. 수업이 있어서 gives the reason today is different."},
+            {"clip": "클라이밍을 배우고 싶어요. 수영은 이미 할 수 있어요.", "ask": "Which class would help the speaker learn the skill they want?", "options": ["Swimming.", "Climbing.", "Both are new to the speaker."], "answer": 1, "why": "배우고 싶어요 follows climbing. 이미 means already: swimming is a skill they have."}
+          ]
+        },
+        {
           type: "task",
           followUp: "This time you are free. Accept the invitation and suggest doing something you already know how to do.",
           prompt: "A friend invites you to try a sport today. Name a sport you want to learn, name one you can already do, and explain a specific reason you cannot join today. Make the three lines about yourself.",

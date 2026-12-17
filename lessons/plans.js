@@ -77,6 +77,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "In clips 1 and 2, which speaker invites a decision and which makes a commitment? Open the transcripts and compare 갈까요 with 갈게요. Repeat the contrast using 예매하다."},
         {"type": "ear", "rows": [["갈까요", "shall we go?"], ["갈게요", "I’ll go"], ["예매할게요", "I’ll buy tickets"], ["갈 거예요", "plan to go"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "토요일에 같이 영화 볼까요? 표는 제가 예매할게요.", "ask": "What has the speaker offered to do?", "options": ["Choose the film alone.", "Ask the listener to buy the tickets.", "Book the tickets."], "answer": 2, "why": "볼까요 invites a decision about the outing. 제가 예매할게요 is the speaker’s own commitment."},
+            {"clip": "세 시는 어려워요. 네 시에 만날까요?", "ask": "What reply would accept the suggested time?", "options": ["“See you at four.”", "“See you at three.”", "“Let’s decide on a place.”"], "answer": 0, "why": "Three is difficult for the speaker. The suggestion ends with 네 시에 만날까요?"}
+          ]
+        },
+        {
           type: "task",
           followUp: "Your friend has already bought the tickets. Suggest a meeting place and offer to do something else.",
           prompt: "Play both friends. Invite the other person to an outing, have them propose a time, agree, then volunteer for one job such as booking the tickets. Give each turn in Korean before opening the model.",

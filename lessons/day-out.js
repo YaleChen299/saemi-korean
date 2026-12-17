@@ -74,6 +74,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Listen to clips 3–5 as if you were buying tickets. Pick out the time, the price and the phrase that tells you the tickets are gone. Open the transcripts to check what each number refers to."},
         {"type": "ear", "rows": [["옆에", "next to"], ["입장료", "admission"], ["오후 세 시", "three p.m."], ["사천 원", "four thousand won"], ["매진됐어요", "sold out"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "사진 전시회 표는 매진됐어요. 세 시에 그림 전시회에 갈까요?", "ask": "Which new plan is being proposed?", "options": ["See the paintings at three.", "See the photography show at three.", "See the paintings at two."], "answer": 0, "why": "매진됐어요 rules out the photography show. The proposal names 그림 전시회 and 세 시."},
+            {"clip": "두 시 반에 역 앞에서 만나요. 표는 제가 예매할게요.", "ask": "What does the listener need to do?", "options": ["Book the tickets and meet inside the gallery.", "Meet at the station at three.", "Meet outside the station at two thirty; the speaker will book."], "answer": 2, "why": "두 시 반에 역 앞에서 gives the meeting time and place. 제가 예매할게요 assigns the tickets to the speaker."}
+          ]
+        },
+        {
           type: "task",
           followUp: "One friend now wants water instead of coffee. Confirm the new order in Korean and tell the server how many cups of each drink you need.",
           prompt: "Speak first as the organiser: agree on a meeting time and place, explain that the first show sold out, suggest the replacement and order drinks for two. Then tell a friend about the day in five sentences: where you went, a contrast, a past experience, what you did together and a plan for next time.",

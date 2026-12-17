@@ -77,6 +77,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Which of clips 1 and 2 can you put before 카페 to say “a nearby café”? Say the phrase and check. Listen again to the other clip and use it to end a sentence instead."},
         {"type": "ear", "rows": [["가까워요", "is close"], ["가까운", "nearby"], ["가격은", "as for the price"], ["밖에", "only, with a negative"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "나무 카페가 별 카페보다 조용하지만 별 카페가 더 싸요.", "ask": "Which café should you pick if saving money matters most?", "options": ["Byeol.", "Namu.", "They cost the same."], "answer": 0, "why": "Namu wins on quietness. After 지만, 별 카페가 더 싸요 says Byeol costs less."},
+            {"clip": "봄 카페는 걸어서 이 분이에요. 나무 카페는 팔 분 걸려요.", "ask": "Which café has the shorter walk?", "options": ["Namu, by two minutes.", "Namu, by six minutes.", "Bom, by six minutes."], "answer": 2, "why": "Bom takes two minutes and Namu takes eight. Listen for 분, the unit of time."}
+          ]
+        },
+        {
           type: "task",
           followUp: "A friend has only a few minutes to walk. Recommend a café based on distance and compare it with a second café.",
           prompt: "Use the café table to make two recommendations in Korean. Pick one place for a friend who wants quiet and one for someone on a budget. Name the alternative in each comparison and put 보다 after it.",

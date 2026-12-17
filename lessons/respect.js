@@ -72,6 +72,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 1 and 2. Which form of “go” shows respect for the person going? Open both transcripts and find 시. Listen again for how the written ㅂ sounds before ㄴ."},
         {"type": "ear", "rows": [["갑니다", "I go · formal"], ["가십니다", "goes · respectful and formal"], ["먹습니다", "eat · formal"], ["삽니다", "live · formal"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "교수님은 연구실에 계세요. 저는 도서관에 있어요.", "ask": "Where should you look for the professor?", "options": ["The library.", "The professor’s office.", "The classroom."], "answer": 1, "why": "The first sentence locates the professor in 연구실. The person in the library is the speaker."},
+            {"clip": "제가 선생님께 책을 드렸어요.", "ask": "Who received the book?", "options": ["The speaker.", "A classmate.", "The teacher."], "answer": 2, "why": "제가 identifies the giver; 선생님께 identifies the recipient. 드렸어요 shows respect for the recipient."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Imagine you and the professor are leaving. Tell a friend who is going, then announce both departures formally.",
           prompt: "Tell a classmate two pieces of news in Korean: you arrived, and your teacher arrived. Now announce the same two arrivals formally. Say all four lines before comparing. Which ending changed for the audience? Which part shows respect for the teacher?",

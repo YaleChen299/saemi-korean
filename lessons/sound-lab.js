@@ -148,6 +148,13 @@ window.HARU_LESSONS.push({
           ]
         },
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "꽃잎이 떨어졌어요.", "ask": "What fell?", "options": ["A leaf from a tree.", "A whole flower.", "A petal."], "answer": 2, "why": "Listen for [꼰니피]. The extra nasal helps distinguish 꽃잎이 (a petal) from 꽃이 [꼬치] (a flower)."},
+            {"clip": "국물이 뜨거워요.", "ask": "What is the speaker warning you about?", "options": ["The soup is cold.", "The broth is hot.", "The rice is hot."], "answer": 1, "why": "[궁물] is 국물, the liquid part of soup. 뜨거워요 tells you it is hot."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Use 꽃잎이 in a new sentence about a flower. Say the whole sentence, then explain which sound links to 이.",
           prompt: "Choose a phrase from a different lesson and use it in a Korean sentence of your own. Say it aloud, then write the target phrase, mark where its parts meet, and give its reading and rule group. Compare your method with the model and explain why 꽃이 and 꽃잎 sound different.",

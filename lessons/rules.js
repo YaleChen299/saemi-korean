@@ -83,6 +83,13 @@ window.HARU_LESSONS.push({
         {"type": "text", "text": "Compare clips 2 and 3. Which lets you skip an action and which forbids it? Check whether 안 comes before the action or after 하면, then repeat both without looking."},
         {"type": "ear", "rows": [["해도 돼요", "you may"], ["안 해도 돼요", "you don’t have to"], ["하면 안 돼요", "you mustn’t"], ["맡기다", "check a bag"]]},
         {
+          type: "listeningQuiz",
+          questions: [
+            {"clip": "사진은 찍어도 돼요. 플래시는 쓰면 안 돼요.", "ask": "Which action follows both rules?", "options": ["Take a photo with flash.", "Use flash if you ask first.", "Take a photo with the flash off."], "answer": 2, "why": "찍어도 돼요 allows photos; 쓰면 안 돼요 forbids flash."},
+            {"clip": "가방은 안 맡겨도 돼요. 표는 보여 줘야 해요.", "ask": "Which thing is required at the entrance?", "options": ["Leave your bag.", "Show your ticket.", "Both actions."], "answer": 1, "why": "안 맡겨도 돼요 makes bag check optional. 보여 줘야 해요 makes showing the ticket compulsory."}
+          ]
+        },
+        {
           type: "task",
           followUp: "Your gallery now requires bag check but allows photos. Explain both rules to a visitor who remembers the old policy.",
           prompt: "Be the guide at your own gallery. In Korean, tell a visitor one thing they may do, one they must not do and one they must do. They ask if they have to leave their bag: tell them it is optional.",
