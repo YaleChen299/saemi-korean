@@ -30,6 +30,7 @@ lessonLocales["zh-Hans"] = {
     "day-out": ["首尔", "一日游"]
   },
   "shared": {
+    "No Korean TTS voice is available yet. Open Help for setup instructions.":"暂未检测到韩语语音。点“帮助”查看设置方法。",
     "Review this lesson":"复习本课单词",
     "Review saved words":"复习收藏的单词",
     "Word review":"单词复习",

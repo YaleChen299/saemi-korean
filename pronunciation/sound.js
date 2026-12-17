@@ -74,12 +74,13 @@ function playKorean(text,button,onEnded){
     }
     notify(transcript+'Korean audio unavailable. '+btn("help","Set up a voice","text-btn"),8000)
   }
+  const attempted=new Set()
   let waitedForVoices=false
   function speak(){
     if(token!==audioToken)return
     if(!synth||!window.SpeechSynthesisUtterance)return unavailable()
     try{
-      const list=voices()
+      const list=voices().filter(voice=>!attempted.has(voice.voiceURI))
       const v=list.find(v=>settings.voice&&v.voiceURI===settings.voice)
         ||list.find(v=>/google/i.test(v.name)||/google/i.test(v.voiceURI))
         ||list.find(v=>v.localService)||list[0]
@@ -99,14 +100,27 @@ function playKorean(text,button,onEnded){
       }
       const msg=new SpeechSynthesisUtterance(owner.speech?.[text]||letterSpeech[text]||text)
       msg.lang="ko-KR"
-      if(v)msg.voice=v
+      msg.voice=v
+      attempted.add(v.voiceURI)
       msg.rate=settings.rate
-      msg.onend=done
-      msg.onerror=unavailable
+      const current=()=>token===audioToken&&activeAudio===msg
+      function tryNext(){
+        if(!current())return
+        clearTimeout(speechTimer)
+        activeAudio=null
+        synth.cancel()
+        speak()
+      }
+      msg.onend=()=>{if(current())done()}
+      msg.onerror=tryNext
       activeAudio=msg
-      speechTimer=setTimeout(unavailable,5500)
-      msg.onstart=()=>{if(token===audioToken){clearTimeout(speechTimer);speechTimer=setTimeout(done,30000)}}
-      synth.speak(msg)
+      speechTimer=setTimeout(tryNext,5500)
+      msg.onstart=()=>{
+        if(!current())return
+        clearTimeout(speechTimer)
+        speechTimer=setTimeout(unavailable,Math.max(30000,text.length*1100/settings.rate))
+      }
+      try{synth.speak(msg)}catch{tryNext()}
     }catch{unavailable()}
   }
   const src=owner.audio?.[text]
@@ -120,7 +134,7 @@ function renderSound(){
   $("#audio").innerHTML=icon("headphones",21)+'<span>Audio</span>'+(settings.rate===1?'':'<b>'+settings.rate+'×</b>')+icon('down',16)
   const voiceList=voices()
   $("#soundPanel").innerHTML='<strong>Playback speed</strong><div class="rate">'+rates.map(r=>btn("rate",r+"×",settings.rate===r?"on":"",r,"aria-pressed="+(settings.rate===r))).join("")+'</div>'+
-    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">Uses a Korean voice from your device.</p>')+
+    (voiceList.length?'<label for="voice">Korean voice</label><div class="select"><select id="voice"><option value="">Automatic (prefer Google)</option>'+voiceList.map(v=>'<option value="'+attr(v.voiceURI)+'" '+(settings.voice===v.voiceURI?'selected':'')+'>'+escapeHTML(v.name)+'</option>').join("")+'</select>'+icon("down",16)+'</div>':'<p class="small">No Korean TTS voice is available yet. Open Help for setup instructions.</p>')+
     btn("guides",icon(settings.guides?"check":"book",17)+(settings.guides?"Hide sound guides":"Show sound guides"),"text-btn","","aria-pressed="+!!settings.guides)+
     '<div class="spread">'+speakBtn(lesson.korean,icon("sound",18)+"Test audio","text-btn")+btn("help","Help","text-btn")+'</div>'
   translateView($("#audio"))
