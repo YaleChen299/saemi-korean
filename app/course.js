@@ -32,9 +32,18 @@ function courseBlock(b,i,v){
       soundSample(example)+'</div>').join("")
     case "ear":return b.rows.map(([k,en],j)=>'<div class="hear">'+btn("listenOnly",icon("sound",18)+" "+(j+1),"primary compact","",'data-clip="'+attr(k)+'" aria-label="'+attr(lessonTranslation("Listen to clip {number}").replace("{number}",j+1))+'"')+
       show("Show transcript",'<p>'+word(k)+' · '+escapeHTML(lessonTranslation(en))+'</p>'+guideLine(k,true))+'</div>').join("")
-    case "task":return '<h3>'+(Number(lesson.number)%6===0?"Checkpoint "+(Number(lesson.number)/6):"Your turn")+'</h3><p>'+prose(b.prompt)+'</p>'+
-      show("Compare with a possible answer",b.answer.match(/[^.!?]+[.!?]?/g).map(k=>'<div class="sample"><div>'+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+'<p>'+escapeHTML(b.meaning)+'</p>')+
-      '<h3>Self-check</h3>'+b.criteria.map((t,j)=>'<label class="criterion"><input type="checkbox" data-criterion="'+j+'" '+(state.criteria?.[j]?'checked':'')+'>'+escapeHTML(t)+'</label>').join("")
+    case "task":{
+      const prompt='<h3>'+(Number(lesson.number)%6===0?"Checkpoint "+(Number(lesson.number)/6):"Your turn")+'</h3><p>'+prose(b.prompt)+'</p>'
+      const sample=b.answer.match(/[^.!?]+[.!?]?/g).map((k,j)=>'<div class="sample"><div>'+(b.speakers?'<strong>'+escapeHTML(lessonTranslation(b.speakers[j]))+'</strong> ':"")+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+'<p>'+escapeHTML(b.meaning)+'</p>'
+      const criteria='<h3>Self-check</h3>'+b.criteria.map((t,j)=>'<label class="criterion"><input type="checkbox" data-criterion="'+j+'" '+(state.criteria?.[j]?'checked':'')+'>'+escapeHTML(t)+'</label>').join("")
+      if(!b.followUp)return prompt+show("Compare with a possible answer",sample)+criteria
+      const comparing=v?.attempt===1
+      const prompts=["I’ve tried my own answer. Compare","Put the model away and try a new prompt","Compare again"]
+      const compare=btn("exercise",prompts[v?.attempt||0],"secondary",[i,"attempt",comparing?2:1].join(":"),'aria-expanded="'+comparing+'"')
+      if(comparing)return prompt+compare+sample+criteria
+      if(v?.attempt===2)return '<h3>Change one detail</h3><p>'+prose(b.followUp)+'</p>'+compare
+      return prompt+compare
+    }
     case "practice":return practice(b,i,v)
   }
 }
@@ -50,7 +59,8 @@ function exerciseAction(value){
   if(key==="blind"){s.order=Math.random()>.5?1:0;delete s.guess}
   if(key==="reset"){widgets.delete(keyFor(i))}
   else widgets.set(keyFor(i),s)
-  redrawWidget(i,'[data-value="'+value+'"]')
+  const focus=key==="attempt"?'[data-value*="'+i+':attempt:"]':'[data-value="'+value+'"]'
+  redrawWidget(i,focus)
   const box=$("#block"+i)
   if(!box.contains(document.activeElement))box.querySelector("button:not(:disabled)")?.focus({preventScroll:true})
 }
@@ -95,10 +105,11 @@ function practice(b,i,s={}){
     case "meeting":{
       const things=[["세 시","네 시"],["카페 앞","도서관 앞"],["두 명","세 명"]]
       const changes=["","네 시로 바꿀까요?","도서관 앞에서 만나요.","세 명이 갈 거예요."]
-      if(!s.change)return panel(line("세 시에 카페 앞에서 만나요. 두 명이에요.","Three o’clock, outside the café, two people."))+action("change",1,"Read the new message","primary")
+      const original=panel(heading("Original plan")+line("세 시에 카페 앞에서 만나요. 두 명이에요.","Three o’clock, outside the café, two people."))
+      if(!s.change)return original+action("change",1,"Read the new message","primary")
       const marks=[x,y,z].map((v,j)=>v===Number(s.change===j+1))
       const total=marks.filter(Boolean).length
-      return line(changes[s.change])+choices("Time","x",things[0])+choices("Venue","y",things[1])+choices("Group","z",things[2])+
+      return original+heading("New message")+line(changes[s.change])+choices("Time","x",things[0])+choices("Venue","y",things[1])+choices("Group","z",things[2])+
         reveal(heading(lessonTranslation("{count} / 3 details correct").replace("{count}",total))+text(["Check time again.","Check venue again.","Check group again."].filter((_,j)=>!marks[j]).map(lessonTranslation).join(" "))+
           (total===3?line(things[0][x]+"에 "+things[1][y]+"에서 만나요.")+line("커피 "+amount(z+1,"잔")+" 주세요."):""),"Confirm plan")+
         action("reset",1,"Start again","text-btn")

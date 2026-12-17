@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the takeaway counter",
       blocks: [
+        {type: "text", text: "At this counter, the customer asks for the menu, orders food, and asks for takeaway. Find the Korean request for each step. Which two ask the server to do something?"},
         {
           type: "exchange",
           rows: [["A", "저기요, 메뉴 좀 보여 주세요.", "Excuse me, could I see the menu?"], ["B", "네, 여기 있어요.", "Sure, here you are."], ["A", "김밥 두 줄 주세요. 포장해 주세요.", "Two rolls of gimbap, please. Please pack them to go."]]
@@ -50,17 +51,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Two turns at the counter",
-      blocks: [{"type": "text", "text": "Select an item and a quantity. Decide what you want the server to do next, then play the whole order."}, {"type": "practice", "kind": "requests", "rows": []}]
+      blocks: [{"type": "text", "text": "Try ordering two rolls of gimbap to go. Choose the item, quantity and follow-up request. Say both Korean lines, then compare with the order shown. Switch the item to water and notice which counter changes."}, {"type": "practice", "kind": "requests", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen to both requests. Where does 좀 fit?"},
+        {"type": "text", "text": "Compare clips 1 and 2. Both ask for water. Which one adds 좀 to soften the request, and where does it go? Check the transcript, then use clip 3 to finish the exchange politely."},
         {"type": "ear", "rows": [["물 주세요", "water, please"], ["물 좀 주세요", "could I have water?"], ["감사합니다", "thank you"]]},
         {
           type: "task",
-          prompt: "Order a snack and a drink, specify quantities, and request takeaway. Give a polite closing.",
+          followUp: "Change the drink and its quantity. Give the whole order again as if the server had just arrived.",
+          prompt: "Now order a snack and a drink together without using the selectors. Say how many rolls and cups you want, ask to take them away, and thank the server. Check your use of 줄 and 잔 against the example.",
           answer: "김밥 두 줄하고 물 한 잔 주세요. 포장해 주세요. 감사합니다.",
           meaning: "Please give me two rolls of gimbap and a glass of water. To go, please. Thank you.",
           criteria: ["Did you choose different counters for the food and drink and end politely?"]

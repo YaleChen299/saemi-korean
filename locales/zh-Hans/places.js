@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Choose another destination and a different activity. Give your new route and say what you do there.": "换一个目的地，再换一件到那里要做的事。说出新路线和到达后的活动。",
   "bank": "银行",
   "Places": "地点",
   "& directions": "方向",
@@ -21,7 +22,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "at home, doing something": "在家（做某事）",
   "toward the station": "往车站",
   "next to": "在旁边",
-  "Give a starting point, a means of transport and a destination. Add one sentence about what you do there.": "说说你从哪里出发、怎么去、去哪里，再说一句你到了那里会做什么。",
+  "Tell a friend how to get from the station to the library by bus. Name the start, transport and destination in one sentence. In a second sentence, say what you do at the library. Check where you used 에서 in each sentence.": "告诉朋友怎么从车站坐公交去图书馆。第一句说清从哪儿出发、坐什么车、到哪儿。第二句说你到了图书馆做什么。两句都可以用 에서：一次标起点，一次标活动地点。",
   "I take a bus from the station to the library. I read there.": "我从车站坐公交车去图书馆，在图书馆看书。",
   "Can you point out the start, means, destination and activity site?": "哪些词分别交代了起点、交通方式、目的地和活动地点？",
   "subway": "地铁",

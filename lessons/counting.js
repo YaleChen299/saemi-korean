@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the bakery till",
       blocks: [
+        {type: "text", text: "Listen as a customer buys coffee. Find the price of one cup and the number ordered. Can you work out the bill before hearing the last line?"},
         {
           type: "exchange",
           rows: [["A", "커피 한 잔에 얼마예요?", "How much is one cup of coffee?"], ["B", "이천 원이에요.", "It’s 2,000 won."], ["A", "두 잔 주세요.", "Two cups, please."], ["B", "모두 사천 원이에요.", "That’s 4,000 won altogether."]]
@@ -54,7 +55,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Build a receipt",
       blocks: [
-        {"type": "text", "text": "Choose the number of cups and buns. Read the quantity and bill aloud before checking the Korean. These prices are for practice."},
+        {"type": "text", "text": "Order two coffees and one bun. Use 잔 for cups and 개 for buns. Read the receipt, say your order and total in Korean, then check. Change just one quantity and say the new total."},
         {"type": "practice", "kind": "counting", "rows": []}
       ]
     },
@@ -62,11 +63,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen for the shorter forms immediately before the counters."},
+        {"type": "text", "text": "Play each pair: 1 and 2, 3 and 4, then 5 and 6. In each pair, repeat the number alone and then with its counter. Open the transcript to check what 하나, 둘 and 셋 become before a counter."},
         {"type": "ear", "rows": [["하나", "one"], ["한 잔", "one cup"], ["둘", "two"], ["두 잔", "two cups"], ["셋", "three"], ["세 권", "three volumes"]]},
         {
           type: "task",
-          prompt: "Order two different items. State the unit prices and total, then explain why the two number systems appeared.",
+          followUp: "Change one quantity. Order again and say the new total without looking at the receipt.",
+          prompt: "Take both roles at the bakery. As the customer, order coffee and bread and say how many of each. As the cashier, give the price per cup and per bun, then the total. Check your counters and the numbers you used for won.",
           answer: "커피 두 잔하고 빵 한 개 주세요. 커피는 한 잔에 이천 원이에요. 빵은 한 개에 천 원이에요. 모두 오천 원이에요.",
           meaning: "Two coffees and one bun, please. Coffee is 2,000 won per cup and bread is 1,000 won each. The total is 5,000 won.",
           criteria: ["Did you count items with native Korean forms and switch systems for the prices?"]

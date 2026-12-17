@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A morning at the desk",
       blocks: [
+        {type: "text", text: "Listen to the morning conversation. What two things does B do? Find the verb at the end of each answer and repeat it with 요."},
         {"type": "exchange", "rows": [["A", "아침에 뭐 해요?", "What do you do in the morning?"], ["B", "커피를 마셔요. 책도 읽어요.", "I drink coffee. I read books too."], ["A", "저도 책을 읽어요.", "I read books too."]]},
         {"type": "breakdown", "line": "아침에 뭐 해요?", "parts": ["아침 + 에 · in the morning", "뭐 · what", "하 + 여요 → 해요 · do, politely"]},
         {"type": "tip", "title": "In conversation", "text": "Use 해요체 in everyday polite conversation. 바빠요 already describes a state and needs no extra verb for “am.”"}
@@ -48,7 +49,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Polite endings",
       blocks: [
-        {"type": "text", "text": "Choose an object. Find the stem and predict the polite ending. Compare a statement with a question using the same words."},
+        {"type": "text", "text": "Pick the book. Use 읽 + 어요 to say “I read a book,” then reveal the sentence. Next try both coffee cues. Say the same words first as a statement and then as a question. What changes at the end?"},
         {
           type: "practice",
           kind: "present",
@@ -66,11 +67,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Compare the two readings of ㄺ. What changes before a vowel?"},
+        {"type": "text", "text": "Listen to clips 1 and 2 before opening their transcripts. Both start with 읽. Which one lets you hear ㄱ at the start of the next syllable? Open the readings to check."},
         {"type": "ear", "rows": [["읽다", "read · dictionary"], ["읽어요", "read · polite"], ["저도", "me too"], ["아침에", "in the morning"]]},
         {
           type: "task",
-          prompt: "Describe two things you do in the morning. Ask a partner if they do one too. Use a different verb in each statement.",
+          followUp: "Change one morning activity. Ask your question again using the new verb.",
+          prompt: "Say three lines in Korean: two different things you do in the morning, then a question asking whether a friend does one of them too. If you are studying alone, ask the question aloud. Compare the last line with your first two.",
           answer: "아침에 커피를 마셔요. 책도 읽어요. 커피를 마셔요?",
           meaning: "I drink coffee and read books in the morning. Do you drink coffee?",
           criteria: ["Did both statements end politely and did the last line sound like a question?"]

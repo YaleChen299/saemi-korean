@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Put one changed form in a sentence about yourself, then use a regular verb from the same pair in a second sentence.": "挑一组，用变形的那个词说一句跟自己有关的话，再用同组中规则变化的词说另一句。",
   "cold": "凉",
   "alternations": "交替变化",
   "When stems": "词干",
@@ -41,7 +42,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "listen and …": "听，然后……",
   "I listen": "我听",
   "it’s good": "很好",
-  "Teach three pairs to an imaginary classmate. For each, name the trigger and give one similar word for which the rule would give a wrong answer.": "假设你在给同学讲这三组词。每组先解释一个词为什么会变，再指出另一个词为什么不能照样变。",
+  "Explain the pairs aloud as if helping a classmate. Start with 듣다 and 받다: give both polite forms and say which stem changes before the vowel. Do the same for 춥다 and 입다, then 짓다 and 웃다. Check one pair at a time.": "假设你在教同学。先读出 듣다 和 받다 的礼貌体，说说接元音时哪个词的词干变了。再用同样的方法讲 춥다 和 입다、짓다 和 웃다。每说完一组，就展开参考答案核对。",
   "Compare listen with receive, be cold with wear, and build with smile.": "把“听”和“收到”、“冷”和“穿”、“建造”和“笑”分别放在一起比较。",
   "Can you point to the vowel ending and name the stem that stays regular in each pair?": "你能指出元音开头的词尾，并说出每组中哪个词的词干保持原样吗？",
   "walk": "走路",

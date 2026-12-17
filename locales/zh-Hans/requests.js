@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Change the drink and its quantity. Give the whole order again as if the server had just arrived.": "换种饮料，也换个数量。想象店员刚走过来，从头点一次单。",
   "gimbap": "紫菜包饭",
   "takeaway": "打包",
   "Ordering": "订购",
@@ -20,7 +21,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "water, please": "请给我水",
   "could I have water?": "麻烦给我点水。",
   "thank you": "谢谢",
-  "Order a snack and a drink, specify quantities, and request takeaway. Give a polite closing.": "点一份小吃和一种饮料，说清各要多少，再请店员打包。最后礼貌地道谢。",
+  "Now order a snack and a drink together without using the selectors. Say how many rolls and cups you want, ask to take them away, and thank the server. Check your use of 줄 and 잔 against the example.": "这次不看选项，把小吃和饮料放在同一句里点。说清要几卷、几杯，再请店员打包并道谢。最后看参考说法，核对 줄 和 잔 用对了没有。",
   "Please give me two rolls of gimbap and a glass of water. To go, please. Thank you.": "我要两卷紫菜包饭和一杯水，麻烦打包。谢谢。",
   "Did you choose different counters for the food and drink and end politely?": "小吃和饮料各用了合适的量词吗？最后道谢了吗？",
   "Loanword · list of dishes": "外来词，指菜单。",

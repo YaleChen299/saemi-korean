@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the stationery shop",
       blocks: [
+        {type: "text", text: "A notices something B bought. Listen for two different questions. Which answer names an object, and which names a place?"},
         {
           type: "exchange",
           rows: [["A", "이건 뭐예요?", "What’s this?"], ["B", "제 노트예요.", "It’s my notebook."], ["A", "어디에서 샀어요?", "Where did you buy it?"], ["B", "학교 앞 문구점에서 샀어요.", "I bought it at the stationery store in front of the school."]]
@@ -57,7 +58,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Change seats",
       blocks: [
-        {"type": "text", "text": "The tiger has a notebook. The sparrow has a pencil. A bag is across the room. Change who speaks, then name an object."},
+        {"type": "text", "text": "The tiger holds the notebook; the sparrow holds the pencil. Choose Tiger · notebook, point to the notebook and name it with 이, 그 or 저. Check, then switch to Sparrow · notebook. The object stays put. What changes when the other speaker names it?"},
         {
           type: "practice",
           kind: "questions",
@@ -76,11 +77,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Find the form that means “who” as the subject."},
+        {"type": "text", "text": "Listen to clips 1–3. Which form would complete “Who came?” and which would you use for the person you met? Check the transcripts for 누가 and 누구를. Clip 4 gives a place rather than a person."},
         {"type": "ear", "rows": [["누구", "who"], ["누가", "who as subject"], ["누구를", "whom"], ["학교 앞", "in front of school"]]},
         {
           type: "task",
-          prompt: "Ask three questions about a single purchase. Replace only the information you need each time.",
+          followUp: "Answer your own three questions as the shopper. Invent the item, shop and day.",
+          prompt: "A friend went shopping. Ask three short questions in Korean: what did you buy, where did you buy it, and when? Use 샀어요 each time. Check whether changing the question word changes the information you ask for.",
           answer: "뭐 샀어요? 어디에서 샀어요? 언제 샀어요?",
           meaning: "What did you buy? Where did you buy it? When did you buy it?",
           criteria: ["Did you keep the purchase fixed while asking for three different facts?"]

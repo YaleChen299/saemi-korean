@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A last-minute message",
       blocks: [
+        {type: "text", text: "Two classmates need a new place to meet. Before opening the translations, find the time they keep and the place they choose. Listen for 그럼 when one friend suggests a solution."},
         {
           type: "exchange",
           rows: [
@@ -63,20 +64,22 @@ window.HARU_LESSONS.push({
     },
     {
       label: "Try it",
-      title: "Repair the plan",
-      blocks: [{"type": "text", "text": "Remember all three details. Read the update, correct just one, then confirm the meeting and the order."}, {"type": "practice", "kind": "meeting", "rows": []}]
+      title: "Update three meeting details",
+      blocks: [{"type": "text", "text": "You and a friend are meeting after class. Read the original plan, then open the new message. It changes just one thing. Select the final time, place and number of people, then confirm. If all three match, read the reply and order one coffee per person."}, {"type": "practice", "kind": "meeting", "rows": []}]
     },
     {
       label: "Listen & speak",
-      title: "Listen for the difference",
+      title: "Hear the words, then arrange a meeting",
       blocks: [
-        {"type": "text", "text": "Two spellings can sound identical. Which one means “together”?"},
+        {"type": "text", "text": "Play clips 1 and 2, then open both transcripts. They sound alike: 같이 means “together” and 가치 means “value.” Which fits “let’s go together”? Say 같이 가요. In clips 3 and 4, listen for the words for “closed” and “arrangement.”"},
         {"type": "ear", "rows": [["같이", "together"], ["가치", "value"], ["닫혔어요", "closed"], ["약속", "arrangement"]]},
         {
           type: "task",
-          prompt: "Exchange four messages, respond to a venue change and order for the final group.",
+          followUp: "Try a new plan aloud: three people, four o’clock, outside the café. Confirm all three details, then order a coffee for each person.",
+          prompt: "Start a new conversation. You and one friend planned to meet at three outside a café, but it is closed. Speak both parts in Korean or write four messages: ask about the time, explain the problem, suggest the library entrance, then agree. After you meet, order one coffee each at another shop. Compare your lines with the example below.",
+          speakers: ["You", "Friend", "You", "Friend", "At the counter"],
           answer: "오늘 세 시에 만나요? 네, 그런데 카페가 닫혔어요. 그럼 도서관 앞에서 만나요. 좋아요. 커피 두 잔 주세요.",
-          meaning: "Are we meeting at three? Yes, but the café is closed. Then let’s meet in front of the library. Sounds good. At the counter, order two coffees.",
+          meaning: "You: Are we meeting at three today? Friend: Yes, but the café is closed. You: Then let’s meet in front of the library. Friend: Sounds good. At the other shop: Two coffees, please.",
           criteria: ["I kept the meeting time.", "I confirmed the new place.", "I ordered the correct quantity.", "I explained the change."]
         }
       ]

@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
     {
       label: "Word order", title: "Korean word order",
       blocks: [
-        {type:"text", text:"English puts “sees” between the cat and the dog. In Korean, the **verb comes last**. The usual order is **subject + object + verb**."},
+        {type:"text", text:"Who sees whom? In 고양이가 개를 봐요, find 가 on the cat and 를 on the dog. Swap the first two tiles and ask the same question again. The verb stays at the end."},
         {type:"diagram", parts:[
           ["subject","고양이가","the cat","cat"], ["object","개를","the dog","dog"], ["verb","봐요","sees","eyes"]
         ], translation:"The cat sees the dog.", swap:[1,0,2],
@@ -34,7 +34,7 @@ window.HARU_LESSONS.push({
         {type:"forms",head:["Role","Ends in a consonant","Ends in a vowel"],rows:[
           ["topic","은","책은","는","커피는"],["subject","이","책이","가","커피가"],["object","을","책을","를","커피를"]
         ]},
-        {type:"text",text:"The last block of 책 has ㄱ underneath. In 커피, the last block 피 ends in a vowel. A final ㅇ counts as a consonant too, as in 가방이."},
+        {type:"text",text:"Try the object column first. Predict how to say “a book” and “an apple” as the thing being read or eaten. Select 책, then 사과 below and check 책을 against 사과를. Now try 가방: the final ㅇ counts as a consonant."},
         {type:"subhead",text:"Try another noun"},
         {type:"attach",words:[["책","book"],["사과","apple"],["학생","student"],["친구","friend"],["가방","bag"],["물","water"],["고양이","cat"],["논문","paper"]],roles:[["topic","은","는"],["subject","이","가"],["object","을","를"]]},
         {type:"subhead",text:"Mark the direct object"},
@@ -96,7 +96,7 @@ window.HARU_LESSONS.push({
     {
       label:"Sentence builder",title:"Build a longer sentence",
       blocks:[
-        {type:"text",text:"Keep the object and verb. Toggle the topic, time, place or manner to hear how the sentence grows. Tap each word to practice it separately."},
+        {type:"text",text:"Start with 논문을 읽어요. Add the time and place one at a time to say “Today I read a paper at the library.” Read it aloud, then turn off the topic 저는. What can a listener still understand from context?"},
         {type:"builder",parts:[
           ["topic","저는","I",true],["time","오늘","today",false],["place","도서관에서","at the library",false],
           ["object","논문을","a research paper",true],["manner","열심히","diligently",false],["verb","읽어요","read",true]
@@ -125,7 +125,15 @@ window.HARU_LESSONS.push({
         ]},
         {type:"text",text:"Speakers often omit recoverable arguments and particles. Keep the particles when the roles might be confusing or when the contrast matters."},
         {type:"tip",title:"Before the quiz",text:"Use the role to choose the pair, then the final sound to choose the form. As you listen, notice whether the particle links to the syllable before it."},
-        {type:"forms",head:["Role","Consonant","Vowel"],rows:[["topic","은","밥은","는","차는"],["subject","이","밥이","가","차가"],["object","을","밥을","를","차를"]]}
+        {type:"forms",head:["Role","Consonant","Vowel"],rows:[["topic","은","밥은","는","차는"],["subject","이","밥이","가","차가"],["object","을","밥을","를","차를"]]},
+        {
+          type: "task",
+          followUp: "Swap the cat and the dog. Change their particles so the other animal does the looking.",
+          prompt: "A friend asks what the animals are doing. In Korean, say that the cat sees the dog. Then say where the cat is. Pick your own location before comparing.",
+          answer: "고양이가 개를 봐요. 고양이가 책상 아래에 있어요.",
+          meaning: "The cat sees the dog. The cat is under the desk.",
+          criteria: ["Did 가 mark the animal looking and 를 the animal it sees?"]
+        }
       ]
     }
   ],

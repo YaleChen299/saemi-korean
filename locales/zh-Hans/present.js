@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Change one morning activity. Ask your question again using the new verb.": "换一个早晨会做的动作，再用这个动词问一遍。",
   "pen": "笔",
   "present": "当前",
   "Everyday verbs": "日常动词",
@@ -36,7 +37,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "read · dictionary": "读（词典形）",
   "read · polite": "读（礼貌说法）",
   "in the morning": "在早上",
-  "Describe two things you do in the morning. Ask a partner if they do one too. Use a different verb in each statement.": "说两件你早上会做的事，每句用一个不同的动词。再问问同伴，其中一件事对方是不是也做。",
+  "Say three lines in Korean: two different things you do in the morning, then a question asking whether a friend does one of them too. If you are studying alone, ask the question aloud. Compare the last line with your first two.": "用韩语说三句话：先说两件你早上会做的事，再选其中一件，问朋友是不是也做。一个人练习时，把问题说出声就可以。留意第三句和前两句的语调。",
   "I drink coffee and read books in the morning. Do you drink coffee?": "我早上喝咖啡，也看书。你喝咖啡吗？",
   "Did both statements end politely and did the last line sound like a question?": "前两句都用了礼貌体吗？最后一句听起来像在提问吗？",
   "Core words": "核心词汇",

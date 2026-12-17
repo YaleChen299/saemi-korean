@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Swap the bag or the object inside it. Ask a new question and answer it with 없어요.": "换个容器或换掉里面的东西，重新提问，再用 없어요 回答。",
   "card": "纸牌",
   "student ID": "学生证",
   "my book": "我的书",
@@ -27,7 +28,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "no": "不",
   "student card": "学生证",
   "card + subject": "学生证＋主格助词",
-  "Introduce yourself in two lines. Claim an object and ask whether a second object is inside it.": "先用两句话介绍自己，再说清楚哪样东西是你的，问问里面有没有另一件东西。",
+  "Pretend you are at the lost-property desk. Say your name and that you are a student. Point to a bag and say it is yours, then ask if there is a book inside. Try all four lines before looking at the example.": "假设你在失物招领处。先报上名字，说自己是学生；再指着一个包，说这是你的，问里面有没有书。自己说完这四句，再看参考说法。",
   "I’m Yuna. I’m a student. It’s my bag. Is there a book in it?": "我叫 Yuna，是学生。这是我的包。里面有书吗？",
   "Did you attach the identity ending and mark the thing whose presence you asked about?": "介绍身份时，词尾紧跟在名词后面了吗？问有没有某样东西时，用对助词了吗？",
   "doctor": "医生",

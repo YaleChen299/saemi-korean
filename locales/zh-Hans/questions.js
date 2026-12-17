@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Answer your own three questions as the shopper. Invent the item, shop and day.": "再扮演买东西的人，自己选一件商品、一家店和一个日期，回答刚才的三个问题。",
   "pencil": "铅笔",
   "questions": "问 题",
   "Asking the": "问",
@@ -38,7 +39,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "who as subject": "谁（作主语）",
   "whom": "谁（作宾语）",
   "in front of school": "学校门口",
-  "Ask three questions about a single purchase. Replace only the information you need each time.": "围绕同一次购物问三个问题。每次只换掉你想问的那一部分。",
+  "A friend went shopping. Ask three short questions in Korean: what did you buy, where did you buy it, and when? Use 샀어요 each time. Check whether changing the question word changes the information you ask for.": "朋友刚买完东西。用韩语问对方三个问题：买了什么、在哪儿买的、什么时候买的？每句都用 샀어요，只换提问的部分。读回来，听听每句想知道的是什么。",
   "What did you buy? Where did you buy it? When did you buy it?": "你买了什么？在哪儿买的？什么时候买的？",
   "Did you keep the purchase fixed while asking for three different facts?": "三个问题问的是同一次购物吗？每次问到的信息有什么不同？",
   "where": "哪里",

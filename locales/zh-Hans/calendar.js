@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Move the meeting half an hour later but keep the finish time. Say the new start time and duration.": "把开始时间推迟半小时，结束时间不变。说出新的开始时间和时长。",
   "afternoon": "下午",
   "class": "课",
   "Dates, clocks": "日期、时钟",
@@ -26,7 +27,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "October": "十月",
   "what time": "几点",
   "finishes": "结束",
-  "Propose a weekday meeting, give the start and end times and tell your partner how long to reserve.": "选一个工作日约同伴见面。告诉对方几点开始、几点结束，一共要留出多长时间。",
+  "Invite someone to meet on a weekday. Choose a day and two clock times. Say when to meet, when you will finish, and how much time they should set aside. Use 시 for clock times and 시간 for a duration in hours.": "约朋友在一个工作日见面。自己选星期几、几点见、几点结束，再告诉对方一共要留出多久。留意：报钟点用 시，说几个小时用 시간。",
   "Let’s meet at 2:30 p.m. on Friday. We’ll finish at four. It’s an hour and a half.": "我们周五下午两点半见，到四点结束，一共一个半小时。",
   "Did you specify a weekday, part of day, two clock times and the interval?": "对方听得出是星期几、上午还是下午、几点开始、几点结束，以及一共多长时间吗？",
   "a.m.": "上午",

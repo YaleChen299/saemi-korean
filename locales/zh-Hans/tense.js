@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Pick a different action and describe it once as a habit and once as a plan.": "换个动作，先把它说成习惯，再说成计划。",
   "yesterday": "昨天",
   "Yesterday, now": "昨天，现在",
   "& tomorrow": "明天",
@@ -33,7 +34,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "watch": "看",
   "watched": "看了",
   "went": "去了",
-  "Record or say three lines about one activity across three days. Use a past form and an ongoing form, then make a plan.": "围绕同一件事说三句话，也可以录下来。先说昨天做了什么，再说现在正在做什么，最后说明天有什么打算。",
+  "Choose one action, such as reading. Say what you did yesterday, what you are doing now and what you plan to do tomorrow. Begin with 어제, 지금 and 내일. Compare the three endings with the example.": "选一个动作，比如读书。用 어제、지금、내일 分别开头，说说昨天做了什么、现在正在做什么、明天打算做什么，再对照例句里的三个词尾。",
   "I read yesterday, I’m reading now and I’ll read tomorrow too.": "我昨天看了书，现在正在看，明天也打算看。",
   "Did you keep the same action and change its time frame?": "三句说的是同一个动作吗？听得出哪句说过去、哪句说现在、哪句说将来吗？",
   "Time word · yesterday": "表示时间，意思是“昨天”。",

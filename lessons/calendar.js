@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Friday’s timetable",
       blocks: [
+        {type: "text", text: "You want to attend this class. Listen for when it starts and ends. How much time would you need to keep free that afternoon?"},
         {
           type: "exchange",
           rows: [["A", "수업이 몇 시에 시작해요?", "What time does class start?"], ["B", "오후 두 시 반에 시작해요.", "It starts at 2:30 p.m."], ["A", "몇 시에 끝나요?", "When does it finish?"], ["B", "네 시에 끝나요.", "It finishes at four."]]
@@ -47,17 +48,18 @@ window.HARU_LESSONS.push({
     {
       label: "Try it",
       title: "Set a class time",
-      blocks: [{"type": "text", "text": "Friday, June 5, 2026. All times are p.m. Move each end of the class and predict how long you need to reserve."}, {"type": "practice", "kind": "calendar", "rows": []}]
+      blocks: [{"type": "text", "text": "Set the class to start at 2:30 p.m. and finish at 4:00 p.m. on Friday. Say the two times using 부터 and 까지. How long is the class? Give the duration using 시간, then reveal the answer. Try a different finish time."}, {"type": "practice", "kind": "calendar", "rows": []}]
     },
     {
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which months have a special reading? Then find the tense sound after 몇."},
+        {"type": "text", "text": "Listen to clips 1–4 and identify June and October. Check their spellings against the transcripts. Then play clip 5, 몇 시: listen to how the ㅅ in 시 sounds after 몇."},
         {"type": "ear", "rows": [["오월", "May"], ["유월", "June"], ["구월", "September"], ["시월", "October"], ["몇 시", "what time"], ["끝나요", "finishes"]]},
         {
           type: "task",
-          prompt: "Propose a weekday meeting, give the start and end times and tell your partner how long to reserve.",
+          followUp: "Move the meeting half an hour later but keep the finish time. Say the new start time and duration.",
+          prompt: "Invite someone to meet on a weekday. Choose a day and two clock times. Say when to meet, when you will finish, and how much time they should set aside. Use 시 for clock times and 시간 for a duration in hours.",
           answer: "금요일 오후 두 시 반에 만나요. 네 시까지예요. 한 시간 반이에요.",
           meaning: "Let’s meet at 2:30 p.m. on Friday. We’ll finish at four. It’s an hour and a half.",
           criteria: ["Did you specify a weekday, part of day, two clock times and the interval?"]

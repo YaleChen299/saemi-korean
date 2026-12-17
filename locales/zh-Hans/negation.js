@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Change the reason and the day. Tell your friend why you cannot go and suggest another time.": "换个原因和日期。告诉朋友你为什么去不了，再约一个时间。",
   "bus": "公交车",
   "negation": "否定",
   "A change": "变化",
@@ -32,7 +33,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "can’t go": "去不了",
   "couldn’t go": "没能去",
   "do not go": "不去",
-  "Draft a four-line cancellation. Give your role, yesterday’s plan, the obstacle and a new time.": "用四句话告诉对方你昨天为什么没能赴约。先说自己的身份和原来的打算，再解释原因，另约一个时间。",
+  "You missed a library visit yesterday. Leave a four-line message in Korean: introduce yourself as a student, say where you planned to go, explain why you could not go, and give a new day and time. Try 못 갔어요 for the missed visit.": "你昨天没能去图书馆。用四句话给对方留言：先介绍自己是学生，再说原本要去哪儿、为什么没去成，最后另约一天并说清几点。说“没去成”时可以用 못 갔어요。",
   "I’m a student. I planned to go to the library yesterday. I couldn’t go because I didn’t have time. I’ll go tomorrow at three. Learn 갈 계획이었어요 as “I planned to go.”": "我是学生。昨天本来打算去图书馆，可是没时间，没去成。我明天三点去。갈 계획이었어요 表示“本来打算去”。",
   "I gave my role with a polite ending.": "我用礼貌体介绍了自己的身份。",
   "I marked the destination and topic.": "我用助词标出了目的地和话题。",

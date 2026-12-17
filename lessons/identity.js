@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "At the lost-property desk",
       blocks: [
+        {type: "text", text: "At the lost-property desk, someone asks two questions: whose is it, and is there a student ID in the bag? Find the reply to each before opening the translation."},
         {"type": "exchange", "rows": [["A", "이거 누구 거예요?", "Whose is this?"], ["B", "제 거예요.", "It’s mine."], ["A", "가방에 학생증이 있어요?", "Is there a student ID in the bag?"], ["B", "아니요, 없어요.", "No, there isn’t."]]},
         {"type": "breakdown", "line": "가방에 학생증이 있어요?", "parts": ["가방 + 에 · in the bag", "학생증 + 이 · the ID, subject", "있어요 · is it there?"]},
         {"type": "tip", "title": "In conversation", "text": "저 is useful in polite self-introductions."}
@@ -48,7 +49,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "One student card",
       blocks: [
-        {"type": "text", "text": "Keep the card fixed. Which part of each answer tells you what the question is asking about?"},
+        {"type": "text", "text": "Imagine someone hands you a student ID. Pick Identity and answer the Korean question aloud. Then choose Owner: how would you say it is yours? For the last two cues, decide what is or is not in the bag. Reveal each answer after you try."},
         {
           type: "practice",
           kind: "identity",
@@ -65,11 +66,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which reply denies identity? Which can stand alone as “no”?"},
+        {"type": "text", "text": "Compare clips 1 and 2. Which is a reply to “Are you a student?” meaning just “no,” and which means “it isn’t”? Check the transcripts. In clips 3 and 4, listen for the extra 이 after 학생증."},
         {"type": "ear", "rows": [["아니에요", "it isn’t"], ["아니요", "no"], ["학생증", "student card"], ["학생증이", "card + subject"]]},
         {
           type: "task",
-          prompt: "Introduce yourself in two lines. Claim an object and ask whether a second object is inside it.",
+          followUp: "Swap the bag or the object inside it. Ask a new question and answer it with 없어요.",
+          prompt: "Pretend you are at the lost-property desk. Say your name and that you are a student. Point to a bag and say it is yours, then ask if there is a book inside. Try all four lines before looking at the example.",
           answer: "저는 유나예요. 학생이에요. 제 가방이에요. 가방에 책이 있어요?",
           meaning: "I’m Yuna. I’m a student. It’s my bag. Is there a book in it?",
           criteria: ["Did you attach the identity ending and mark the thing whose presence you asked about?"]

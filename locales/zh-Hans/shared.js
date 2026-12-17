@@ -1,4 +1,8 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "I’ve tried my own answer. Compare": "我已经自己说过或写过了，看看参考说法",
+  "Put the model away and try a new prompt": "收起参考说法，换个情境再说一次",
+  "Compare again": "再看参考说法",
+  "Change one detail": "换个情境，自己再说一次",
   "새미, lesson home": "새미 课程首页",
   "← Back to About this course": "← 返回关于课程",
   "About this course": "关于课程",

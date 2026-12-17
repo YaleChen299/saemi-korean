@@ -1,4 +1,8 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Did 가 mark the animal looking and 를 the animal it sees?": "看的一方后面用了 가，被看到的一方后面用了 를 吗？",
+  "The cat sees the dog. The cat is under the desk.": "猫看着狗。猫在书桌下面。",
+  "A friend asks what the animals are doing. In Korean, say that the cat sees the dog. Then say where the cat is. Pick your own location before comparing.": "朋友问你两只动物在做什么。用韩语说猫在看狗，再说猫在哪里。地点自己选，说完再看参考说法。",
+  "Swap the cat and the dog. Change their particles so the other animal does the looking.": "把猫和狗的角色互换。让另一只动物成为看的一方，重新选助词说一遍。",
   "Sentence structure": "句子结构",
   "& particles": "粒子",
   "A little tiger reads with a sparrow on a spring hillside overlooking Seoul.": "春天，一只小老虎和一只麻雀在山坡上看书。从这里可以俯瞰首尔。",

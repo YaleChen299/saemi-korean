@@ -1,4 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "Change one quantity. Order again and say the new total without looking at the receipt.": "改一个数量，先不看小票，重新点单并报出总价。",
   "bun": "小面包",
   "bread": "面包",
   "price": "价格",
@@ -26,7 +27,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "two cups": "两杯",
   "three": "三",
   "three volumes": "三本",
-  "Order two different items. State the unit prices and total, then explain why the two number systems appeared.": "点两样东西，说出单价和总价，再解释为什么数量和价格用了不同的数词。",
+  "Take both roles at the bakery. As the customer, order coffee and bread and say how many of each. As the cashier, give the price per cup and per bun, then the total. Check your counters and the numbers you used for won.": "一人分饰顾客和店员。先当顾客，点咖啡和面包，说清各要多少；再当店员，报出每杯咖啡、每个面包的单价和总价。说完后，核对数量用的量词和报韩元价格用的数词。",
   "Two coffees and one bun, please. Coffee is 2,000 won per cup and bread is 1,000 won each. The total is 5,000 won.": "我要两杯咖啡和一个面包。咖啡一杯两千韩元，面包一个一千韩元，一共五千韩元。",
   "Did you count items with native Korean forms and switch systems for the prices?": "数东西时用了固有数词，报价格时换成汉字数词了吗？",
   "item counter": "个（量词）",

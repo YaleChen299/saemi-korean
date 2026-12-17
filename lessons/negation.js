@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Two events, one evening",
       blocks: [
+        {type: "text", text: "Did B choose to miss the gathering, or was something in the way? Listen to the last two replies and identify the obstacle."},
         {"type": "exchange", "rows": [["A", "어제 모임에 갔어요?", "Did you go to the gathering yesterday?"], ["B", "아니요, 못 갔어요.", "No, I couldn’t go."], ["A", "왜요?", "Why?"], ["B", "시간이 없었어요.", "I didn’t have time."]]},
         {"type": "breakdown", "line": "시간이 없었어요.", "parts": ["시간 + 이 · time, subject", "없 + 었어요 · there was none"]},
         {"type": "tip", "title": "In conversation", "text": "안 can simply report that an event did not happen."}
@@ -51,7 +52,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "What changed?",
       blocks: [
-        {"type": "text", "text": "Choose the cause, then decide whether you need to emphasize a barrier."},
+        {"type": "text", "text": "Try the first two situations. You choose to stay home today; yesterday the last bus had already left. Say “I’m not going” and “I couldn’t go” in Korean. Check each answer. Which situation calls for 못?"},
         {
           type: "practice",
           kind: "negation",
@@ -68,11 +69,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Close your eyes. Which negative signals a barrier?"},
+        {"type": "text", "text": "Play clips 1–3. Which two say that something prevented you from going? Which of those two refers to yesterday? Check the transcripts, then compare clips 1 and 4 as two ways to say you do not go."},
         {"type": "ear", "rows": [["안 가요", "not going"], ["못 가요", "can’t go"], ["못 갔어요", "couldn’t go"], ["가지 않아요", "do not go"]]},
         {
           type: "task",
-          prompt: "Draft a four-line cancellation. Give your role, yesterday’s plan, the obstacle and a new time.",
+          followUp: "Change the reason and the day. Tell your friend why you cannot go and suggest another time.",
+          prompt: "You missed a library visit yesterday. Leave a four-line message in Korean: introduce yourself as a student, say where you planned to go, explain why you could not go, and give a new day and time. Try 못 갔어요 for the missed visit.",
           answer: "저는 학생이에요. 어제 도서관에 갈 계획이었어요. 시간이 없어서 못 갔어요. 내일 세 시에 갈 거예요.",
           meaning: "I’m a student. I planned to go to the library yesterday. I couldn’t go because I didn’t have time. I’ll go tomorrow at three. Learn 갈 계획이었어요 as “I planned to go.”",
           criteria: ["I gave my role with a polite ending.", "I marked the destination and topic.", "I distinguished yesterday from tomorrow.", "I explained why I couldn’t go."]

@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "Inside the study planner",
       blocks: [
+        {type: "text", text: "Find two actions in the conversation: what did B finish yesterday, and what is B doing now? Check the time words first, then look at the verb endings."},
         {"type": "exchange", "rows": [["A", "어제 뭐 했어요?", "What did you do yesterday?"], ["B", "논문을 읽었어요.", "I read a paper."], ["A", "지금은요?", "And now?"], ["B", "지금은 요약을 쓰고 있어요.", "I’m writing a summary now."]]},
         {"type": "breakdown", "line": "지금은 요약을 쓰고 있어요.", "parts": ["지금 + 은 · as for now", "요약 + 을 · summary, object", "쓰 + 고 · write, linking to 있어요", "있어요 · marks an ongoing action"]},
         {"type": "tip", "title": "In conversation", "text": "내일 만나요 can confirm an appointment on tomorrow’s calendar. 내일 만날 거예요 makes the plan explicit."}
@@ -54,7 +55,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Turn the page",
       blocks: [
-        {"type": "text", "text": "Keep the book fixed. Choose the day and the way you want to describe the action."},
+        {"type": "text", "text": "Imagine reading the same book. Choose Yesterday and say what you did. Reveal the sentence, then try Now and Tomorrow. Keep 책을 and listen for how the end of 읽다 changes. Finally, compare the two ways to talk about tomorrow."},
         {
           type: "practice",
           kind: "tense",
@@ -72,11 +73,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Play each pair at one speed. Listen for the extra syllable in the past."},
+        {"type": "text", "text": "Compare clips 1 and 2, then 3 and 4. In each pair, which action already happened? Open the transcripts and find ㅆ in 봤어요 and 갔어요. Play the pair again and repeat the past form."},
         {"type": "ear", "rows": [["봐요", "watch"], ["봤어요", "watched"], ["가요", "go"], ["갔어요", "went"]]},
         {
           type: "task",
-          prompt: "Record or say three lines about one activity across three days. Use a past form and an ongoing form, then make a plan.",
+          followUp: "Pick a different action and describe it once as a habit and once as a plan.",
+          prompt: "Choose one action, such as reading. Say what you did yesterday, what you are doing now and what you plan to do tomorrow. Begin with 어제, 지금 and 내일. Compare the three endings with the example.",
           answer: "어제 책을 읽었어요. 지금 책을 읽고 있어요. 내일도 읽을 거예요.",
           meaning: "I read yesterday, I’m reading now and I’ll read tomorrow too.",
           criteria: ["Did you keep the same action and change its time frame?"]

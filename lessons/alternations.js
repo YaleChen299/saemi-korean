@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A cold walk in the park",
       blocks: [
+        {type: "text", text: "B talks about listening to music and feeling cold. Listen for 들어요 and 추워요. Later you will work back from these everyday forms to 듣다 and 춥다."},
         {
           type: "exchange",
           rows: [["A", "매일 공원에서 걸어요?", "Do you walk in the park every day?"], ["B", "네, 음악도 들어요.", "Yes, I listen to music too."], ["A", "오늘은 추워요?", "Is it cold today?"], ["B", "네, 조금 추워요.", "Yes, a little."]]
@@ -80,7 +81,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Sort the pairs",
       blocks: [
-        {"type": "text", "text": "For each verb, predict whether the written stem changes before the vowel. Pair each change with a regular example."},
+        {"type": "text", "text": "Choose Hear and say the polite form of 듣다 before revealing it. Then try Receive. Both stems end in ㄷ, but only one keeps ㄷ before a vowel. Repeat with Cold and Wear, then Build and Smile."},
         {
           type: "practice",
           kind: "alternations",
@@ -99,11 +100,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Which change is visible in spelling? Which is audible only?"},
+        {"type": "text", "text": "Play clips 1–3 and open their transcripts. Which form of 듣다 is written with ㄹ? Now listen to clip 4: 좋아요 keeps ㅎ in writing. Do you hear it when you say the word?"},
         {"type": "ear", "rows": [["듣다", "listen · dictionary"], ["듣고", "listen and …"], ["들어요", "I listen"], ["좋아요", "it’s good"]]},
         {
           type: "task",
-          prompt: "Teach three pairs to an imaginary classmate. For each, name the trigger and give one similar word for which the rule would give a wrong answer.",
+          followUp: "Put one changed form in a sentence about yourself, then use a regular verb from the same pair in a second sentence.",
+          prompt: "Explain the pairs aloud as if helping a classmate. Start with 듣다 and 받다: give both polite forms and say which stem changes before the vowel. Do the same for 춥다 and 입다, then 짓다 and 웃다. Check one pair at a time.",
           answer: "듣다 → 들어요, 받다 → 받아요. 춥다 → 추워요, 입다 → 입어요. 짓다 → 지어요, 웃다 → 웃어요.",
           meaning: "Compare listen with receive, be cold with wear, and build with smile.",
           criteria: ["Can you point to the vowel ending and name the stem that stays regular in each pair?"]

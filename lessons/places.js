@@ -19,6 +19,7 @@ window.HARU_LESSONS.push({
       label: "Conversation",
       title: "A walk across campus",
       blocks: [
+        {type: "text", text: "Someone is giving directions. Listen once for where they are now, then again for where they are going and how they will get there."},
         {
           type: "exchange",
           rows: [["A", "지금 어디에 있어요?", "Where are you now?"], ["B", "역 앞에 있어요.", "I’m in front of the station."], ["A", "도서관에 어떻게 가요?", "How do you get to the library?"], ["B", "버스로 가요.", "I go by bus."]]
@@ -54,7 +55,7 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Move around campus",
       blocks: [
-        {"type": "text", "text": "On this practice map the station is beside the bank. The library is opposite the bank and the café is beside the library. Select a place and your reason for being there."},
+        {"type": "text", "text": "Select the library. First say you are going there, then that you are there, then that you study there. Choose each situation and compare the Korean sentences. Which verb goes with 에서? Try the same three meanings at the café."},
         {"type": "practice", "kind": "places", "rows": []}
       ]
     },
@@ -62,11 +63,12 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Listen for 서. Compare 집에 있어요 with 집에서 공부해요."},
+        {"type": "text", "text": "Compare clips 1 and 2. Which place phrase fits “I am at home” and which fits “I study at home”? Listen for 서, then open the transcripts. Repeat both phrases with their verbs: 있어요 and 공부해요."},
         {"type": "ear", "rows": [["집에", "at home"], ["집에서", "at home, doing something"], ["역으로", "toward the station"], ["옆에", "next to"]]},
         {
           type: "task",
-          prompt: "Give a starting point, a means of transport and a destination. Add one sentence about what you do there.",
+          followUp: "Choose another destination and a different activity. Give your new route and say what you do there.",
+          prompt: "Tell a friend how to get from the station to the library by bus. Name the start, transport and destination in one sentence. In a second sentence, say what you do at the library. Check where you used 에서 in each sentence.",
           answer: "역에서 버스로 도서관에 가요. 도서관에서 책을 읽어요.",
           meaning: "I take a bus from the station to the library. I read there.",
           criteria: ["Can you point out the start, means, destination and activity site?"]
