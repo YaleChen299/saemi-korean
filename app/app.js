@@ -144,6 +144,7 @@ function blockHTML(b,i){
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
     case "examples":return b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
+    case "composer":return hangulComposer.html()
     case "syllables":return syllableDiagram(b.words,v??0,i)
     case "letters":return b.rows.map(([letter,ko,hint])=>
       '<div>'+word(letter)+speakBtn(ko,'<span lang="ko">'+escapeHTML(ko)+'</span>'+icon("sound",15),"text-btn")+
@@ -350,6 +351,7 @@ function handleAction(el){
   if(action==="say"){playKorean(value,el);return}
   if(["mode","section","close","openLesson"].includes(action))$("#dialog").close()
   switch(action){
+    case "drawStrokes":hangulComposer.draw(el.closest(".composer"));break
     case "dismiss":$("#status").classList.remove("show");break
     case "home":view("lesson",0,true);break
     case "allRules":{

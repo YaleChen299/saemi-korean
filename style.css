@@ -648,3 +648,12 @@ nav{gap:clamp(12px,2vw,28px)}
 .brand,.course-about h1{color:var(--logo-ink)}
 .course-about .saemi-dark,:root[data-theme="dark"] .course-about .saemi-light{display:none}
 :root[data-theme="dark"] .course-about .saemi-dark{display:block}
+
+.composer output{display:block;padding:1rem;background:var(--mint);border-radius:12px;margin:.75rem 0}
+.composer output strong{font-size:2.5rem}
+.stroke-guide{display:flex;flex-wrap:wrap;gap:6px;margin:.75rem 0}
+.stroke-guide svg{width:64px;border:1px solid var(--hair);border-radius:8px}
+.stroke-guide path{stroke:var(--ink);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.stroke-guide path.past{opacity:.22}
+.stroke-guide text{font-size:10px;fill:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.stroke-guide .ink{stroke-dasharray:1;animation:draw-letter .55s linear backwards}@keyframes draw-letter{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}

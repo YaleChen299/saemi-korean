@@ -14,6 +14,7 @@ window.HARU_LESSONS.push({
         {type:"syllables",words:[
           ["하루","a day","ha ru","day"],["나무","tree","na mu","tree"],["바다","sea","ba da","sea"]
         ]},
+        {type:"composer"},
         {type:"tip",title:"Try it",text:"Tap 하, then 루. Say the two sounds together before you play 하루. Switch to 나무 or 바다 and try again."},
         {type:"subhead",text:"Where do the letters go?"},
         {type:"text",text:"Read the blocks from left to right. Inside a block, start with the consonant. The shape of the vowel tells you where to look next."},
@@ -188,6 +189,7 @@ window.HARU_LESSONS.push({
     ]}
   ],
   sources:[
+    ["UNSW Canberra","Hangul letters and stroke order","https://www.unsw.edu.au/content/dam/pdfs/unsw-canberra/research/2022-10-korean-research-initiatives/2022-10-B1Unit02.pdf"],
     ["National Institute of Korean Language","How letters form Hangul syllables","https://www.korean.go.kr/eng_hangeul/principle/001.html"],
     ["Korean Language and Culture · UBC","Letter names and syllable practice","https://korean.arts.ubc.ca/exercises-korn-102/lesson-3/lesson-exercise-1/"],
     ["Korean Basic Dictionary","하루 · a day","https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=49315&nation=eng"],
