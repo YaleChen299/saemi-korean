@@ -33,9 +33,12 @@ function courseBlock(b,i,v){
   const show=(label,inside)=>'<details><summary>'+escapeHTML(label)+icon("down",16)+'</summary>'+inside+'</details>'
   switch(b.type){
     case "exchange":return sceneStrip()+(b.rows.length>1?btn("playExchange",icon("play",16)+"Play all","secondary compact",i,'aria-pressed="false"'):"")+b.rows.map(([who,k,en],rowIndex)=>
-      '<div class="dialogue"><b>'+who+'</b><div><div class="korean">'+prose(k)+'</div>'+show("Meaning",'<p class="annotated-sentence" lang="ko">'+dialogueMeaning(k,i,rowIndex)+'</p><p>'+escapeHTML(lessonTranslation(en))+'</p>')+guide(k)+'</div>'+listen(k)+'</div>').join("")
-    case "breakdown":return '<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
-      '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'+sentence(b.line)+guide(b.line)
+      '<div class="dialogue"><b>'+who+'</b><div><div class="korean">'+prose(k)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")
+    case "breakdown":{
+      const exchange=lesson.sections.flatMap(s=>s.blocks).filter(block=>block.type==="exchange").flatMap(block=>block.rows).find(([,ko])=>ko===b.line)
+      return '<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
+      '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'+sentence(b.line)+sentenceMeaning(b.line,exchange?.[2],"breakdown-"+i,lesson,!!exchange)+guide(b.line)
+    }
     case "rules":return soundGuide()
     case "soundOverview":return soundOverview()
     case "soundSteps":return b.rows.map(([example,boundary,steps])=>
@@ -43,7 +46,7 @@ function courseBlock(b,i,v){
       '<ol>'+steps.map(([key,change])=>'<li>'+ruleLabel(key)+' <span>'+escapeHTML(change)+'</span></li>').join("")+'</ol>'+
       soundSample(example)+'</div>').join("")
     case "ear":return b.rows.map(([k,en],j)=>'<div class="hear">'+btn("listenOnly",icon("sound",18)+" "+(j+1),"primary compact","",'data-clip="'+attr(k)+'" aria-label="'+attr(lessonTranslation("Listen to clip {number}").replace("{number}",j+1))+'"')+
-      show("Show transcript",'<p>'+word(k)+' · '+escapeHTML(lessonTranslation(en))+'</p>'+guideLine(k,true))+'</div>').join("")
+      show("Show transcript",'<p>'+word(k)+'</p>'+sentenceMeaning(k,en,"ear-"+i+"-"+j,lesson)+guideLine(k,true))+'</div>').join("")
     case "listeningQuiz":return '<h3>Listening check</h3><p>Listen before choosing an answer. Replay as needed, or open the transcript.</p>'+b.questions.map((q,j)=>{
       const choice=v?.["choice"+j]
       const play=btn("listenOnly",icon("sound",18)+" "+lessonTranslation("Play recording {n}").replace("{n}",j+1),"primary compact","",'data-clip="'+attr(q.clip)+'"')
@@ -54,7 +57,7 @@ function courseBlock(b,i,v){
     }).join("")
     case "task":{
       const prompt='<h3>'+(Number(lesson.number)%6===0?"Checkpoint "+(Number(lesson.number)/6):"Your turn")+'</h3><p>'+prose(b.prompt)+'</p>'
-      const sample=b.answer.match(/[^.!?]+[.!?]?/g).map((k,j)=>'<div class="sample"><div>'+(b.speakers?'<strong>'+escapeHTML(lessonTranslation(b.speakers[j]))+'</strong> ':"")+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+'<p>'+escapeHTML(b.meaning)+'</p>'
+      const sample=b.answer.match(/[^.!?]+[.!?]?/g).map((k,j)=>'<div class="sample"><div>'+(b.speakers?'<strong>'+escapeHTML(lessonTranslation(b.speakers[j]))+'</strong> ':"")+prose(k.trim())+(k.includes("→")?"":guide(k.trim()))+'</div>'+(k.includes("→")?"":listen(k.trim()))+'</div>').join("")+sentenceMeaning(b.answer,b.meaning,"task-"+i,lesson)
       const criteria='<h3>Self-check</h3>'+b.criteria.map((t,j)=>'<label class="criterion"><input type="checkbox" data-criterion="'+j+'" '+(state.criteria?.[j]?'checked':'')+'>'+escapeHTML(t)+'</label>').join("")
       if(!b.followUp)return prompt+show("Compare with a possible answer",sample)+criteria
       const comparing=v?.attempt===1
@@ -91,7 +94,8 @@ function practice(b,i,s={}){
   const heading=t=>'<h3>'+escapeHTML(t)+'</h3>'
   const panel=t=>'<div class="practice-result" aria-live="polite">'+t+'</div>'
   const text=t=>'<p>'+prose(t)+'</p>'
-  const line=(k,en="")=>renderExample([k,en])
+  let lineIndex=0
+  const line=(k,en="")=>renderExample([k,en],lesson,"practice-"+i+"-"+lineIndex++)
   const reveal=(t,label="Reveal answer")=>action("reveal",s.reveal?0:1,s.reveal?"Hide answer":label,"primary compact")+(s.reveal?panel(t):"")
   const table=(headers,rows)=>'<table><thead><tr>'+headers.map(t=>'<th>'+escapeHTML(t)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(t=>'<td>'+prose(t)+'</td>').join("")+'</tr>').join("")+'</tbody></table>'
   const amount=(n,unit)=>["한","두","세"][n]+" "+unit

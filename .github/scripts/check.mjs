@@ -27,7 +27,7 @@ for(const file of scripts.filter(s=>s.startsWith("lessons/"))){
 const lessons=context.window.HARU_LESSONS
 assert.deepEqual(lessons.slice(0,25).map(l=>l.number),Array.from({length:25},(_,i)=>String(i).padStart(2,'0')),"Expected the Hangul introduction followed by Units 01–24")
 const renderer={...context,document:{querySelector:()=>null},lesson:lessons[0]}
-for(const file of ['app/ui.js','app/lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'pronunciation/sound.js','pronunciation/sound-rules.js','pronunciation/pronunciation.js','pronunciation/family-readings.js','app/course.js','vocabulary/word-data.js','vocabulary/word-examples.js','vocabulary/word-families.js','vocabulary/dialogue-words.js','vocabulary/vocabulary.js']){
+for(const file of ['app/ui.js','app/lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'pronunciation/sound.js','pronunciation/sound-rules.js','pronunciation/pronunciation.js','pronunciation/family-readings.js','app/course.js','vocabulary/word-data.js','vocabulary/word-examples.js','vocabulary/word-families.js','vocabulary/dialogue-words.js','vocabulary/sentence-meaning.js','vocabulary/vocabulary.js']){
   vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),renderer,{filename:file})
 }
 const {grammarHanja,grammarGloss,lessonGrammar,ruleName,grammarText}=vm.runInNewContext(
@@ -198,6 +198,13 @@ for(const lesson of lessons)checkLesson(lesson)
 const {buildVocabulary,wordExamples,wordPrompts,wordHanja,hanjaCharacters,meaningLinks,koreanFamilies,grammarFamilies,borrowingGroups}=vm.runInNewContext(
   '({buildVocabulary,wordExamples,wordPrompts,wordHanja,hanjaCharacters,meaningLinks,koreanFamilies,grammarFamilies,borrowingGroups})',renderer)
 const courseWords=buildVocabulary(lessons)
+const exampleKey=vm.runInNewContext('exampleKey',renderer)
+for(const [surface,sentence,key] of [
+  ["눈을","눈을 감으면 눈물이 나요.","눈#eye"],
+  ["눈을","눈을 모아서 눈사람을 만들어요.","눈#snow"],
+  ["도서관에서는","도서관에서는 책을 읽어요.","도서관"],
+  ["기다려요","친구를 기다려요.","기다리다"]
+])assert.equal(exampleKey(surface,sentence,lessons[0]),key)
 const dialogueEntry=vm.runInNewContext('dialogueEntry',renderer)
 for(const lesson of lessons){
   for(const section of lesson.sections)for(const block of section.blocks){

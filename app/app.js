@@ -102,9 +102,9 @@ function sectionPage(){
     '<div class="actions">'+(section?btn("section","Previous","secondary",section-1):"")+
     btn("complete",icon("check",19)+(last?(state.quiz?.finished?"Finish & see results":"Finish & take quiz"):(complete?"Continue":"Mark complete & continue")),"primary")+'</div></article></div>'
 }
-function renderExample([ko,en,roles=[]],owner=lesson){
+function renderExample([ko,en,roles=[]],owner=lesson,id){
   const parts=ko.split(/\s+/).map((part,i)=>koreanTokens(escapeHTML(part),k=>word(k,roles[i]||"plain")))
-  return '<div class="example"><div><div class="korean">'+parts.join(" ")+'</div><div class="meaning">'+prose(en)+'</div>'+guide(ko,owner)+'</div>'+listen(ko)+'</div>'
+  return '<div class="example"><div><div class="korean">'+parts.join(" ")+'</div>'+sentenceMeaning(ko,en,id,owner)+guide(ko,owner)+'</div>'+listen(ko)+'</div>'
 }
 function roleTile([role,ko,en,art,label=role]){
   const img=art?'<img src="'+attr(art.includes("/")?art:"assets/"+art+".svg")+'" alt="">':""
@@ -143,7 +143,7 @@ function blockHTML(b,i){
     case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+prose(b.text)+'</p>'
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+prose(b.text)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
-    case "examples":return b.rows.map(row=>renderExample(row)).join("")
+    case "examples":return b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j)).join("")
     case "syllables":return syllableDiagram(b.words,v??0,i)
     case "letters":return b.rows.map(([letter,ko,hint])=>
       '<div>'+word(letter)+speakBtn(ko,'<span lang="ko">'+escapeHTML(ko)+'</span>'+icon("sound",15),"text-btn")+
@@ -152,7 +152,7 @@ function blockHTML(b,i){
       const parts=v?b.swap.map(j=>b.parts[j]):b.parts
       const ko=parts.map(p=>p[1]).join(" ")+"."
       return '<div class="diagram-row">'+parts.map(roleTile).join(icon("plus",23))+'</div>'+
-        '<div class="demo-actions">'+sentence(ko)+'<span>'+escapeHTML(b.translation)+'</span>'+
+        '<div class="demo-actions">'+sentence(ko)+sentenceMeaning(ko,b.translation,"diagram-"+i,lesson)+
         (b.swap?btn("swap",icon("swap",18)+(v?"Reset order":"Swap order"),"text-btn",i,'aria-pressed="'+!!v+'"'):"")+'</div>'+
         (v?'<p class="swap-note" role="status">'+prose(b.note)+'</p>':"")+guide(ko)
     }
@@ -172,7 +172,7 @@ function blockHTML(b,i){
       const en=(!selected[0]&&b.implicit?b.implicit+" ":"")+b.english.filter(j=>selected[j]).map(j=>b.parts[j][2]).join(" ")+"."
       return '<div class="chips">'+b.parts.map(([role,k,en],j)=>b.core.includes(j)?"":btn("build",(selected[j]?icon("check",16):icon("plus",16))+role,selected[j]?"on":"",i+"-"+j,'aria-pressed="'+selected[j]+'"')).join("")+'</div>'+
       '<div class="built">'+b.parts.map(([role,k,en],j)=>selected[j]?'<div class="'+role+'">'+word(k)+'<small>'+escapeHTML(en)+'</small></div>':"").join("")+'</div>'+
-      '<div class="demo-actions">'+sentence(phrase)+'<span>'+escapeHTML(en)+'</span></div>'+guide(phrase)
+      '<div class="demo-actions">'+sentence(phrase)+sentenceMeaning(phrase,en,"builder-"+i,lesson)+'</div>'+guide(phrase)
     }
     case "sounds":return '<table><thead><tr><th>Written</th><th>Spoken</th><th>Meaning</th></tr></thead><tbody>'+b.rows.map(([a,c,t])=>'<tr><td>'+word(a)+'</td><td>['+speakBtn(a,c,"word subject","Hear ",'lang="ko"')+']</td><td>'+escapeHTML(t)+'</td></tr>').join("")+'</tbody></table>'
     default:return ""

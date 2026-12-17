@@ -488,8 +488,9 @@ nav{gap:clamp(12px,2vw,28px)}
 .dialogue:nth-child(odd)>b{background:var(--blue-wash);color:var(--blue)}
 .dialogue .listen,.sample .listen,.boundary>.word,.rule-sample .listen{margin-left:auto}
 .dialogue>div,.sample>div,.hear details,.scene-word{min-width:0}
-.dialogue details,.reading-guide{border:none;padding:0}
-.dialogue summary,.reading-guide summary{width:fit-content;color:var(--muted);font-size:.84rem;font-weight:400;gap:5px;padding:4px 0}
+.example>div{min-width:0;overflow-wrap:anywhere}
+.sentence-meaning,.dialogue details,.reading-guide{border:none;padding:0}
+.sentence-meaning summary,.dialogue summary,.reading-guide summary{width:fit-content;color:var(--muted);font-size:.84rem;font-weight:400;gap:5px;padding:4px 0}
 .dialogue details p,.practice p,.task p,.rules p{margin:8px 0}
 .dialogue summary:hover,.reading-guide summary:hover,.rule-name:hover{color:var(--green);text-decoration:underline}
 .guide-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.65;color:var(--guidance);padding:4px 0;font-size:1rem}

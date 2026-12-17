@@ -57,7 +57,11 @@ function buildVocabulary(lessons){
   for(const row of grammarFamilies)addGroup("Grammar",row)
   for(const row of borrowingGroups)addGroup("Borrowings",row)
   for(const l of lessons)for(const [kind,...row] of l.wordFamilies||[])addGroup(kind,row)
+  const exampleSenses=new Map()
   const addExample=(keys,ko,en)=>{
+    const senses=exampleSenses.get(ko)||new Set()
+    for(const key of keys)senses.add(key)
+    exampleSenses.set(ko,senses)
     for(const key of keys){
       const entry=words.get(key)
       if(!entry)continue
@@ -90,7 +94,7 @@ function buildVocabulary(lessons){
     f.common=f.kind==="Hanja"?!!learnerCounts[f.key]:f.kind==="Korean roots"&&f.members.length>=4
     f.search=[f.key,f.meaning,...f.readings,...f.members.flatMap(e=>[e.ko,e.en,e.hanja,e.variant])].join(" ").toLowerCase()
   }
-  return {words,families,byLesson,index}
+  return {words,families,byLesson,index,exampleSenses}
 }
 const vocabulary=buildVocabulary(window.HARU_LESSONS)
 const unitName=l=>l.number==="00"?lessonTranslation("Intro"):explanationLanguage==="zh-Hans"?"第 "+l.number+" 课":"Lesson "+l.number
@@ -163,26 +167,14 @@ function dialogueEntry(surface,owner){
   const key=owner.dialogueSenses?.[surface]??dialogueForms[surface]??surface
   return vocabulary.words.get(key)
 }
-function dialogueMeaning(sentence,blockIndex,rowIndex){
-  let wordIndex=0
-  return sentence.split(/([가-힣]+)/u).map(surface=>{
-    if(!/^[가-힣]+$/u.test(surface))return escapeHTML(surface)
-    const entry=dialogueEntry(surface,lesson)
-    if(!entry)return escapeHTML(surface)
-    let label=escapeHTML(surface)
-    if(entry.hanja){
-      // Keep particles and endings outside the annotation when the stem is visible.
-      const prefix=entry.ko.slice(0,entry.hanja.length)
-      const boundary=entry.form.startsWith(entry.hanja)&&surface.startsWith(prefix)?prefix.length:
-        surface.startsWith(entry.ko)?entry.ko.length:surface.length
-      label=escapeHTML(surface.slice(0,boundary))+'<span class="inline-hanja">['+escapeHTML(entry.hanja)+']</span>'+escapeHTML(surface.slice(boundary))
-    }
-    return btn("previewWord",label,"word meaning-word",entry.key,
-      'lang="ko" aria-haspopup="dialog" id="meaning-'+blockIndex+'-'+rowIndex+'-'+wordIndex+++'"')
-  }).join("")
-}
 function previewWord(trigger){
   const entry=vocabulary.words.get(trigger.dataset.value)
+  if(!entry){
+    const key=trigger.dataset.value
+    trigger.focus({preventScroll:true})
+    modal(key,'<a href="'+attr(dictionaryLink({ko:key,key}))+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(lessonTranslation("Korean Basic Dictionary"))+' ↗</a>')
+    return
+  }
   const note=entry.note||localRow(entry)?.hint||entry.occurrences[0]?.hint
   const example=entry.examples[0]
   trigger.focus({preventScroll:true})
@@ -272,7 +264,7 @@ function vocabPage(){
 function wordMeaning(entry,english=entry.en){
   return lessonLocales[explanationLanguage]?.meanings?.[entry.key]??english
 }
-function wordCard(entry,row){
+function wordCard(entry,row,familyExample=false){
   const local=localRow(entry)
   const current=row||local||entry.occurrences[0]||entry
   const {en,hint=""}=current
@@ -282,6 +274,7 @@ function wordCard(entry,row){
   return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry)+bookmark("v:"+entry.key,entry.ko)+'</div>'+
     '<div class="form-line"><strong>'+escapeHTML(wordMeaning(entry,en))+'</strong>'+wordForm(entry)+'</div>'+origin+
     (row&&note?'<div class="meaning">'+prose(note)+'</div>':"")+guide(entry.ko,current.l)+componentLinks(entry)+
+    (familyExample&&entry.examples.length?renderExample(entry.examples[0],current.l,"family-"+encodeURIComponent(entry.key)):"")+
     btn("wordPage",escapeHTML(lessonTranslation("Examples ({count}) & origins →").replace("{count}",entry.examples.length)),"text-btn open-word",entry.key,'aria-label="'+attr(entry.ko+" · "+wordMeaning(entry,en)+" · Examples and origins")+'"')+'</article>'
 }
 function familyCard(f){
@@ -349,7 +342,7 @@ function familyPage(f){
   return tagline(label)+'<div class="form-line"><h2 lang="ko">'+escapeHTML(lessonTranslation(f.key))+'</h2>'+
     f.readings.map(k=>word(k)+listen(k,17)).join(" / ")+'<strong>'+escapeHTML(familyMeaning(f))+'</strong></div>'+
     '<p class="small">'+escapeHTML(siteCount)+listLink+'</p>'+
-    meaningLink(f)+'<div id="word-list">'+f.members.map(e=>wordCard(e)).join("")+'</div>'
+    meaningLink(f)+'<div id="word-list">'+f.members.map(e=>wordCard(e,null,true)).join("")+'</div>'
 }
 function dictionaryLink(entry){
   const id=entry.id||dictionaryEntries[entry.key]
@@ -386,7 +379,7 @@ function wordPage(entry){
     (note&&note!==entry.hanja&&note!==origin?'<p>'+prose(note)+'</p>':"")+componentLinks(entry,true)+
     '<div class="word-sources">'+external("Korean Basic Dictionary",dictionaryLink(entry))+(source?external(source[0],source[1]):"")+'</div>'+
     (meanings.length?'<h3>Hanja with a similar meaning</h3><div class="components">'+meanings.map(f=>rootButton(f,true)).join("")+'</div>':"")+
-    '<h3>Examples</h3><div class="examples">'+examples.map(example=>renderExample(example,current.l)).join("")+'</div>'+
+    '<h3>Examples</h3><div class="examples">'+examples.map((example,j)=>renderExample(example,current.l,"entry-"+j)).join("")+'</div>'+
     (related.length?'<h3>Used together</h3><div class="chips">'+related.map(e=>btn("wordPage",wordLabel(e)+" · "+escapeHTML(wordMeaning(e)),"",e.key)).join("")+'</div>':"")+
     (links?'<h3>Open in a lesson</h3><div class="chips">'+links+'</div>':"")+'</article>'
 }
