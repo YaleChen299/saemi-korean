@@ -185,17 +185,21 @@ const sameOrder=(a,b)=>JSON.stringify(a)===JSON.stringify(b)
 function correctText(q){
   return q.solution || (q.tiles?q.order.map(i=>q.tiles[i]).join(" ")+".":q.options[q.answer])
 }
+// Translate whole labels before inserting counts so each language controls the word order.
+function quizLabel(template,values){
+  return escapeHTML(lessonTranslation(template).replace(/\{(\w+)\}/g,(_,key)=>values[key]))
+}
 function reviewPage(test){
   const wrong=test.results.filter(r=>!r.ok)
   const size=test.ids.length,score=size-wrong.length
   return '<section class="panel quiz-panel result"><img src="assets/saemi-icon.svg" width="80" height="80" alt="">'+
-    tagline(size===items.length?"Lesson quiz":"Review round")+'<h2>'+score+' / '+size+' correct</h2><p>'+
+    tagline(size===items.length?"Lesson quiz":"Review round")+'<h2>'+quizLabel('{score} / {total} correct',{score,total:size})+'</h2><p>'+
     (wrong.length?"Read the explanations below, then try the ones you missed.":"You got every question right in this round.")+
-    '</p><div class="chips">'+(wrong.length?btn("retry","Retry missed ("+wrong.length+")","primary"):"")+btn("restart","Retake full quiz","secondary")+btn("mode","Back to lesson","secondary","lesson")+'</div>'+
+    '</p><div class="chips">'+(wrong.length?btn("retry",quizLabel("Retry missed ({count})",{count:wrong.length}),"primary"):"")+btn("restart","Retake full quiz","secondary")+btn("mode","Back to lesson","secondary","lesson")+'</div>'+
     btn("library","Open course map","text-btn")+(state.best!==null?'<p class="small">Best full quiz score · '+state.best+' / '+items.length+'</p>':"")+
     '<h3>Review answers</h3>'+test.results.map((r,j)=>{
       const q=items[r.id]
-      return '<details '+(r.ok?'':'open')+'><summary class="'+(r.ok?'right':'wrong')+'">'+icon(r.ok?'check':'close',18)+'Question '+(j+1)+' · '+escapeHTML(q.category)+icon("down",16)+'</summary><p>'+prose(q.ask)+'</p>'+(q.line?'<p>'+prose(q.line)+'</p>':'')+
+      return '<details '+(r.ok?'':'open')+'><summary class="'+(r.ok?'right':'wrong')+'">'+icon(r.ok?'check':'close',18)+quizLabel('Question {number}',{number:j+1})+' · '+escapeHTML(lessonTranslation(q.category))+icon("down",16)+'</summary><p>'+prose(q.ask)+'</p>'+(q.line?'<p>'+prose(q.line)+'</p>':'')+
       (!r.ok?'<p>'+escapeHTML(lessonTranslation('Your answer ·'))+' '+prose(r.answer)+'</p>':'')+answerInfo(q)+'</details>'
     }).join("")+'</section>'
 }
@@ -215,7 +219,7 @@ function quizPage(){
     (q.line?'<div class="question-line">'+prose(q.line).replace("__",'<span class="blank" aria-label="blank"></span>')+(!q.line.includes("__")?listen(q.line):"")+'</div>':"")+
     (q.tiles?tileChoices(q,r):singleChoices(q,r))+
     (r?'<div role="status" class="feedback '+(r.ok?"good":"oops")+'"><strong>'+icon(r.ok?"check":"close",21)+(r.ok?"Correct!":"Here’s the answer")+'</strong>'+answerInfo(q)+'</div>':"")+
-    '<div class="actions">'+(test.index>0?btn("previousQ","Previous","secondary"):"")+
+    '<div class="actions">'+(test.index>0?btn("previousQ","Previous question","secondary"):"")+
     (r?btn("nextQ",questionNo===n?"See results":"Next question","primary"):btn("check","Check answer","primary","",canSubmit?"":"disabled"))+'</div></section>'
 }
 function singleChoices(q,r){
