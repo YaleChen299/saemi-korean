@@ -236,7 +236,7 @@ function vocabPage(){
   }
   const roots=vocabTab==="roots",local=vocabTab==="local"
   const categories=local?["All",...new Set(lesson.words.map(row=>row[2])),"Saved"]:
-    roots?["All","Common roots","Hanja","Korean roots","Borrowings","Grammar"]:["All","Extra words","Sino-Korean","Mixed formation","Native Korean","Loanword","Grammar"]
+    roots?["All","Common roots","Hanja","Korean roots","Borrowings","Grammar"]:["All","Saved","Extra words","Sino-Korean","Mixed formation","Native Korean","Loanword","Grammar"]
   const help=!roots?"Tap Korean to listen. Open a word for examples, origins and related words.":
     category==="Common roots"?"Each Hanja appears in at least eight words across levels A and B of the NIKL learner list. Each Korean root connects at least four words here.":
     "Choose a family to explore related words. Try Common roots to start with characters and roots you’ll see often."
@@ -288,7 +288,7 @@ function renderWords(append=false){
     rows=matches.map(familyCard)
   }else if(vocabTab==="course"){
     total=vocabulary.words.size
-    const matches=[...vocabulary.words.values()].filter(e=>(!category||category===e.origin||(category==="Extra words"&&e.extra))&&wordMatch(e))
+    const matches=[...vocabulary.words.values()].filter(e=>(!category||(category==="Saved"&&savedWords.has(e.key))||category===e.origin||(category==="Extra words"&&e.extra))&&wordMatch(e))
     const rank=e=>e.ko===term?0:e.hanja.includes(term)||e.ko.includes(term)||e.en.toLowerCase().includes(term)?1:2
     if(term)matches.sort((a,b)=>rank(a)-rank(b))
     matchCount=matches.length
