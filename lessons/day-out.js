@@ -1,4 +1,4 @@
-// Haru Korean · Unit 24
+// 새미 · Unit 24
 window.HARU_LESSONS.push({
   scene: [["camera", "사진", "photography"], ["ticket", "입장료", "admission"], ["cup", "음료", "drink"]],
   id: "day-out",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "서울에서 보낸 하루",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

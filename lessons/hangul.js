@@ -10,7 +10,7 @@ window.HARU_LESSONS.push({
     {
       label:"Your first word", title:"Read your first word",
       blocks:[
-        {type:"text",text:"The **Haru** in Haru Korean is 하루, meaning “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?"},
+        {type:"text",text:"The word 하루 means “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?"},
         {type:"syllables",words:[
           ["하루","a day","ha ru","day"],["나무","tree","na mu","tree"],["바다","sea","ba da","sea"]
         ]},
@@ -110,7 +110,7 @@ window.HARU_LESSONS.push({
     }
   ],
   words:[
-    ["하루","a day","Nouns","Native Korean · one day, as in the name Haru"],
+    ["하루","a day","Nouns","Native Korean · one day"],
     ["나무","tree, wood","Nouns","Native Korean · 나 + 무 are its two syllables"],
     ["바다","sea","Nouns","Native Korean · both syllables use ㅏ"],
     ["우유","milk","Nouns","牛乳 · cow + milk"],

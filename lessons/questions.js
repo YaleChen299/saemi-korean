@@ -1,4 +1,4 @@
-// Haru Korean · Unit 07
+// 새미 · Unit 07
 window.HARU_LESSONS.push({
   scene: [["book", "노트", "notebook"], ["pen", "연필", "pencil"], ["bag", "가방", "bag"]],
   id: "questions",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "의문사와 지시 표현",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [
@@ -57,14 +57,14 @@ window.HARU_LESSONS.push({
       label: "Try it",
       title: "Change seats",
       blocks: [
-        {"type": "text", "text": "Haru has a notebook. The sparrow has a pencil. A bag is across the room. Change who speaks, then name an object."},
+        {"type": "text", "text": "The tiger has a notebook. The sparrow has a pencil. A bag is across the room. Change who speaks, then name an object."},
         {
           type: "practice",
           kind: "questions",
           rows: [
-            ["Haru · notebook", "Haru speaks", "이 노트예요.", "This notebook, next to me."],
+            ["Tiger · notebook", "Tiger speaks", "이 노트예요.", "This notebook, next to me."],
             ["Sparrow · notebook", "The sparrow speaks", "그 노트예요.", "That notebook, next to you."],
-            ["Haru · pencil", "Haru speaks", "그 연필이에요.", "That pencil, next to you."],
+            ["Tiger · pencil", "Tiger speaks", "그 연필이에요.", "That pencil, next to you."],
             ["Sparrow · pencil", "The sparrow speaks", "이 연필이에요.", "This pencil, next to me."],
             ["Either · bag", "Far from both", "저 가방이에요.", "That bag over there."],
             ["From memory", "The notebook you mentioned is out of sight.", "그 노트는 얼마예요?", "How much is that notebook? Prior mention is enough."]

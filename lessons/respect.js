@@ -1,6 +1,6 @@
-// Haru Korean · Unit 13
+// 새미 · Unit 13
 window.HARU_LESSONS.push({
-  scene: [["haru", "학생", "student"], ["book", "연구실", "office"], ["pen", "선생님", "teacher"]],
+  scene: [["tiger", "학생", "student"], ["book", "연구실", "office"], ["pen", "선생님", "teacher"]],
   id: "respect",
   version: 1,
   number: "13",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "높임 표현과 말투",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

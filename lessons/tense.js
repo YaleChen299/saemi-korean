@@ -1,4 +1,4 @@
-// Haru Korean · Unit 03
+// 새미 · Unit 03
 window.HARU_LESSONS.push({
   scene: [["day", "어제", "yesterday"], ["clock", "지금", "now"], ["book", "읽다", "read"]],
   id: "tense",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "시제와 동작의 진행",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

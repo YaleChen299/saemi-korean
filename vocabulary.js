@@ -155,7 +155,7 @@ function vocabPage(){
     '<div class="vocab-tabs" role="group" aria-label="Browse vocabulary">'+tabs+'</div>'
   if(vocabDetail){
     const prev=vocabTrail.at(-1)
-    const label=prev.from==="lesson"?"Lesson":prev.detail?
+    const label=prev.from==="about"?"About this course":prev.from==="lesson"?"Lesson":prev.detail?
       (prev.detail.kind==="family"?prev.detail.key:vocabulary.words.get(prev.detail.key).ko):vocabTabs[vocabTab]
     return header+btn("wordBack","← Back to "+escapeHTML(label),"text-btn vocab-back")+'<div id="word-detail"></div></section>'
   }

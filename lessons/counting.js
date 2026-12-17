@@ -1,4 +1,4 @@
-// Haru Korean · Unit 08
+// 새미 · Unit 08
 window.HARU_LESSONS.push({
   scene: [["cup", "커피", "coffee"], ["bun", "빵", "bread"], ["card", "가격", "price"]],
   id: "counting",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "수와 단위 명사",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

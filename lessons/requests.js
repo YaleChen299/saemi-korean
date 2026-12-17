@@ -1,4 +1,4 @@
-// Haru Korean · Unit 11
+// 새미 · Unit 11
 window.HARU_LESSONS.push({
   scene: [["roll", "김밥", "gimbap"], ["cup", "물", "water"], ["bag", "포장", "takeaway"]],
   id: "requests",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "주문과 부탁",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

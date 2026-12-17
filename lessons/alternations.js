@@ -1,4 +1,4 @@
-// Haru Korean · Unit 04
+// 새미 · Unit 04
 window.HARU_LESSONS.push({
   scene: [["tree", "공원", "park"], ["note", "음악", "music"], ["sky", "춥다", "cold"]],
   id: "alternations",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "불규칙 활용과 어간의 변화",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

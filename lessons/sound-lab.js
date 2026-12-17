@@ -1,4 +1,4 @@
-// Haru Korean · Unit 23
+// 새미 · Unit 23
 window.HARU_LESSONS.push({
   scene: [["soup", "국물", "broth"], ["flower", "꽃", "flower"], ["petal", "꽃잎", "petal"]],
   id: "sound-lab",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "음운 변동과 연음",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

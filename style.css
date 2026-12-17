@@ -1,4 +1,4 @@
-/* Haru Korean. Palette, type, shell */
+/* 새미. Palette, type, shell */
 @font-face{font-family:Rubik;src:url(assets/Rubik-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:Rubik;src:url(assets/Rubik-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
 :root{
@@ -623,3 +623,19 @@ nav{gap:clamp(12px,2vw,28px)}
 .progress-field{display:grid;gap:.4rem;margin:1rem 0}.progress-field input,.progress-field textarea{box-sizing:border-box;width:100%;min-width:0;padding:.65rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.5rem}.progress-field textarea{overflow-wrap:anywhere}
 
 .progress-qr{display:block;width:min(100%,380px);height:auto;margin:0 auto;image-rendering:pixelated}#progress-output>a{display:block;margin-top:1rem}
+
+footer div{flex-wrap:wrap}
+footer a{color:inherit;text-decoration:none}
+footer a:is(:hover,:focus-visible){color:var(--green);text-decoration:underline}
+.course-about{max-width:48rem;margin:1.5rem auto;padding:clamp(1.1rem,4vw,3rem);color:var(--copy);line-height:1.7}
+.course-about img{display:block;width:min(100%,20rem);height:auto;margin:0 auto 2rem;border-radius:14px}
+.course-about h1,.course-about h2{color:var(--ink);line-height:1.25}
+.course-about h1{font-size:clamp(1.6rem,4vw,2.4rem)}
+.course-about h2{margin:1.7rem 0 .6rem;font-size:1.25rem}
+.course-about p{margin:.6rem 0}
+.course-about .actions{justify-content:flex-start;flex-wrap:wrap}
+:root{--logo-ink:#18627c}
+:root[data-theme="dark"]{--logo-ink:#99d7e8}
+.brand,.course-about h1{color:var(--logo-ink)}
+.course-about .saemi-dark,:root[data-theme="dark"] .course-about .saemi-light{display:none}
+:root[data-theme="dark"] .course-about .saemi-dark{display:block}

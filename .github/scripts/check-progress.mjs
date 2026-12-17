@@ -18,9 +18,12 @@ export async function checkProgress(library){
   vm.runInContext(fs.readFileSync(file,'utf8'),context)
   const {id,version}=library[0]
   const row=[id,version,0,[0],['w0'],null,{},null]
-  const plain=json=>'#haru-progress=1.'+Buffer.from(JSON.stringify(json)).toString('base64url')
-  const gzip=text=>'#haru-progress=2.'+gzipSync(text).toString('base64url')
+  const plain=json=>'#saemi-progress=1.'+Buffer.from(JSON.stringify(json)).toString('base64url')
+  const gzip=text=>'#saemi-progress=2.'+gzipSync(text).toString('base64url')
   for(const fragment of [plain([id,[row]]),gzip(JSON.stringify([id,[row]]))]){
+    await context.previewProgress(fragment.replace("#saemi-progress=","#haru-progress="))
+    assert.ok(emptyDialog.open)
+    emptyDialog.close()
     await context.previewProgress(fragment)
     assert.ok(emptyDialog.open)
     emptyDialog.close()
@@ -28,7 +31,7 @@ export async function checkProgress(library){
   }
   for(const fragment of [plain([id,[row,row]]),plain([id,[[...row,'extra']]]),
     plain([id,[[id,version,0,[],['w0','w0'],null,{},null]]]),
-    gzip(' '.repeat(100001)), '#haru-progress=2.invalid']){
+    gzip(' '.repeat(100001)), '#saemi-progress=2.invalid']){
     location.hash=fragment
     location.href='https://example.org/korean/'+fragment
     message=''

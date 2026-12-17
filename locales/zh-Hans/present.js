@@ -3,7 +3,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "present": "当前",
   "Everyday verbs": "日常动词",
   "& polite endings": "与礼貌词尾",
-  "Haru reads with a sparrow on a spring hillside in Seoul.": "春天，Haru 和一只麻雀在首尔的山坡上看书。",
+  "A tiger reads with a sparrow on a spring hillside in Seoul.": "春天，一只老虎和一只麻雀在首尔的山坡上看书。",
   "Conversation": "对话",
   "What do you do in the morning?": "你早上一般做什么？",
   "I drink coffee. I read books too.": "我喝咖啡，也看书。",

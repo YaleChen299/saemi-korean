@@ -1,4 +1,4 @@
-// Haru Korean · Unit 19
+// 새미 · Unit 19
 window.HARU_LESSONS.push({
   scene: [["bag", "가방", "bag"], ["eyes", "찾다", "look for"], ["book", "읽는 책", "current book"]],
   id: "descriptions",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "명사를 꾸미는 표현",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

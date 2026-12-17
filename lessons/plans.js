@@ -1,4 +1,4 @@
-// Haru Korean · Unit 15
+// 새미 · Unit 15
 window.HARU_LESSONS.push({
   scene: [["ticket", "표", "ticket"], ["day", "토요일", "Saturday"], ["card", "예매", "booking"]],
   id: "plans",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "계획과 제안",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

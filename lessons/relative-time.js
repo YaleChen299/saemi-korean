@@ -1,4 +1,4 @@
-// Haru Korean · Unit 20
+// 새미 · Unit 20
 window.HARU_LESSONS.push({
   scene: [["book", "소설", "novel"], ["clock", "지금", "now"], ["day", "다음", "next"]],
   id: "relative-time",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "관형절의 시간 표현",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

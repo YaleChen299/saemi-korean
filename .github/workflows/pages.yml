@@ -1,4 +1,4 @@
-name: Check and publish Haru Korean
+name: Check and publish 새미
 
 on:
   push:

@@ -1,4 +1,4 @@
-// Haru Korean · Unit 22
+// 새미 · Unit 22
 window.HARU_LESSONS.push({
   scene: [["hill", "등산", "hiking"], ["sky", "날씨", "weather"], ["camera", "사진", "photo"]],
   id: "experience",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "시도와 경험",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

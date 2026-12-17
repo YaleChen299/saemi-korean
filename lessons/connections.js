@@ -1,4 +1,4 @@
-// Haru Korean · Unit 16
+// 새미 · Unit 16
 window.HARU_LESSONS.push({
   scene: [["umbrella", "우산", "umbrella"], ["shop", "카페", "café"], ["book", "공부", "study"]],
   id: "connections",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "연결 표현과 이유",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

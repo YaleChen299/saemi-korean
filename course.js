@@ -83,7 +83,7 @@ function practice(b,i,s={}){
     }
     case "places":{
       const names=["역","은행","카페","도서관"]
-      return '<div class="campus">'+names.map((t,j)=>action("x",j,(j===x?'<img src="assets/haru.svg" alt="Haru">':"")+t,j===x?"primary":"secondary",'aria-pressed="'+(j===x)+'"')).join("")+'</div>'+
+      return '<div class="campus">'+names.map((t,j)=>action("x",j,(j===x?'<img src="assets/saemi-icon.svg" alt="">':"")+t,j===x?"primary":"secondary",'aria-pressed="'+(j===x)+'"')).join("")+'</div>'+
         choices("What are you doing?","y",["Going there","Already there","Studying there"])+
         panel(line(names[x]+["에 가요.","에 있어요.","에서 공부해요."][y],["Destination","Location","Activity site"][y]))
     }

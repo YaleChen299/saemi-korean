@@ -1,6 +1,9 @@
 // A versioned snapshot. Store answer indices and reconstruct answer text from the lesson.
-const progressPrefix="#haru-progress=1."
-const compressedPrefix="#haru-progress=2."
+const progressMarker="#saemi-progress="
+const legacyMarker="#haru-progress="
+const isProgressHash=hash=>hash.startsWith(progressMarker)||hash.startsWith(legacyMarker)
+const progressPrefix=progressMarker+"1."
+const compressedPrefix=progressMarker+"2."
 const maxProgressSize=100000
 let pendingProgress=null
 let previewRequest=0
@@ -35,8 +38,10 @@ async function decodeProgress(hash){
   const valid=condition=>{if(!condition)throw Error("Invalid progress")}
   const index=(n,size)=>Number.isInteger(n)&&n>=0&&n<size
   const indices=(list,size)=>Array.isArray(list)&&list.length<=size&&new Set(list).size===list.length&&list.every(n=>index(n,size))
+  valid(hash.length<maxProgressSize)
+  if(hash.startsWith(legacyMarker))hash=progressMarker+hash.slice(legacyMarker.length)
   const compressed=hash.startsWith(compressedPrefix)
-  valid((compressed||hash.startsWith(progressPrefix))&&hash.length<maxProgressSize)
+  valid(compressed||hash.startsWith(progressPrefix))
   const data=hash.slice(progressPrefix.length)
   valid(/^[A-Za-z0-9_-]+$/.test(data))
   let bytes=Uint8Array.from(atob(data.replace(/-/g,"+").replace(/_/g,"/")),c=>c.charCodeAt(0))
@@ -134,7 +139,7 @@ async function showProgressLinks(){
   const snapshot=await progressFragment()
   if(!out.isConnected)return
   const backup=document.createElement("a")
-  backup.download="haru-progress.txt"
+  backup.download="saemi-progress.txt"
   backup.href="data:text/plain;charset=utf-8,"+encodeURIComponent(snapshot)
   backup.textContent=lessonTranslation("Download progress file")
   const base=progressAddress()
@@ -162,7 +167,7 @@ function progressReadFailed(){
   pendingProgress=null
   $("#dialog").close()
   notify("Couldn't read that progress. Nothing was imported.")
-  if(location.hash.startsWith("#haru-progress=")){
+  if(isProgressHash(location.hash)){
     const plainURL=new URL(location.href)
     plainURL.hash=""
     try{history.replaceState(history.state,"",plainURL)}
@@ -173,7 +178,7 @@ async function previewProgress(source){
   const request=++previewRequest
   const hash=typeof source==="string"?source:location.hash
   pendingProgress=null
-  if(!hash.startsWith("#haru-progress="))return
+  if(!isProgressHash(hash))return
   try{
     const decoded=await decodeProgress(hash)
     if(request!==previewRequest)return
@@ -219,7 +224,7 @@ document.addEventListener("change",async event=>{
     if(file.size>maxProgressSize)throw Error()
     const hash=(await file.text()).trim()
     if(request!==previewRequest)return
-    if(!hash.startsWith("#haru-progress="))throw Error()
+    if(!isProgressHash(hash))throw Error()
     await previewProgress(hash)
   }catch{if(request===previewRequest)progressReadFailed()}
 })

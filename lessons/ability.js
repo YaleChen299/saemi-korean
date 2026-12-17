@@ -1,4 +1,4 @@
-// Haru Korean · Unit 14
+// 새미 · Unit 14
 window.HARU_LESSONS.push({
   scene: [["hill", "클라이밍", "climbing"], ["day", "수업", "class"], ["clock", "연습", "practice"]],
   id: "ability",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "희망과 능력",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

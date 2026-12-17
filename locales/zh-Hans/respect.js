@@ -1,5 +1,5 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
-  "haru": "韩鲁",
+  "tiger": "老虎",
   "Politeness": "礼貌",
   "& respect": "尊重",
   "Where is the professor now?": "教授现在在哪儿？",

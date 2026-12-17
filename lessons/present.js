@@ -1,4 +1,4 @@
-// Haru Korean · Unit 01
+// 새미 · Unit 01
 window.HARU_LESSONS.push({
   scene: [["cup", "커피", "coffee"], ["book", "책", "book"], ["pen", "쓰다", "write"]],
   id: "present",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "해요체와 기본 활용",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

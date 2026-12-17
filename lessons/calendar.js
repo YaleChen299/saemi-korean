@@ -1,4 +1,4 @@
-// Haru Korean · Unit 09
+// 새미 · Unit 09
 window.HARU_LESSONS.push({
   scene: [["day", "요일", "weekday"], ["clock", "오후", "afternoon"], ["book", "수업", "class"]],
   id: "calendar",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "날짜와 시간",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

@@ -1,4 +1,4 @@
-// Haru Korean · Unit 12
+// 새미 · Unit 12
 window.HARU_LESSONS.push({
   scene: [["clock", "세 시", "three o’clock"], ["shop", "카페", "café"], ["cup", "두 잔", "two cups"]],
   id: "meeting",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "수업 후의 약속",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

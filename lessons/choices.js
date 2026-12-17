@@ -1,4 +1,4 @@
-// Haru Korean · Unit 21
+// 새미 · Unit 21
 window.HARU_LESSONS.push({
   scene: [["tree", "나무", "tree"], ["shop", "카페", "café"], ["cup", "커피", "coffee"]],
   id: "choices",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "비교와 선택",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

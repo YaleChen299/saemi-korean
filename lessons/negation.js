@@ -1,4 +1,4 @@
-// Haru Korean · Unit 06
+// 새미 · Unit 06
 window.HARU_LESSONS.push({
   scene: [["train", "버스", "bus"], ["clock", "시간", "time"], ["day", "약속", "meeting"]],
   id: "negation",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "부정 표현과 첫 복습",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

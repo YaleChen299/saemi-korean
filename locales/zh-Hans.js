@@ -126,7 +126,7 @@ lessonLocales["zh-Hans"] = {
   },
   "lessons": {
     "hangul": {
-      "The **Haru** in Haru Korean is 하루, meaning “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?": "“Haru”来自 하루，意为“一天”。韩文字母 한글 按音节拼成方块，每个方块代表一个音节。你能听出 하루 的两拍吗？",
+      "The word 하루 means “a day.” In 한글 (Hangul), the Korean alphabet, each square block is **one syllable**. Can you hear both beats in 하루?": "하루 的意思是“一天”。韩文字母 한글 按音节拼成方块，每个方块代表一个音节。你能听出 하루 的两拍吗？",
       "Tap 하, then 루. Say the two sounds together before you play 하루. Switch to 나무 or 바다 and try again.": "先点 하，再点 루。把两个音连起来读，再播放 하루 对照。换成 나무 或 바다 再试一次。",
       "Where do the letters go?": "字母写在哪里？",
       "Read the blocks from left to right. Inside a block, start with the consonant. The shape of the vowel tells you where to look next.": "从左往右读音节块。每个音节先读开头的辅音，再根据元音的形状找到它的位置。",
@@ -286,7 +286,7 @@ lessonLocales["zh-Hans"] = {
       "Keep the predicate and replace the missing information. Ask 언제 for time, 왜 for a reason, 어떻게 for method and 어디 for place. A subject 누구 + 가 contracts to 누가. The object 누구를 stays intact.": "保留谓语，把未知信息换成疑问词。언제 问时间，왜 问原因，어떻게 问方法，어디 问地点。主语 누구 + 가 缩合成 누가，宾语 누구를 保持原形。",
       "Use 이 by the speaker, 그 by the listener or for something already mentioned, and 저 far from both. Place these before a noun or combine them with 것. 이것은, 이것이 and 이것을 often become 이건, 이게 and 이걸. Ask 몇 with a counter and 얼마 for price.": "이 指说话人近处，그 指听话人近处或已提到的事物，저 指远离双方的事物。放在名词前或与 것 结合。이것은、이것이、이것을 常缩为 이건、이게、이걸。몇 配量词问数量，얼마 问价格。",
       "문구점 ends with 店, a shop. 文具 refers to stationery. The same 店 appears in 서점 (書店), a bookstore.": "문구점（文具店）中的 점（店）表示商店，서점（書店）也有这个字。",
-      "Haru has a notebook. The sparrow has a pencil. A bag is across the room. Change who speaks, then name an object.": "Haru 有笔记本，小麻雀有铅笔，包在房间另一头。交换说话人，再选指示词说出物品。",
+      "The tiger has a notebook. The sparrow has a pencil. A bag is across the room. Change who speaks, then name an object.": "小老虎有笔记本，小麻雀有铅笔，包在房间另一头。交换说话人，再选指示词说出物品。",
       "Find the form that means “who” as the subject.": "找出作主语时表示“谁”的形式。",
       "At the stationery shop": "在文具店",
       "Find the gap": "找出未知信息",

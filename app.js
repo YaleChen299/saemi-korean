@@ -29,6 +29,10 @@ function renderHero(){
   $("#hero").style.setProperty("--sky",lesson.sky||"#d7f5e8")
 }
 function render(){
+  if(aboutNavigationReady){
+    if(mode==="about"&&!location.hash)history.replaceState(null,"","#about")
+    if(mode!=="about"&&location.hash==="#about")history.replaceState(null,"",location.href.split("#")[0])
+  }
   stopSound()
   $("#status").classList.remove("show")
   $("#tabs").innerHTML=btn("library",icon("grid",19)+"Course","","",'aria-haspopup="dialog"')+[["lesson","book","Lesson"],["vocab","cards","Vocabulary"],["quiz","quiz","Quiz"]].map(([id,ic,name])=>
@@ -37,13 +41,14 @@ function render(){
   if(mode==="lesson"){renderHero();study.innerHTML=sectionPage()}
   else{
     $("#hero").innerHTML=""
-    if(mode==="vocab"){study.innerHTML=vocabPage();renderWords()}
+    if(mode==="about")study.innerHTML=aboutPage()
+    else if(mode==="vocab"){study.innerHTML=vocabPage();renderWords()}
     else{if(!state.quiz)resetQuiz();study.innerHTML=quizPage()}
   }
   translateView($("#tabs"))
   translateView($("#hero"))
   translateView(study)
-  document.title="Haru Korean · "+lessonDisplayTitle(lesson)
+  document.title=mode==="about"?"새미 · "+lessonTranslation("About this course"):"새미 · "+lessonDisplayTitle(lesson)
 }
 function jump(top=false){
   if(top || window.scrollY<20 && mode==="lesson"&&section===0)window.scrollTo(0,0)
@@ -183,7 +188,7 @@ function correctText(q){
 function reviewPage(test){
   const wrong=test.results.filter(r=>!r.ok)
   const size=test.ids.length,score=size-wrong.length
-  return '<section class="panel quiz-panel result"><img src="assets/haru.svg" width="80" height="80" alt="">'+
+  return '<section class="panel quiz-panel result"><img src="assets/saemi-icon.svg" width="80" height="80" alt="">'+
     tagline(size===items.length?"Lesson quiz":"Review round")+'<h2>'+score+' / '+size+' correct</h2><p>'+
     (wrong.length?"Read the explanations below, then try the ones you missed.":"You got every question right in this round.")+
     '</p><div class="chips">'+(wrong.length?btn("retry","Retry missed ("+wrong.length+")","primary"):"")+btn("restart","Retake full quiz","secondary")+btn("mode","Back to lesson","secondary","lesson")+'</div>'+
@@ -277,7 +282,7 @@ function sources(){
   const institute="National Institute of Korean Language"
   if(!refs.some(r=>r[2].includes("regltn_code=0002")))refs.push([institute,"Standard pronunciation rules, Part 2","https://www.korean.go.kr/kornorms/m/m_regltn.do?regltn_code=0002"])
   if(lesson.id==="particles")refs.push([institute,"Pronunciation of 열심히","https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mcfaq_seq=8377&mn_id="])
-  modal("Lesson notes",'<p>Haru Korean · '+escapeHTML(unitName(lesson))+'</p><p>Your bookmarks and quiz progress stay in this browser when it allows local storage. They are separate for each lesson and each site address.</p>'+
+  modal("Lesson notes",'<p>새미 · '+escapeHTML(unitName(lesson))+'</p><p>Your bookmarks and quiz progress stay in this browser when it allows local storage. They are separate for each lesson and each site address.</p>'+
     grammarNotes(lesson)+
     (refs.length?'<h3>References</h3>'+refs.map(([author,title,url])=>'<p><a rel="noopener noreferrer" target="_blank" href="'+attr(url)+'">'+escapeHTML(title)+'</a><br><span class="small">'+escapeHTML(author)+'</span></p>').join(""):"")+
     '<p class="small">Rubik by Hubert &amp; Fischer · <a href="assets/OFL.txt" target="_blank" rel="noopener">SIL Open Font License</a></p>')
@@ -392,8 +397,21 @@ document.addEventListener("keydown",e=>{
   stopSound();soundPanel(false);$("#status").classList.remove("show")
 })
 window.addEventListener("pagehide",stopSound)
+let aboutNavigationReady=false
+let beforeAbout="lesson"
+function routeAbout(){
+  if(location.hash==="#about"){
+    if(mode!=="about")beforeAbout=mode
+    view("about",section,true)
+  }else if(mode==="about"){
+    mode=beforeAbout;render();jump(true)
+  }
+}
 renderSiteLanguage()
 start(loadLocal("last",""),false)
 
+aboutNavigationReady=true
+window.addEventListener("hashchange",routeAbout)
+routeAbout()
 window.addEventListener("hashchange",previewProgress)
 previewProgress()

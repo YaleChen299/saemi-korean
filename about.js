@@ -1,0 +1,44 @@
+// Each paragraph is written for its own audience; Korean study examples are shared.
+const aboutCopy={
+  "zh-Hans":{
+    title:"从你熟悉的汉字出发，学韩语。",
+    intro:"你已经认识“学”。在韩语里，这个字写作「學」，读作 학。遇到 학교（學校，学校）和 학생（學生，学生），你就有了一个认词的线索：两个词都从 학 开头，也都和学习有关。",
+    family:"顺着一个字，多认识几个词",
+    familyText:"先看「學」：학교 是学习的地方，학생 是学习的人。再换条路，从 학생 的「生」走到 생일（生日）。同一个 생，在这两个词里分别对应“学生”的“生”和“出生”的“生”。点开下面的字，看看它还能带你找到哪些词。",
+    familyLink:"看看「學」字词",nextLink:"看看「生」字词",
+    sound:"认出了字，再听听整个词",
+    soundText:"先试着念念 학교 和 학생，再点下面的韩文听一听。학교 读作 [학꾜]；학생 则读作 [학쌩]。两个词里，학 末尾的 ㄱ 都会让后面的辅音变成紧音。汉字帮你记住词义，听整词和例句能让你把它说出口。",
+    origin:"这些词又是从哪儿来的？",
+    originText:"碰到生词时，先问一句：它是怎么来的？比如 물 是韩语固有词，意思是“水”；수（水）则是汉字“水”的韩语读音。两者意思相关，来历不同。再比如 커피（咖啡）借自英语 coffee。词条里的例句让你看到这些词在日常对话里怎么用。",
+    brand:"새미 和那一小口泉水",
+    brandText:"샘 是韩语固有词，指泉眼。接上主格助词 이，샘이 连读成 [새미]。我们把这个读音写成名字「새미」。再看看 미：方方的 ㅁ 围出一池泉水，小水滴从水面探出头来。",
+    subtitleText:"副标题「어원 한 모금」里，어원（語源）是“词源”，한 모금 是喝水时的“一口”。合起来，可以理解成“抿一口词源”：今天弄懂一个字，下次遇到带这个字的新词，就多了一条线索。",
+    logo:"새미 标志：一颗小水滴从 미 的 ㅁ 里探出头来。副标题为 어원 한 모금。"
+  },
+  en:{
+    title:"Learn Korean through the characters you already know.",
+    intro:"If you read Chinese, you already know 学, meaning “study.” Its Korean Hanja form is 學 and its reading is 학. That gives you a foothold in 학교 (學校, school) and 학생 (學生, student). Both begin with 학, and both have something to do with learning.",
+    family:"Follow one character into another word",
+    familyText:"Start with 學. A 학교 is a place to learn and a 학생 is a person who learns. Now follow the second character in 학생. The same 생 (生) appears in 생일 (生日, birthday), this time in the sense of birth. Open either character to explore its family.",
+    familyLink:"Explore words with 學",nextLink:"Explore words with 生",
+    sound:"Listen to what happens inside the word",
+    soundText:"Try reading 학교 and 학생 aloud, then tap each word to listen. 학교 is pronounced [학꾜] and 학생 is pronounced [학쌩]. In both words, the final ㄱ of 학 makes the next consonant tense. The character helps you remember the meaning. Listening helps you recognize the whole word in conversation.",
+    origin:"Where else do words come from?",
+    originText:"물 is the native Korean word for water. 수 is the Korean reading of 水. They share a meaning and have different histories. 커피 (coffee) took another route into Korean, from English. Each vocabulary entry gives you examples so you can see how the word is used.",
+    brand:"The spring inside 새미",
+    brandText:"샘 is a native Korean word for a spring. Add the subject particle 이 and 샘이 sounds like [새미], which we chose as the spelling of the name. Look inside 미 in the logo: the square ㅁ holds a little pool, with a droplet peeking above the water.",
+    subtitleText:"The subtitle 어원 한 모금 means “a sip of etymology.” 어원 (語源) means word origin, and 한 모금 is a sip. One sip might be learning 學 today and recognizing it in a different word tomorrow.",
+    logo:"새미 logo with a droplet peeking out of the ㅁ in 미 and the subtitle 어원 한 모금"
+  }
+}
+function aboutPage(){
+  const copy=aboutCopy[explanationLanguage]||aboutCopy.en
+  return '<article class="panel course-about"><img class="saemi-light" src="assets/saemi-light.webp" width="800" height="533" alt="'+attr(copy.logo)+'"><img class="saemi-dark" src="assets/saemi-dark.webp" width="800" height="533" alt="'+attr(copy.logo)+'">'+
+    '<h1>'+copy.title+'</h1><p>'+copy.intro+'</p>'+
+    '<h2>'+copy.family+'</h2><p>'+copy.familyText+'</p><div class="actions">'+
+    btn("family",copy.familyLink,"secondary","學")+btn("family",copy.nextLink,"secondary","生")+'</div>'+
+    '<h2>'+copy.sound+'</h2><p>'+copy.soundText+'</p><div class="actions">'+
+    ["학교","학생"].map(word=>speakBtn(word,'<span lang="ko">'+word+'</span>'+icon("sound",17))).join("")+'</div>'+
+    '<h2>'+copy.origin+'</h2><p>'+copy.originText+'</p>'+
+    '<h2>'+copy.brand+'</h2><p>'+copy.brandText+'</p><p>'+copy.subtitleText+'</p></article>'
+}

@@ -1,4 +1,4 @@
-// Haru Korean · Unit 17
+// 새미 · Unit 17
 window.HARU_LESSONS.push({
   scene: [["camera", "사진", "photo"], ["ticket", "표", "ticket"], ["bag", "가방", "bag"]],
   id: "rules",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "조건, 허락, 의무",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

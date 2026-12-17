@@ -1,4 +1,4 @@
-// Haru Korean · Unit 10
+// 새미 · Unit 10
 window.HARU_LESSONS.push({
   scene: [["train", "역", "station"], ["book", "도서관", "library"], ["shop", "은행", "bank"]],
   id: "places",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "위치와 이동",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [

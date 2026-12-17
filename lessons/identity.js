@@ -1,4 +1,4 @@
-// Haru Korean · Unit 05
+// 새미 · Unit 05
 window.HARU_LESSONS.push({
   scene: [["bag", "가방", "bag"], ["card", "학생증", "student ID"], ["book", "제 책", "my book"]],
   id: "identity",
@@ -11,7 +11,7 @@ window.HARU_LESSONS.push({
   korean: "소개와 소유",
   art: "assets/spring.webp",
   sky: "#d7f5e8",
-  artAlt: "Haru reads with a sparrow on a spring hillside in Seoul.",
+  artAlt: "A tiger reads with a sparrow on a spring hillside in Seoul.",
   audio: {},
   speech: {},
   sections: [
