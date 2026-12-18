@@ -48,6 +48,7 @@ window.HARU_LESSONS.push({
             ["선생님께서 읽으십니다.", "The teacher is reading (formal)."]
           ]
         },
+        {type:"tip", title:"In conversation", text:"Read the last two lines to a classmate, then to an audience. The teacher is the same; what changes is your 말투, the way you speak."},
         {"type": "repair", "ask": "You are in the library. Choose a polite verb for your own location.", "answer": "저는 도서관에 있어요.", "why": "When the professor is there, say 교수님은 도서관에 계세요. The person whose location you describe has changed."}
       ]
     },

@@ -3,6 +3,7 @@ window.HARU_LESSONS.push({
   scene: [["cup", "커피", "coffee"], ["book", "책", "book"], ["pen", "쓰다", "write"]],
   id: "present",
   version: 1,
+  wordPromptAnswer: "공부 (工夫) is a noun. Add 하다 (to do) to form 공부하다 (to study). You hear this verb as 공부해요 in the example.",
   number: "01",
   level: "Beginner",
   minutes: 25,
@@ -45,7 +46,7 @@ window.HARU_LESSONS.push({
           text: "After a vowel the sounds can merge. 가 + 아요 gives 가요. 오 + 아요 gives 와요. In 읽어요, a consonant keeps the vowels apart. A final ㅡ often drops. Look back to choose 아 or 어. With no earlier vowel, use 어. Save 르 for Unit 04."
         },
         {"type": "examples", "rows": [["영화를 봐요.", "I watch a movie."], ["커피를 마셔요.", "I drink coffee."], ["써요.", "I write."], ["바빠요.", "I’m busy."], ["예뻐요.", "It’s pretty."]]},
-        {"type": "note", "title": "Word origins", "text": "工夫 means study in Korean. Add 하다 to make 공부하다. Japanese 工夫 often refers to ingenuity, so use the Korean context."},
+        {"type": "note", "title": "Word origins", "text": "In Korean, 공부 (工夫) means study. In Japanese, the same characters often refer to finding a clever way to do something."},
         {"type": "soundFocus", "words": ["읽다", "읽어요"]},
         {"type": "contrast", "chinese": "In 我喝咖啡 the drink comes last. In 커피를 마셔요, name the drink before the action.", "japanese": "Japanese 飲みます and Korean 마셔요 can both address a new classmate politely. For the Korean ending, look at the stem vowel."}
       ]

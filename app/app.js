@@ -104,9 +104,9 @@ let lookupNotes=loadLocal("lookup-notes",false)
 function sectionPage(){
   const s=lesson.sections[section]
   const complete=state.done.includes(section),last=section===lesson.sections.length-1
+  const families=sectionFamilyPrompts(lesson,s)
   return '<div class="columns">'+sidebar()+'<article class="panel lesson"><div class="heading"><h2 lang="'+attr(explanationLanguage)+'">'+escapeHTML(lessonTranslation(s.title))+'</h2>'+bookmark("s"+section,s.title)+'</div>'+
-    s.blocks.map((b,i)=>'<div class="block '+b.type+'" id="block'+i+'"'+(b.text?' lang="'+attr(explanationLanguage)+'"':'')+'>'+blockHTML(b,i)+'</div>').join("")+
-    (section===0?wordPrompt(lesson):"")+
+    s.blocks.map((b,i)=>'<div class="block '+b.type+'" id="block'+i+'"'+(b.text?' lang="'+attr(explanationLanguage)+'"':'')+'>'+blockHTML(b,i)+'</div>'+familyPromptGroup(families.filter(f=>f.index===i))).join("")+
     '<div class="actions">'+(section?btn("section","Previous","secondary",section-1):"")+
     btn("complete",icon("check",19)+(last?(state.quiz?.finished?"Finish & see results":"Finish & take quiz"):(complete?"Continue":"Mark complete & continue")),"primary")+'</div></article></div>'
 }

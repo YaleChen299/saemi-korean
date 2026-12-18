@@ -85,7 +85,7 @@ window.HARU_LESSONS.push({
       label: "Listen & speak",
       title: "Listen for the difference",
       blocks: [
-        {"type": "text", "text": "Compare clips 2 and 3. Which lets you skip an action and which forbids it? Check whether 안 comes before the action or after 하면, then repeat both without looking."},
+        {"type": "text", "text": "허락 means permission. Listen to clips 2 and 3. Which speaker gives you permission to skip an action, and which forbids the action? Check whether 안 comes before the action or after 하면, then repeat both without looking."},
         {"type": "ear", "rows": [["해도 돼요", "you may"], ["안 해도 돼요", "you don’t have to"], ["하면 안 돼요", "you mustn’t"], ["맡기다", "check a bag"]]},
         {
           type: "listeningQuiz",

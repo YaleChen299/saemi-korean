@@ -32,7 +32,7 @@ for(const [text,file] of Object.entries(clips)){
 const lessons=context.window.HARU_LESSONS
 assert.deepEqual(lessons.slice(0,25).map(l=>l.number),Array.from({length:25},(_,i)=>String(i).padStart(2,'0')),"Expected the Hangul introduction followed by Units 01–24")
 const renderer={...context,document:{querySelector:()=>null},lesson:lessons[0]}
-for(const file of ['app/ui.js','app/lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'pronunciation/sound.js','pronunciation/sound-rules.js','pronunciation/pronunciation.js','pronunciation/family-readings.js','app/course.js','vocabulary/word-data.js','vocabulary/word-examples.js','vocabulary/word-families.js','vocabulary/dialogue-words.js','vocabulary/sentence-meaning.js','vocabulary/vocabulary.js']){
+for(const file of ['app/ui.js','app/lesson-language.js','locales/zh-Hans.js',...scripts.filter(s=>s.startsWith('locales/zh-Hans/')),'pronunciation/sound.js','pronunciation/sound-rules.js','pronunciation/pronunciation.js','pronunciation/family-readings.js','app/course.js','vocabulary/word-data.js','vocabulary/word-examples.js','vocabulary/word-families.js','vocabulary/dialogue-words.js','vocabulary/sentence-meaning.js','vocabulary/vocabulary.js','vocabulary/section-families.js']){
   vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),renderer,{filename:file})
 }
 const {grammarHanja,grammarGloss,lessonGrammar,ruleName,grammarText}=vm.runInNewContext(
@@ -310,6 +310,62 @@ function checkWords(list){
   assert.ok(families.get("學").members.some(e=>e.ko==="학생"))
   assert.ok(!families.get("個").members.some(e=>e.key==="개"))
 }
+const grammarForms=vm.runInNewContext("familyGrammarForms",renderer)
+// Preserve every authored question and keep its anchor in visible teaching material in both languages.
+for(const lang of ["en","zh-Hans"]){
+  vm.runInNewContext("explanationLanguage="+JSON.stringify(lang),renderer)
+  const questions=new Set(),identities=new Set()
+  const introductions=[]
+  let pages=0,compounds=0
+  for(const l of lessons){
+    renderer.lesson=l
+    const prompt=l.wordPrompt||wordPrompts[l.id]
+    const placements=l.sections.flatMap(section=>{
+      const cards=renderer.sectionFamilyPrompts(l,section)
+      assert.equal(new Set(cards.map(card=>card.entry.key)).size,cards.length)
+      if(cards.length)pages++
+      for(const card of cards){
+        if(card.id?.startsWith("spotlight:")){
+          introductions.push(card.id)
+          if(lang==="zh-Hans")for(const copy of [card.question,card.answer]){
+            assert.notEqual(renderer.lessonTranslation(copy),copy,"Translate the origin prompt for "+card.entry.key)
+          }
+        }
+        assert.notEqual(card.entry.key,"하다")
+        if(card.id?.startsWith("[")){
+          const [a,b]=JSON.parse(card.id)
+          assert.ok(a!=="하다"&&b!=="하다"&&a+"하다"!==b&&b+"하다"!==a,card.id)
+        }
+        assert.ok(!grammarForms.has(card.entry.key),card.entry.key+" is a grammatical form")
+        if(l.id==="respect")assert.notEqual(card.cue,"시","Honorific 시 is not the hour 時")
+        if(l.id==="choices")assert.notEqual(card.cue,"만","The particle 만 is not the number 萬")
+        if(l.id==="present")assert.ok(!(card.question+card.answer).includes("책상"),"Introduce 책상 with its Unit 02 example")
+        assert.ok(!questions.has(card.question),card.question)
+        questions.add(card.question)
+        if(card.id){
+          assert.ok(!identities.has(card.id),card.id)
+          identities.add(card.id)
+          if(card.id.startsWith("compound:"))compounds++
+        }
+        const lines=renderer.sectionFamilyExamples(section.blocks[card.index],l)
+        if(card.id===renderer.familyPairId("책","책상")){
+          assert.ok(lines.includes("책상 위에 책이 있어요."))
+          assert.ok(card.answer.includes("床"))
+        }
+        if(l.id==="particles"&&card.question===prompt[1])assert.ok(card.cue.startsWith("수학"))
+        assert.ok(lines.some(line=>line.includes(card.cue)),l.id+" has no visible cue for "+card.question)
+      }
+      return Array.from(cards)
+    })
+    if(l.id==="particles")assert.ok(placements.some(card=>card.entry.key==="책상"&&card.id===renderer.familyPairId("책","책상")),"Keep the book/desk comparison at the desk example")
+    assert.ok(placements.some(card=>card?.question===prompt[1]&&card.entry.key===prompt[0]),l.id+" lost its "+lang+" family prompt")
+  }
+  console.log(lang,pages,"pages with",questions.size,"distinct family questions, including",compounds,"Hanja breakdowns")
+  const spotlights=vm.runInNewContext("Object.keys(originSpotlights)",renderer)
+  assert.deepEqual(introductions.sort(),Array.from(spotlights,key=>"spotlight:"+key).sort())
+  assert.ok(pages>=97,"Keep contextual family coverage across the published course")
+}
+vm.runInNewContext('explanationLanguage="en"',renderer)
 checkWords(lessons)
 await checkProgress(lessons)
 console.log("Checked",courseWords.words.size,"meanings,",courseWords.index.length,"groups and",wordExamples.length+familyExamples.length,"shared examples")

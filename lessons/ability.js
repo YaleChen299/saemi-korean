@@ -52,7 +52,7 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "Put ㄹ after a vowel, keep an existing ㄹ or add 을 after another consonant. Leave spaces around 수. 있어요 makes the action possible and 없어요 rules it out. 잘해요 says someone is good at it. A schedule conflict can block even a skilled person."
         },
-        {"type": "examples", "rows": [["갈 수 있어요.", "I can go."], ["먹을 수 없어요.", "I can’t eat it."], ["만들 수 있어요.", "I can make it."], ["수영을 잘해요.", "I swim well."], ["오늘은 못 가요.", "I can’t go today."]]},
+        {"type": "examples", "rows": [["갈 수 있어요.", "I can go."], ["먹을 수 없어요.", "I can’t eat it."], ["만들 수 있어요.", "I can make it."], ["수영을 잘해요.", "I swim well."], ["오늘은 수영장에 못 가요.", "I can’t go to the pool today."]]},
         {"type": "note", "title": "Word origins", "text": "수영 (水泳) joins 水 “water” and 泳 “swim.” Korean also borrows sports terms, as in 클라이밍 from English."},
         {"type": "soundFocus", "words": ["할 수"]},
         {"type": "contrast", "chinese": "会游泳 and 今天能去 are different kinds of 能. Add context when using 수 있어요 for skill or opportunity.", "japanese": "Compare 泳ぎたい with 수영하고 싶어요. When reporting a wish someone shows, compare たがっている with 싶어 해요."}

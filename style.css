@@ -277,6 +277,8 @@ input{color:var(--ink);border:0;outline:0!important;width:100%;min-width:0;backg
 .word-study p,.family-prompt p{margin:9px 0 12px}
 .word-sources{margin-top:16px;font-size:.9rem}
 .family-prompt{margin-top:25px;background:var(--subtle);padding:18px 20px;border-radius:15px}
+.family-prompt+.block{margin-top:20px}
+.family-question+.family-question{border-top:1px solid var(--hair);margin-top:10px;padding-top:12px}
 .family-prompt .tagline{margin-bottom:5px}
 .family-prompt details{border:0}
 .family-prompt summary{font-size:.95rem;padding:7px 0}

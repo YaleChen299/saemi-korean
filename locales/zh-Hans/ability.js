@@ -27,6 +27,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "I can go.": "我能去。",
   "I can’t eat it.": "这个我不能吃。",
   "I can make it.": "我能做出来。",
+  "I can’t go to the pool today.": "我今天去不了游泳池。",
   "I swim well.": "我游泳游得好。",
   "want to": "想……",
   "can go": "能去",

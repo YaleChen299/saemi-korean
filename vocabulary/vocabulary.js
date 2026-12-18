@@ -214,15 +214,6 @@ function componentLinks(entry,expanded=false){
 function wordForm(entry){
   return entry.form?'<span class="word-form" lang="ko">'+escapeHTML(entry.form+(entry.variant?" / "+entry.variant:""))+'</span>':""
 }
-function wordPrompt(l){
-  const prompt=l.wordPrompt||wordPrompts[l.id]
-  if(!prompt)return ""
-  const [key,question]=prompt,entry=vocabulary.words.get(key)
-  return '<div class="family-prompt">'+tagline("Word families")+'<div class="form-line">'+wordSound(entry)+wordForm(entry)+'</div>'+
-    '<p>'+prose(question)+'</p><details><summary>Reveal the connection '+icon("down",16)+'</summary>'+
-    '<p>'+prose(entry.note)+'</p>'+componentLinks(entry,true)+'</details>'+
-    btn("wordPage","Explore "+escapeHTML(entry.ko)+" →","text-btn",key)+'</div>'
-}
 function vocabPage(){
   const tabs=Object.entries(vocabTabs).map(([key,title])=>btn("wordTab",title,key===vocabTab&&!vocabDetail?"selected":"",key,
     'aria-pressed="'+(key===vocabTab&&!vocabDetail)+'"')).join("")

@@ -589,9 +589,20 @@ const wordNotes={
 }
 
 // Each lesson begins with a short, unscored retrieval prompt. Its answer is the word note.
+// Introduce these connections at the first visible use of their headword.
+const originSpotlights={
+  "안녕":["안전","What wish do 안 (安) and 녕 (寧) express when you greet someone?","Both characters suggest peace. 안녕 expresses a wish for well-being, which helps explain why friends can use it for both hello and goodbye. You can also see 안 (安) in 안전 (安全), “safety.”"],
+  "아침":["아침밥","If 아침 means “morning” and 밥 means “meal,” what would you call breakfast?","아침밥 is breakfast. The first word tells you when the meal is eaten. Change 아침 to 저녁 (evening) and you get 저녁밥, the evening meal."],
+  "피곤하다":["피로","피로 means “fatigue.” Which part of 피곤하다 carries that idea?","피 (疲) means tired in both words. 곤 (困) adds the sense of being worn out. 피곤해요 describes how you feel."],
+  "별":[null,"별 means “star” and 빛 means “light.” What would 별빛 mean?","별빛 is starlight. The first part tells you where the light comes from."],
+  "수영장":["수영","수영 is swimming. What does 장 (場) add in 수영장?","장 (場) means a place. 수영 (水泳) names the activity, and 수영장 (水泳場) names the place where you swim."],
+  "예매":[null,"In 예매 (豫買), which part tells you when you buy the ticket?","예 (豫) means “in advance” and 매 (買) means “buy.” 예매 means buying the ticket ahead of time."],
+  "확인하다":["정확하다","정확하다 means “to be accurate.” Which character in 확인하다 also carries the idea of certainty?","확 (確) appears in both words. In 확인 (確認), 인 (認) means to recognize or acknowledge. Together they give the sense of checking that something is indeed so."]
+}
+
 const wordPrompts={
   hangul:["우산","Do 우산 and 우유 begin with the same character?"],
-  present:["책","Which part of 책상 tells you what might sit on a desk?"],
+  present:["공부하다","공부 means “study.” What do you add to make the verb “to study”?"],
   particles:["수학","What does 수학 have in common with 학생?"],
   tense:["요약","How is 約 in 요약 different from 約 in 약속?"],
   alternations:["닫다","How do you change “close the door” to “the door closes”?"],
@@ -604,7 +615,7 @@ const wordPrompts={
   requests:["김밥","Can you name two ingredients just from the word 김밥?"],
   meeting:["같이","Why do 같이 and 가치 sound alike?"],
   respect:["말투","Which part of 말투 also appears in 한국말?"],
-  ability:["잘하다","How does 잘 change the meaning of 하다?"],
+  ability:["연습","In 연습 (練習), which character suggests learning through repetition?"],
   plans:["예약","What does 예약 share with 예매?"],
   connections:["맛있다","Which familiar verb is hiding in 맛있다?"],
   rules:["들어가다","What does 가다 add to 들어가다?"],

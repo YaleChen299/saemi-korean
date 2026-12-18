@@ -9,11 +9,11 @@ function lessonDisplayTitle(item) {
   return lessonTitleParts(item).join(explanationLanguage==="zh-Hans" && lessonLocales[explanationLanguage]?.titles?.[item.id] ? "" : " ")
 }
 
-function lessonTranslation(source) {
+function lessonTranslation(source,owner=lesson) {
   if(typeof source!=="string" || explanationLanguage==="en")return source
   const locale=lessonLocales[explanationLanguage]
   if(!locale)return source
-  const lookup=key=>locale.shared?.[key] ?? locale.lessons?.[lesson?.id]?.[key] ?? locale.catalog?.[key]
+  const lookup=key=>locale.shared?.[key] ?? locale.lessons?.[owner?.id]?.[key] ?? locale.catalog?.[key]
   const text=source.trim()
   const direct=lookup(text)
   if(typeof direct==="string")return source.replace(text,()=>direct)

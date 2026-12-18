@@ -80,5 +80,6 @@ Object.assign(lessonLocales["zh-Hans"].lessons["respect"], {
   "Give both locations to a friend, then make a formal announcement about the professor.": "先把两个地点告诉朋友，再正式通知大家教授在哪里。",
   "Audience and subject": "听话人和句子主语",
   "First choose how to address your listener. Then decide whether the person going should be honored with 시.": "先决定对听话人用什么语体，再判断要不要用 시 表示对“去”的那个人的尊敬。",
-  "Who is listening, and who is in the office? Both answers end in 요 for the listener. 계세요 also honours the professor as the person being discussed. The answer about Minji uses 있어요.": "两句回答都是说给对方听的，所以都以 요 收尾。说教授在哪里时用 계세요，还表达了对教授的尊敬。说到 민지 时，这里用的是 있어요。"
+  "Who is listening, and who is in the office? Both answers end in 요 for the listener. 계세요 also honours the professor as the person being discussed. The answer about Minji uses 있어요.": "两句回答都是说给对方听的，所以都以 요 收尾。说教授在哪里时用 계세요，还表达了对教授的尊敬。说到 민지 时，这里用的是 있어요。",
+  "Read the last two lines to a classmate, then to an audience. The teacher is the same; what changes is your 말투, the way you speak.": "试着对同学说倒数第二句，再对听众说最后一句。两句说的都是同一位老师，变的是你的 말투，也就是说话的口吻。"
 })

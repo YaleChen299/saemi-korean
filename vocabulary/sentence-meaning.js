@@ -221,7 +221,7 @@ for(const row of `가다 가면 가서 가세요 가기로 가지 갈게 갑니�
   for(const form of forms)exampleForms.set(form,lemma)
 }
 
-const nounEndings=/(에서는|에서도|에서만|에게서|에게는|한테서|한테는|으로는|으로도|까지는|부터는|입니다|이에요|예요|이랑|하고|부터|까지|처럼|보다|마다|에게|한테|에서|으로|께서|에는|에도|이요|은|는|이|가|을|를|에|의|도|만|와|과|로|께|랑)$/
+const nounEndings=/(에서는|에서도|에서만|밖에|에게서|에게는|한테서|한테는|으로는|으로도|까지는|부터는|입니다|이에요|예요|이랑|하고|부터|까지|처럼|보다|마다|에게|한테|에서|으로|께서|에는|에도|이요|은|는|이|가|을|를|에|의|도|만|와|과|로|께|랑)$/
 function exampleKey(surface,sentence,owner){
   const stem=surface.replace(nounEndings,"")
   const compound=surface.match(/^(.+?)(?:했어요|했지만|했는데|했을|했어|했죠|했다|해요|해도|해서|해|합니다|하세요|하는|하면|하고|하기|하지|하려고|할|해야)$/u)
