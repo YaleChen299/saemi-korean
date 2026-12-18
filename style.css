@@ -769,3 +769,17 @@ nav{gap:clamp(12px,2vw,28px)}
 @media(hover:hover){.word-mode-dock:not(.tip-dismissed):hover #word-mode-tip{visibility:visible}}
 @media(max-width:700px){.footer-content{padding-bottom:calc(66px + env(safe-area-inset-bottom))}}
 .word.lookup-word{text-decoration:underline dotted;text-underline-offset:.2em}
+
+dialog:has(.lookup-card) .heading{margin-bottom:6px}
+dialog:has(.lookup-card) h2{font-size:1.85rem;overflow-wrap:anywhere}
+.lookup-card{display:grid;gap:16px;overflow-wrap:anywhere}
+.lookup-card p{margin:0;line-height:1.55}
+.lookup-definition{display:grid;gap:3px}
+.lookup-definition .word-form{font-size:1rem}
+.lookup-definition strong{font-size:clamp(1.3rem,4vw,1.5rem);line-height:1.35}
+.lookup-example{display:grid;gap:5px;padding:14px 16px;background:var(--practice);border-radius:12px}
+.lookup-example small{color:var(--muted)}
+.lookup-example p[lang="ko"]{font-size:1.13rem;word-break:keep-all}
+.lookup-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-items:start;gap:10px;border-top:1px solid var(--hair);padding-top:14px}
+.lookup-actions button{min-height:44px;padding:9px 12px}
+.lookup-save{margin-inline-start:auto;color:var(--deep);background:var(--mint);border-radius:10px;font-weight:700}

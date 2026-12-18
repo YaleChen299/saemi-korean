@@ -184,10 +184,10 @@ function previewWord(trigger){
   const note=entry.note||localRow(entry)?.hint||entry.occurrences[0]?.hint
   const example=entry.examples[0]
   trigger.focus({preventScroll:true})
-  modal(entry.ko,bookmark("v:"+entry.key,entry.ko)+'<div class="form-line">'+wordForm(entry)+'<strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+
+  modal(entry.ko,'<div class="lookup-card"><div class="lookup-definition">'+wordForm(entry)+'<strong>'+escapeHTML(wordMeaning(entry))+'</strong></div>'+
     (note&&note!==entry.hanja?'<p>'+escapeHTML(lessonTranslation(note))+'</p>':"")+
-    (example?'<p><span lang="ko">'+escapeHTML(example[0])+'</span><br>'+escapeHTML(lessonTranslation(example[1]))+'</p>':"")+
-    btn("exploreWord","Explore vocabulary entry","primary",trigger.id))
+    (example?'<div class="lookup-example"><small>'+escapeHTML(lessonTranslation("Example sentence"))+'</small><p lang="ko">'+escapeHTML(example[0])+'</p><p>'+escapeHTML(lessonTranslation(example[1]))+'</p></div>':"")+
+    '<div class="lookup-actions">'+btn("exploreWord",escapeHTML(lessonTranslation("Full entry"))+'<span aria-hidden="true">→</span>',"primary",trigger.id)+bookmark("v:"+entry.key,entry.ko,true)+'</div></div>')
 }
 function wordLabel(entry){
   return '<span lang="ko">'+escapeHTML(entry.ko)+'</span>'

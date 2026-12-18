@@ -1,6 +1,9 @@
 // Simplified Chinese teaching copy, grouped by lesson ID and original source text.
 lessonLocales["zh-Hans"] = {
   "catalog": {
+    "Save": "收藏",
+    "Full entry": "查看完整词条",
+    "Example sentence": "例句",
     "Word lookup mode": "单词查词模式",
     "Tap a word to hear it": "点韩语词听发音",
     "Tap a word to look it up": "点韩语词查词义",

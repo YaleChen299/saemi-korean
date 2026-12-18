@@ -68,11 +68,12 @@ function view(page,num=section,top=false){
   if(mode==="lesson"){state.section=section=num;save()}
   render();jump(top)
 }
-function bookmark(id,label){
+function bookmark(id,label,showLabel=false){
   if(id.startsWith("w"))id="v:"+savedKey(id,lesson)
   const on=id.startsWith("v:")?savedWords.has(id.slice(2)):state.marked.includes(id)
   const title=(on?"Remove bookmark for ":"Bookmark ")+label
-  return btn("mark",icon("bookmark",21),"ico mark"+(on?" marked":""),id,'aria-label="'+attr(title)+'" title="'+attr(title)+'" aria-pressed="'+on+'"')
+  const caption=showLabel?escapeHTML(lessonTranslation(on?"Saved":"Save")):""
+  return btn("mark",icon("bookmark",showLabel?18:21)+caption,(showLabel?"lookup-save mark":"ico mark")+(on?" marked":""),id,'aria-label="'+attr(title)+'" title="'+attr(title)+'" aria-pressed="'+on+'"')
 }
 function savedModal(){
   refreshSavedWords()
