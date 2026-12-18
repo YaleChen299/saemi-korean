@@ -13,8 +13,11 @@ const aboutCopy={
     features:"怎么用 새미 学韩语？",
     highlights:[
       ["从一个音节拼起","打开入门课，分别听 하 和 루，再连起来读 하루。用拼字练习换一个元音，看看音节怎么变；展开笔顺练习，跟着一笔一笔写。"],
-      ["把一句话拆开听","在第 02 课的造句练习里，加上时间或地点，逐块听自己拼出的句子，再听整句。打开例句的“意思”，点韩文词语就能查词，关掉词条就能接着读。"],
-      ["选一个角色练对话","先听完整段对话，再打开“口语练习”，选一个角色。轮到你时，先自己接话，再听示范。需要多练一句时，可以选好起始句和结束句，再打开循环播放。"],
+      ["听整句，再听一小段","点播放键，先听一句韩语在对话里怎么说。课程收录了 501 段韩语音频，涵盖对话、例句和听力练习；没有对应录音的文字由韩语合成语音朗读。"],
+      ["看懂一句话为什么这样说","在第 16 课，일이 많아서 못 갔어요 表示“事情太多，所以没能去”。点开表示原因的色块 일이 많아서，就能看见里面的词；点旁边的喇叭，可以把这一小段连起来听。"],
+      ["顺着例句里的词找词源","看到蓝色水滴旁的“어원 따라 · 溯源”，先猜一猜，再点开问题看解释。比如第 02 课的 책상（书桌），你能从中认出 책（冊，书）吗？点汉字还可以找到其他含有这个字的词。"],
+      ["自己动手造句","在第 02 课的造句练习里，加上时间或地点，逐块听自己拼出的句子，再听整句。打开例句的“意思”，点韩文词语就能查词，关掉词条就能接着读。"],
+      ["选一个角色练对话","先听完整段对话。点语体标签，比较对话里的礼貌说法和对亲近朋友的说法。再打开“口语练习”，选一个角色。轮到你时，先自己接话，再听示范。需要多练一句时，可以选好起始句和结束句，再打开循环播放。"],
       ["从听懂到自己说","做听力题时，先听清对方说了什么，再选答案。到了口语任务，试着先按自己的想法说一遍，再打开示范，用自查清单看看有没有把意思说全。"],
       ["复习收藏的单词","查词时随手收藏。在词汇页的“单词卡”下选择“收藏的单词”，先试着回想，再翻卡核对。想换手机接着学时，用进度链接或二维码带走这次的学习记录。"]
     ],
@@ -36,8 +39,11 @@ const aboutCopy={
     features:"Ways to practise with 새미",
     highlights:[
       ["Build a syllable","In the Intro, listen to 하 and 루 separately, then read 하루 as a word. Change a vowel in the composer to see how the block changes, or open stroke order and trace a letter."],
-      ["Read a sentence in chunks","In Unit 02’s sentence builder, add a time or place. Listen to each part, then play the sentence you built. Open Meaning under an example and tap a Korean word to look it up without losing your place."],
-      ["Practise one side of a dialogue","Listen to a dialogue, then open Speaking practice and choose a role. Give your reply before playing the model. Select a short range to repeat any lines you want to practise together."],
+      ["Listen to a whole sentence","Play a dialogue line or an example to hear how the words sound together. The course includes 501 Korean audio clips across dialogues, examples and listening exercises. Korean text-to-speech reads lines that have no matching clip."],
+      ["See how a sentence fits together","In Unit 16, 일이 많아서 못 갔어요 means “There was a lot of work, so I couldn’t go.” Open the coloured phrase 일이 많아서 to see the words that give the reason. Tap its speaker to hear them together."],
+      ["Trace a word back to its roots","Look for the blue droplet beside 어원 따라 · Trace the roots. When you meet 책상 (desk) in Unit 02, can you spot 책 (冊, book) inside it? Try the question before opening the explanation, then select a character to explore other words that use it."],
+      ["Build your own sentence","In Unit 02’s sentence builder, add a time or place. Listen to each part, then play the sentence you built. Open Meaning under an example and tap a Korean word to look it up without losing your place."],
+      ["Practise one side of a dialogue","Listen to a dialogue and open its speech-level label to compare a line with what you might say to a close friend. Then open Speaking practice and choose a role. Give your reply before playing the model. Select a short range to repeat any lines you want to practise together."],
       ["Go from listening to speaking","In a listening quiz, use what you hear to choose an answer. For a speaking task, try your own response before opening the model. Use the self-check to see whether you got your message across."],
       ["Come back to the words you want to keep","Bookmark a word as you read. Under Flashcards in Vocabulary, choose Saved words. Try to recall each answer before you reveal it. To continue on your phone, carry your progress over with a link or QR code."]
     ],
