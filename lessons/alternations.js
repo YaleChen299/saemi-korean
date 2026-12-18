@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "매일 공원에서 걸어요?", "Do you walk in the park every day?"], ["B", "네, 음악도 들어요.", "Yes, I listen to music too."], ["A", "오늘은 추워요?", "Is it cold today?"], ["B", "네, 조금 추워요.", "Yes, a little."]]
         },
         {"type": "breakdown", "chunks": [["Response", 1], ["Added item", 1], ["Predicate", 1]], "line": "네, 음악도 들어요.", "parts": ["네 · yes", "음악 + 도 · music too", "듣 + 어요 → 들어요 · listen"]},
-        {"type": "tip", "title": "In conversation", "text": "Learn each dictionary form with a diagnostic partner, such as 듣다 and 들어요. A final letter alone can mislead you."}
+        {"type": "tip", "title": "In conversation", "text": "In 음악도 들어요, 들어요 means “I listen.” To look it up, use 듣다. Try the same with 걸어요 in the first question: its dictionary form is 걷다."}
       ]
     },
     {

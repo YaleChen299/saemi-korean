@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["Customer", "저기요, 메뉴 좀 보여 주세요.", "Excuse me, could I see the menu?"], ["Barista", "네, 여기 있어요.", "Sure, here you are."], ["Customer", "김밥 두 줄 주세요. 포장해 주세요.", "Two rolls of gimbap, please. Please pack them to go."]]
         },
         {"type": "breakdown", "chunks": [["Item", 1], ["Quantity", 2], ["Request", 1]], "line": "김밥 두 줄 주세요.", "parts": ["김밥 · rice rolls", "두 · two", "줄 · roll counter", "주 + 세요 · please give me"]},
-        {"type": "tip", "title": "In conversation", "text": "저기요 can attract attention politely in a café."}
+        {"type": "tip", "title": "In conversation", "text": "김밥 두 줄 주세요 tells the barista what to serve. 포장해 주세요 adds how you want it: to go. Try placing the order in those two short sentences."}
       ]
     },
     {

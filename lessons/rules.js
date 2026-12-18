@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Object", 1], ["Requirement", 2]], "line": "가방을 맡겨야 해요?", "parts": ["가방 + 을 · bag, object", "맡기 + 어야 · must check", "해요 · completes the obligation"]},
-        {"type": "tip", "title": "In conversation", "text": "These rules belong to our imaginary gallery. Ask a staff member if a real sign is unclear."}
+        {"type": "tip", "title": "In conversation", "text": "The visitor asks 가방을 맡겨야 해요? Listen to 안 맡겨도 돼요. Can the visitor keep the bag? Compare that with the rule for flash: 플래시는 쓰면 안 돼요."}
       ]
     },
     {

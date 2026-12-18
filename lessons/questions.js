@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "이건 뭐예요?", "What’s this?"], ["B", "제 노트예요.", "It’s my notebook."], ["A", "어디에서 샀어요?", "Where did you buy it?"], ["B", "학교 앞 문구점에서 샀어요.", "I bought it at the stationery store in front of the school."]]
         },
         {"type": "breakdown", "chunks": [["Activity site", 1], ["Past predicate", 1]], "line": "어디에서 샀어요?", "parts": ["어디 + 에서 · at what place", "사 + 았어요 · bought"]},
-        {"type": "tip", "title": "In conversation", "text": "Like Japanese こ・そ・あ, these words depend on viewpoint. 그 can also recall something out of sight."}
+        {"type": "tip", "title": "In conversation", "text": "In 어디에서 샀어요? the missing detail is the place. In the answer, 학교 앞 문구점에서 fills that spot. Try answering with another place and keep 에서 after it."}
       ]
     },
     {

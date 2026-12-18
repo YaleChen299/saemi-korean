@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "교수님은 지금 어디에 계세요?", "Where is the professor now?"], ["B", "연구실에 계세요.", "In the office."], ["A", "민지 씨도 연구실에 있어요?", "Is Minji in the office too?"], ["B", "아니요, 도서관에 있어요.", "No, she’s in the library."]]
         },
         {"type": "breakdown", "chunks": [["Location", 1], ["Honorific predicate", 1]], "line": "연구실에 계세요.", "parts": ["연구실 + 에 · in the office", "계시 + 어요 · is there, respectfully"]},
-        {"type": "tip", "title": "In conversation", "text": "In a first meeting, a title such as 교수님 is useful when the relationship is clear."}
+        {"type": "tip", "title": "In conversation", "text": "Who is in the office, and who is in the library? Answer first about the professor with 연구실에 계세요, then about Minji with 도서관에 있어요."}
       ]
     },
     {
@@ -48,7 +48,7 @@ window.HARU_LESSONS.push({
             ["선생님께서 읽으십니다.", "The teacher is reading (formal)."]
           ]
         },
-        {type:"tip", title:"In conversation", text:"Read the last two lines to a classmate, then to an audience. The teacher is the same; what changes is your 말투, the way you speak."},
+        {type:"tip", title:"In conversation", text:"Both lines say the teacher is reading. Say 선생님께서 읽으세요 to a classmate, then give the same news in a formal announcement: 선생님께서 읽으십니다. Listen to how your 말투 changes with the audience."},
         {"type": "repair", "ask": "You are in the library. Choose a polite verb for your own location.", "answer": "저는 도서관에 있어요.", "why": "When the professor is there, say 교수님은 도서관에 계세요. The person whose location you describe has changed."}
       ]
     },

@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["Customer", "커피 한 잔에 얼마예요?", "How much is one cup of coffee?"], ["Barista", "이천 원이에요.", "It’s 2,000 won."], ["Customer", "두 잔 주세요.", "Two cups, please."], ["Barista", "모두 사천 원이에요.", "That’s 4,000 won altogether."]]
         },
         {"type": "breakdown", "chunks": [["Item", 1], ["Unit price", 2], ["Price question", 1]], "line": "커피 한 잔에 얼마예요?", "parts": ["커피 · coffee", "하나 → 한 · one before a counter", "잔 + 에 · per cup", "얼마 + 예요 · how much is it?"]},
-        {"type": "tip", "title": "In conversation", "text": "The counter 분 for people takes native numbers."}
+        {"type": "tip", "title": "In conversation", "text": "The customer asks about 한 잔, then orders 두 잔. Keep 잔 for cups and change the number. How would you order three cups using 주세요?"}
       ]
     },
     {

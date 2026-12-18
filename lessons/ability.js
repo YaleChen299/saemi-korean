@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Object", 1], ["Wish", 2]], "line": "클라이밍을 배우고 싶어요.", "parts": ["클라이밍 + 을 · climbing, object", "배우 + 고 · learn", "싶어요 · I want to"]},
-        {"type": "tip", "title": "In conversation", "text": "Learn 수업이 있어서 as a chunk meaning “because I have class.” Unit 16 takes it apart."}
+        {"type": "tip", "title": "In conversation", "text": "오늘은 수업이 있어서 못 가요 gives a reason for declining. Which part means “I have class,” and which says “I can’t go”? Try answering the invitation with a reason of your own."}
       ]
     },
     {

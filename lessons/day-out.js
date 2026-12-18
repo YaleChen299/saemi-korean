@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Volunteer", 1], ["Object", 1], ["Promise", 1]], "line": "제가 표를 예매할게요.", "parts": ["제가 · I, the volunteer", "표 + 를 · tickets, object", "예매하 + ㄹ게요 · I’ll book in advance"]},
-        {"type": "tip", "title": "In conversation", "text": "Keep the plan friendly and the order polite. At the counter you can omit the subject when it’s clear who is ordering."}
+        {"type": "tip", "title": "In conversation", "text": "표가 매진됐어요 explains why the first plan falls through. Listen for 그럼 (“in that case”) at the start of the reply. Which exhibition does the friend suggest instead?"}
       ]
     },
     {

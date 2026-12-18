@@ -32,7 +32,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Location", 1], ["Past experience", 4]], "line": "한국에서 등산해 본 적이 있어요?", "parts": ["한국 + 에서 · in Korea", "등산하 + 여 → 등산해 · hike", "보 + ㄴ · having tried", "적 + 이 · occasion, subject", "있어요 · have you ever"]},
-        {"type": "tip", "title": "In conversation", "text": "한번 can soften a suggestion. Write 한 번 for a literal count of one time."}
+        {"type": "tip", "title": "In conversation", "text": "In 가을에 한번 가 보세요, the speaker encourages a friend to give hiking a try. Read it as an invitation. If you were counting exactly one trip, you would write 한 번."}
       ]
     },
     {

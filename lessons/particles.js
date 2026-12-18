@@ -17,7 +17,7 @@ window.HARU_LESSONS.push({
           ["subject","고양이가","the cat","cat"], ["object","개를","the dog","dog"], ["verb","봐요","sees","eyes"]
         ], translation:"The cat sees the dog.", swap:[1,0,2],
         note:"The cat still does the seeing. 가 travels with 고양이 and 를 travels with 개. Putting the object first can shift the emphasis."},
-        {type:"tip",title:"Try it",text:"Tap a Korean word to hear it. Then swap the first two words. Does the meaning change?"},
+        {type:"tip",title:"Try it",text:"Swap 고양이가 and 개를 in the diagram. Which animal still does the seeing? Point to the particle that tells you."},
         {type:"subhead",text:"What if we change the particles?"},
         {type:"text",text:"Keep the nouns in the same order. Change only the endings that tell you who sees whom."},
         {type:"examples",rows:[
@@ -64,7 +64,7 @@ window.HARU_LESSONS.push({
         ]},
         {type:"text",text:"은/는 sets up a topic or a contrast. It can also mark something you would otherwise label as the object."},
         {type:"examples",rows:[["커피는 마셔요.","Coffee, I do drink. (Other drinks, perhaps not.)",["topic","verb"]]]},
-        {type:"tip",title:"A useful test",text:"Ask which question the sentence answers. “Who did it?” often calls for 이/가. “What about X?” invites 은/는. Familiarity is a clue, never a mechanical rule."},
+        {type:"tip",title:"A useful test",text:"Answer 누가 해요? with 제가 해요. Now imagine taking turns: what do you drink, and what does your friend drink? Listen to the contrast in 저는 and 친구는."},
         {type:"note",title:"How can a topic and a subject coexist?",text:"In 저는 수학이 좋아요, 저 frames the statement from my perspective. 수학 is the subject of 좋다. The natural English translation is “I like math.”"},
         {"type": "contrast", "chinese": "In 猫看狗, swapping the nouns changes who sees whom. In Korean, first find the noun carrying 를 or 을.", "japanese": "Japanese を often helps you spot the job of 을/를. Learn 커피를 좋아해요 as a whole phrase alongside コーヒーが好きです."}
       ]
@@ -112,7 +112,7 @@ window.HARU_LESSONS.push({
         ]},
         {type:"text",text:"Use 에 for where something exists, and 에서 for where an activity happens. The position of the verb stays stable as the sentence grows."},
         {type:"note",title:"How does 읽다 become 읽어요?",text:"Remove the dictionary ending 다. The last vowel in the stem 읽 is ㅣ, so the polite present ending here is 어요. When speaking, 읽어요 sounds like 일거요."},
-        {type:"tip",title:"Try a translation",text:"Build “Today I read a research paper diligently at the library.” Say it before playing the audio, then remove the topic and listen again."},
+        {type:"tip",title:"Try a translation",text:"Build “Today I read a research paper diligently at the library.” Start with 저는. Say your sentence aloud, then switch off 저는 and say it again as an answer to someone asking about your day."},
         {"type": "soundFocus", "words": ["책을", "책도"]}
       ]
     },
@@ -129,7 +129,7 @@ window.HARU_LESSONS.push({
           ["커피 마셔요?","Do you drink coffee?",["plain","verb"]]
         ]},
         {type:"text",text:"Speakers often omit recoverable arguments and particles. Keep the particles when the roles might be confusing or when the contrast matters."},
-        {type:"tip",title:"Before the quiz",text:"Use the role to choose the pair, then the final sound to choose the form. As you listen, notice whether the particle links to the syllable before it."},
+        {type:"tip",title:"Before the quiz",text:"Use 책 as the object of 읽어요: after its final ㄱ, choose 을. Write 책을, then listen for [채글]. Where do you hear the ㄱ when you say the two syllables together?"},
         {type:"forms",head:["Role","Consonant","Vowel"],rows:[["topic","은","밥은","는","차는"],["subject","이","밥이","가","차가"],["object","을","밥을","를","차를"]]},
         {
           type: "listeningQuiz",

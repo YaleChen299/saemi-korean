@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Subject", 2], ["Degree", 1], ["Predicate", 1]], "line": "별 카페가 더 싸요.", "parts": ["별 · Byeol, star", "카페 + 가 · café, subject", "더 · more", "싸 + 요 · cheap"]},
-        {"type": "tip", "title": "In conversation", "text": "Use 어느 to choose among specific cafés and 어떤 to ask what kind you want."}
+        {"type": "tip", "title": "In conversation", "text": "어느 카페가 더 조용해요? asks you to pick the quieter café. In the answer, 별 카페보다 gives the point of comparison. Which café would you recommend for a quiet afternoon?"}
       ]
     },
     {

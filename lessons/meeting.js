@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Change of plan", 1], ["Meeting place", 2], ["Predicate", 1]], "line": "그럼 도서관 앞에서 만나요.", "parts": ["그럼 · in that case", "도서관 · library", "앞 + 에서 · out front, meeting site", "만나 + 요 · let’s meet"]},
-        {"type": "tip", "title": "In conversation", "text": "A short confirmation like 세 시에 도서관 앞에서요? is natural when checking two details."}
+        {"type": "tip", "title": "In conversation", "text": "The café is closed, so the classmates change the meeting place. Did they change the time too? Use 세 시에 and 도서관 앞에서 to confirm the whole plan aloud."}
       ]
     },
     {

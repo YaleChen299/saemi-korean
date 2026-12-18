@@ -23,7 +23,7 @@ window.HARU_LESSONS.push({
         {type: "text", text: "At the lost-property desk, someone asks two questions: whose is it, and is there a student ID in the bag? Find the reply to each before opening the translation."},
         {"type": "exchange", register: {level: "해요체", note: "누구 거예요? asks whose it is. 제 거예요 answers “It’s mine” using the modest 제 for “my” and the same polite ending."}, "rows": [["Lost-property clerk", "이거 누구 거예요?", "Whose is this?"], ["Bag owner", "제 거예요.", "It’s mine."], ["Lost-property clerk", "가방에 학생증이 있어요?", "Is there a student ID in the bag?"], ["Bag owner", "아니요, 없어요.", "No, there isn’t."]]},
         {"type": "breakdown", "chunks": [["Location", 1], ["Subject", 1], ["Predicate", 1]], "line": "가방에 학생증이 있어요?", "parts": ["가방 + 에 · in the bag", "학생증 + 이 · the ID, subject", "있어요 · is it there?"]},
-        {"type": "tip", "title": "In conversation", "text": "저 is useful in polite self-introductions."}
+        {"type": "tip", "title": "In conversation", "text": "이거 누구 거예요? asks who owns the item. Answer 제 거예요. Now answer the clerk’s second question: if there’s no ID in the bag, what would you say?"}
       ]
     },
     {

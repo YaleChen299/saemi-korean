@@ -205,7 +205,7 @@ lessonLocales["zh-Hans"] = {
       "안녕 (安寧) means peace or well-being. 안녕하세요 comes from 안녕하다, “to be well.” You can answer with another 안녕하세요. With a close friend, 안녕 can mean either “hi” or “bye.”": "안녕（安寧）意为平安。안녕하세요 来自 안녕하다（安好），也可以用同一句回应。亲密朋友之间的 안녕 既可问好，也可道别。",
       "Which ending goes with your name?": "你的名字接哪个词尾？",
       "저는 introduces you as the topic. Look at the **last block of the name**. After a vowel, add 예요. After a final consonant, add 이에요. Write the ending right next to the name.": "저는 把“我”设为话题。看名字的最后一个音节：以元音结尾时接 예요，有收音时接 이에요。词尾紧跟名字，中间不空格。",
-      "Say 안녕하세요, pause, then introduce yourself with 저는 and your name. Finish with 만나서 반가워요.": "说 안녕하세요，稍停，用 저는 加名字介绍自己，最后说 만나서 반가워요。",
+      "Say 안녕하세요, then introduce yourself with 저는 and your name. Finish your name with 예요 after a vowel or 이에요 after a final consonant, as in 유나예요 and 민준이에요.": "先说 안녕하세요，再用 저는 加自己的名字作介绍。名字以元音结尾就接 예요，像 유나예요；有收音就接 이에요，像 민준이에요。",
       "Play Yuna’s first two lines. Answer as Minjun before you listen to his reply. Then switch roles.": "播放尤娜的前两句。先以民俊的身份回答，再听他的回应，然后交换角色。",
       "Listen for the link": "听一听连音",
       "When the next ending starts with a silent ㅇ, you’ll often hear the final consonant move over. Compare the spelling with the sound in brackets.": "下一个词尾以不发音的 ㅇ 开头时，前面的收音常移到下一音节开头。对照拼写和方括号中的读音。",
@@ -236,7 +236,7 @@ lessonLocales["zh-Hans"] = {
     },
     "particles": {
       "Who sees whom? In 고양이가 개를 봐요, find 가 on the cat and 를 on the dog. Swap the first two tiles and ask the same question again. The verb stays at the end.": "谁在看谁？先在 고양이가 개를 봐요 里找出猫后面的 가 和狗后面的 를。再把前两个词对调：现在是谁在看谁？留意动词始终放在句末。",
-      "Tap a Korean word to hear it. Then swap the first two words. Does the meaning change?": "点韩语词听读音，再交换前两个词的位置。意思变了吗？",
+      "Swap 고양이가 and 개를 in the diagram. Which animal still does the seeing? Point to the particle that tells you.": "在图里把 고양이가 和 개를 对调。现在还是哪只动物在看？指出让你判断出来的那个助词。",
       "What if we change the particles?": "如果换掉助词呢？",
       "Keep the nouns in the same order. Change only the endings that tell you who sees whom.": "保持名词顺序，只换标明谁看谁的助词。",
       "These endings are **particles** (조사, 助詞). They attach directly to the noun. With the verb 보다, the subject is the one looking, and the object is what they see.": "这些成分叫助词（조사，助詞），直接接在名词后。动词是 보다 时，主语是看的一方，宾语是被看到的对象。",
@@ -251,7 +251,7 @@ lessonLocales["zh-Hans"] = {
       "이/가 marks the subject. Here it puts the answer to “who?” in focus. The polite pronoun 저 becomes 제가 with 가. Similarly, 나 becomes 내가 and 누구 becomes 누가.": "이/가 标记主语，这里突出回答“谁”。저 加 가 变成 제가，나 加 가 变成 내가，누구 加 가 变成 누가。",
       "What about you?": "那你呢？",
       "은/는 sets up a topic or a contrast. It can also mark something you would otherwise label as the object.": "은/는 提出话题或表示对比，也能接在原本会标为宾语的成分后。",
-      "Ask which question the sentence answers. “Who did it?” often calls for 이/가. “What about X?” invites 은/는. Familiarity is a clue, never a mechanical rule.": "想想这句话在回答什么问题。“谁做的？”常用 이/가；“至于某人或某物呢？”常用 은/는。信息是否已知只能作为线索。",
+      "Answer 누가 해요? with 제가 해요. Now imagine taking turns: what do you drink, and what does your friend drink? Listen to the contrast in 저는 and 친구는.": "听到 누가 해요?（谁来做？），用 제가 해요（我来）回答。再轮流说说自己喝什么、朋友喝什么，听听 저는 和 친구는 怎样把两个人放在一起对照。",
       "In 저는 수학이 좋아요, 저 frames the statement from my perspective. 수학 is the subject of 좋다. The natural English translation is “I like math.”": "저는 수학이 좋아요 从“我”的角度来谈，수학 是 좋다 的主语。整句可译为“我喜欢数学”。",
       "Two ways to say “I like it”": "“喜欢”的两种说法",
       "좋다 describes a quality or preference. The thing that appeals to you takes 이/가. 좋아하다 is an action verb with a direct object marked by 을/를.": "좋다 描述性质或喜好，喜欢的对象用 이/가。좋아하다 是动作动词，直接宾语用 을/를。",
@@ -264,12 +264,12 @@ lessonLocales["zh-Hans"] = {
       "Why does the place take 에서?": "为什么地点后用 에서？",
       "Use 에 for where something exists, and 에서 for where an activity happens. The position of the verb stays stable as the sentence grows.": "表示某物存在于何处用 에，表示活动发生在哪里用 에서。句子扩展后，动词仍在末尾。",
       "Remove the dictionary ending 다. The last vowel in the stem 읽 is ㅣ, so the polite present ending here is 어요. When speaking, 읽어요 sounds like 일거요.": "去掉词典形词尾 다。읽 的元音是 ㅣ，所以礼貌现在时接 어요。읽어요 读作 [일거요]。",
-      "Build “Today I read a research paper diligently at the library.” Say it before playing the audio, then remove the topic and listen again.": "试着组成“今天我在图书馆认真地读一篇论文”。先自己说，再听录音，然后去掉话题再听一次。",
+      "Build “Today I read a research paper diligently at the library.” Start with 저는. Say your sentence aloud, then switch off 저는 and say it again as an answer to someone asking about your day.": "用 저는 开头，拼出“今天我在图书馆认真地读论文”。先读一遍，再关掉 저는。想象有人问你今天做什么，省去 저는 再回答一遍。",
       "When a particle starts with a vowel, a final consonant often moves into the next syllable in speech. This linking is called 연음 (連音). The spelling stays the same.": "助词以元音开头时，前面的收音常移到下一音节开头。这叫 연음（連音），拼写保持原样。",
       "In 읽어요 the two final consonants split. ㄹ stays behind and ㄱ moves over. A final ㅇ stays in place, as in 가방이.": "읽어요 的两个收音分开，ㄹ 留下，ㄱ 移到下一音节。收音 ㅇ 则留在原位，如 가방이。",
       "What drops out in conversation?": "对话中可以省略什么？",
       "Speakers often omit recoverable arguments and particles. Keep the particles when the roles might be confusing or when the contrast matters.": "能从语境推知的句子成分和助词常会省略。可能混淆角色或需要强调对比时，应保留助词。",
-      "Use the role to choose the pair, then the final sound to choose the form. As you listen, notice whether the particle links to the syllable before it.": "先按句中作用选助词组，再按末音选具体形式。听助词是否与前一音节连读。",
+      "Use 책 as the object of 읽어요: after its final ㄱ, choose 을. Write 책을, then listen for [채글]. Where do you hear the ㄱ when you say the two syllables together?": "把 책 放在 읽어요 前作宾语：책 有收音 ㄱ，所以选 을。写作 책을，读作 [채글]。把两个音节连起来读时，ㄱ 出现在哪个音节里？",
       "Korean word order": "韩语语序",
       "Choosing a particle": "选择助词",
       "Topic or subject?": "话题还是主语？",
@@ -279,7 +279,7 @@ lessonLocales["zh-Hans"] = {
     },
     "tense": {
       "Find two actions in the conversation: what did B finish yesterday, and what is B doing now? Check the time words first, then look at the verb endings.": "听听 B 昨天做完了什么、现在又在做什么。先找表示时间的词，再看动词的词尾。",
-      "내일 만나요 can confirm an appointment on tomorrow’s calendar. 내일 만날 거예요 makes the plan explicit.": "내일 만나요 可以确认明天的约会。내일 만날 거예요 则明确表示计划。",
+      "After 논문을 읽었어요, the classmate asks 지금은요? (“And now?”). Answer with what you’re doing right now. You can borrow 쓰고 있어요 from the reply.": "听完 논문을 읽었어요（我读了论文），同学又问 지금은요?（那现在呢？）。试着说说你现在正在做什么，可以用答句里的 쓰고 있어요（正在写）。",
       "Use the same vowel choice as in Unit 01, then add 았어요 or 었어요 for the past. 하다 gives 했어요. In 읽었어요, look for the ㅆ under 어. A vowel stem can contract with the ending.": "过去时按第 01 课的方法选元音，再接 았어요 或 었어요。하다 变为 했어요。观察 읽었어요 中 어 下方的 ㅆ。元音词干可与词尾缩合。",
       "A plain present can describe a habit. Add 고 있어요 to put the listener in the middle of an action. For a plan, attach ㄹ after a vowel or 을 after most consonants, then leave a space before 거예요. A scheduled event can also use a present ending.": "现在时可表示习惯；고 있어요 强调动作正在进行。表示计划时，元音后接 ㄹ，多数辅音后接 을，再空一格写 거예요。已排定的事项也可用现在时。",
       "每日 combines 每 “every” with 日 “day.” The same 日 appears in 來日, literally the coming day.": "매일（每日）由“每”和“日”构成。내일（來日）也含“日”，字面意思是将要到来的一天。",
@@ -293,7 +293,7 @@ lessonLocales["zh-Hans"] = {
     },
     "alternations": {
       "B talks about listening to music and feeling cold. Listen for 들어요 and 추워요. Later you will work back from these everyday forms to 듣다 and 춥다.": "B 说到了听音乐和觉得冷。先听出 들어요 和 추워요，再到下一节看看，为什么听起来和词典里的 듣다、춥다 不一样。",
-      "Learn each dictionary form with a diagnostic partner, such as 듣다 and 들어요. A final letter alone can mislead you.": "记词典形时搭配一个能看出变化的形式，例如 듣다 和 들어요。只看最后一个字母容易误判。",
+      "In 음악도 들어요, 들어요 means “I listen.” To look it up, use 듣다. Try the same with 걸어요 in the first question: its dictionary form is 걷다.": "음악도 들어요 里的 들어요 是“听”，查词典要找 듣다。再看第一句里的 걸어요（走路），它的词典形是 걷다。",
       "Before a vowel ending, ㄷ in 듣다 and 걷다 (walk) becomes ㄹ. With 고 it stays written ㄷ. Compare regular 받다 and 닫다. For some ㅂ stems, ㅂ becomes 우 or 오. For some ㅅ stems it drops. Learn one reliable pair per verb.": "듣다 和 걷다（走）在元音词尾前把 ㄷ 变为 ㄹ，接 고 时仍写 ㄷ。比较规则变化的 받다、닫다。部分词干的 ㅂ 变为 우 或 오，部分词干的 ㅅ 脱落。每个动词可成对记忆。",
       "모르다 and 부르다 gain ㄹ on the preceding block before 아요 or 어요. 따르다 simply loses ㅡ here. Some descriptive ㅎ stems also change their vowel. In 좋다 the ㅎ stays in writing. Separately, stems ending in ㄹ regularly lose it before ㄴ, ㅂ or 시.": "모르다、부르다 接 아요 或 어요 时，前一音节增加 ㄹ。따르다 只脱落 ㅡ。部分以 ㅎ 结尾的形容词也改变元音，但 좋다 的拼写保留 ㅎ。另有一条规则：词干末尾的 ㄹ 在 ㄴ、ㅂ 或 시 前脱落。",
       "音樂 means music. 音 is sound. Compare the 音 in 발음 (發音), pronunciation.": "음악（音樂）表示音乐。“音”表示声音，也见于 발음（發音）。",
@@ -307,7 +307,7 @@ lessonLocales["zh-Hans"] = {
     },
     "identity": {
       "At the lost-property desk, someone asks two questions: whose is it, and is there a student ID in the bag? Find the reply to each before opening the translation.": "在失物招领处，对方问了两个问题：“这是谁的？”“包里有学生证吗？”先找到各自的回答，再看译文。",
-      "저 is useful in polite self-introductions.": "礼貌地介绍自己时可以用 저。",
+      "이거 누구 거예요? asks who owns the item. Answer 제 거예요. Now answer the clerk’s second question: if there’s no ID in the bag, what would you say?": "이거 누구 거예요? 问的是“这是谁的？”，可以答 제 거예요（是我的）。再听失物招领处工作人员的第二个问题：如果包里没有学生证，你会怎么回答？",
       "Attach 이에요 directly after a final consonant and 예요 after a vowel. To deny an identity, mark the noun with 이 or 가 and write 아니에요 as a separate word.": "有收音的名词后直接接 이에요，元音后接 예요。否定身份时，名词后加 이 或 가，再空一格写 아니에요。",
       "Use 있어요 for presence and 없어요 for absence. A place marked with 에 locates the item. A person as topic can make the same structure express possession. The possessive 저의 shortens to 제. Learn 누구 거예요? as a whole.": "있어요 表示存在，없어요 表示不存在。에 标记所在地点，以人为话题时可以表示领有。저의 常缩成 제。可整体记住 누구 거예요?（是谁的？）。",
       "학생증 adds 證 “certificate” to 學生 “student.” That last syllable changes the person into the document that identifies them.": "학생증 在 학생（學生）后加 증（證），从“学生”变成证明学生身份的证件。",
@@ -321,7 +321,7 @@ lessonLocales["zh-Hans"] = {
     },
     "negation": {
       "Did B choose to miss the gathering, or was something in the way? Listen to the last two replies and identify the obstacle.": "B 是自己决定不去聚会，还是有事去不了？听 B 的两次回答，找出没去成的原因。",
-      "안 can simply report that an event did not happen.": "안 可以单纯陈述某事没有发生。",
+      "Listen to 못 갔어요 and the reason that follows: 시간이 없었어요. What kept the speaker from going? Try giving the whole answer before your partner asks 왜요?": "听听 못 갔어요（没能去）和后面的理由 시간이 없었어요。是什么让对方没去成？试着在同伴问 왜요? 之前，把结果和理由都说出来。",
       "Put 안 or 못 immediately before a simple verb. 안 denies that the action happens. 못 draws attention to a barrier. With an action like 공부하다, put the short negative between the noun and 해요. With a description like 피곤하다, keep it together and say 안 피곤해요.": "안 或 못 放在简单动词前。안 否定动作，못 强调有障碍而做不到。공부하다 这类动作词把否定词放在名词和 해요 之间。피곤하다 这类描述状态的词则说 안 피곤해요。",
       "In the long form add 지 to the stem. Put politeness and tense on 않다 or 못하다 at the end. For a mistaken identity use 아니다. For something missing use 없다.": "长否定形式在词干后接 지，把时态和礼貌词尾加在 않다 或 못하다 上。否定身份用 아니다，表示不存在用 없다。",
       "모임 comes from 모이다 “to gather.” The ending ㅁ turns an action into a noun, much as it does in 받침.": "모임 来自 모이다（聚集），ㅁ 把动作变为名词。받침 的构词方式与此相似。",
@@ -335,7 +335,7 @@ lessonLocales["zh-Hans"] = {
     },
     "questions": {
       "A notices something B bought. Listen for two different questions. Which answer names an object, and which names a place?": "A 注意到 B 买了一样东西。听听 A 问了哪两个问题。哪次回答说的是东西，哪次说的是地点？",
-      "Like Japanese こ・そ・あ, these words depend on viewpoint. 그 can also recall something out of sight.": "这些指示词取决于说话人的视角，类似日语的 こ、そ、あ。그 也可以指刚提起但看不见的事物。",
+      "In 어디에서 샀어요? the missing detail is the place. In the answer, 학교 앞 문구점에서 fills that spot. Try answering with another place and keep 에서 after it.": "어디에서 샀어요? 问的是“在哪儿买的？”。回答里的 학교 앞 문구점에서 说出了地点：在学校前面的文具店。换个地点回答，记得在地点后面加 에서。",
       "Keep the predicate and replace the missing information. Ask 언제 for time, 왜 for a reason, 어떻게 for method and 어디 for place. A subject 누구 + 가 contracts to 누가. The object 누구를 stays intact.": "保留谓语，把未知信息换成疑问词。언제 问时间，왜 问原因，어떻게 问方法，어디 问地点。主语 누구 + 가 缩合成 누가，宾语 누구를 保持原形。",
       "Use 이 by the speaker, 그 by the listener or for something already mentioned, and 저 far from both. Place these before a noun or combine them with 것. 이것은, 이것이 and 이것을 often become 이건, 이게 and 이걸. Ask 몇 with a counter and 얼마 for price.": "이 指说话人近处，그 指听话人近处或已提到的事物，저 指远离双方的事物。放在名词前或与 것 结合。이것은、이것이、이것을 常缩为 이건、이게、이걸。몇 配量词问数量，얼마 问价格。",
       "문구점 ends with 店, a shop. 文具 refers to stationery. The same 店 appears in 서점 (書店), a bookstore.": "문구점（文具店）中的 점（店）表示商店，서점（書店）也有这个字。",
@@ -349,7 +349,7 @@ lessonLocales["zh-Hans"] = {
     },
     "counting": {
       "Listen as a customer buys coffee. Find the price of one cup and the number ordered. Can you work out the bill before hearing the last line?": "听顾客点咖啡，找出每杯多少钱、顾客要几杯。先自己算算总价，再听最后一句核对。",
-      "The counter 분 for people takes native numbers.": "敬称人的量词 분 搭配固有数词。",
+      "The customer asks about 한 잔, then orders 두 잔. Keep 잔 for cups and change the number. How would you order three cups using 주세요?": "顾客先问一杯（한 잔）的价钱，接着点了两杯（두 잔）。量词 잔 不变，只换数字。如果要三杯，你会怎么用 주세요 点单？",
       "Say 하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열. Before a counter the first four become 한, 두, 세, 네. Learn 스물, 서른, 마흔, 쉰, 예순, 일흔, 여든, 아흔 for 20 through 90. Exactly twenty becomes 스무 before a counter. Use 개 for items, 명 for people and 분 to show respect.": "读 하나、둘、셋、넷、다섯、여섯、일곱、여덟、아홉、열。量词前前四个变为 한、두、세、네。二十至九十依次为 스물、서른、마흔、쉰、예순、일흔、여든、아흔。正好二十接量词时用 스무。物品用 개，人用 명，尊称用 분。",
       "Use 일, 이, 삼, 사, 오, 육, 칠, 팔, 구 with 십 (10), 백 (100), 천 (1,000) and 만 (10,000) for prices. Start with the largest unit. Two cups at 2,000 won per cup cost 4,000 won. The count and the price follow different systems.": "读价格用 일、이、삼、사、오、육、칠、팔、구，配合 십（十）、백（百）、천（千）、만（万），从大单位读起。两杯饮料每杯两千韩元，共四千韩元。杯数与价格用不同的数词系统。",
       "빵 entered Korean through Japanese パン, ultimately from Portuguese pão. The immediate source and the older source differ.": "빵 经日语 パン 传入韩语，更早的来源是葡萄牙语 pão。",
@@ -363,7 +363,7 @@ lessonLocales["zh-Hans"] = {
     },
     "calendar": {
       "You want to attend this class. Listen for when it starts and ends. How much time would you need to keep free that afternoon?": "假设你要去上这堂课。听清几点开始、几点结束，再算算那天下午要留出多久。",
-      "“Next Friday” can be ambiguous. Confirm a date as well as a time of day.": "“下周五”可能有歧义。确认时同时说清日期和时刻。",
+      "The two answers end in 시작해요 and 끝나요. Which time would you write beside each verb on a timetable? Listen for 반 in 오후 두 시 반에.": "两句回答分别以 시작해요（开始）和 끝나요（结束）收尾。要是填课程表，你会在这两个词旁边各写几点？留意 오후 두 시 반에 里的 반（半）。",
       "Read year, month, then day. June and October are 유월 and 시월. Use native numbers for the hour, Sino-Korean for minutes. 반 adds half an hour. 오전 is before noon and 오후 is after noon.": "日期依次读年、月、日。六月和十月分别读 유월、시월。钟点用固有数词，分钟用汉字数词。반 表示半小时，오전 是上午，오후 是下午。",
       "세 시 is three o’clock. 세 시간 is three hours. Attach 에 to a specific time or weekday. 오늘 and 내일 normally stand alone. Use 부터 for the beginning and 까지 for the end.": "세 시 是三点，세 시간 是三个小时。具体时刻或星期后接 에，오늘 和 내일 通常单独使用。부터 标记起点，까지 标记终点。",
       "오전 (午前) and 오후 (午後) share 午 “noon.” 前 means before and 後 means after.": "오전（午前）和 오후（午後）都有表示中午的 午，前、後 分别表示之前、之后。",
@@ -377,7 +377,7 @@ lessonLocales["zh-Hans"] = {
     },
     "places": {
       "Someone is giving directions. Listen once for where they are now, then again for where they are going and how they will get there.": "有人在问路。第一遍听现在人在哪儿，第二遍听要去哪儿、怎么去。",
-      "Japanese に and で can help distinguish existence from action.": "熟悉日语的话，可以对照 に 和 で 理解存在地点与动作地点。",
+      "어디에 있어요? asks for a place, so the reply is 역 앞에 있어요. 어떻게 가요? asks how to get there. This time the reply gives the means of travel: 버스로 가요.": "어디에 있어요? 问人在哪儿，所以回答 역 앞에 있어요（在车站前面）。어떻게 가요? 问怎么去，所以回答 버스로 가요（坐公交车去）。",
       "Start with the landmark and follow it with 앞 (front), 뒤 (back), 옆 (side), 안 (inside), 위 (above) or 아래 (below). 에 marks both a destination with 가다 and a location with 있다. 에서 can locate an activity.": "先说参照物，再加 앞（前）、뒤（后）、옆（旁）、안（内）、위（上）或 아래（下）。에 与 가다 搭配表示目的地，与 있다 搭配表示所在地点。에서 可标记活动地点。",
       "Use 에서 for a starting place and 까지 for the endpoint. To name a direction or means, use 으로 after most consonants. Use 로 after a vowel or ㄹ. Compare time intervals with 부터.": "에서 表示出发地点，까지 表示终点。方向或手段在多数辅音后用 으로，元音或 ㄹ 后用 로。时间的起点则常用 부터。",
       "地下鐵 combines 地 “ground,” 下 “below” and 鐵 “iron.” The last element evokes the railway.": "지하철（地下鐵）由地、下、铁构成，“铁”指铁路。",
@@ -391,7 +391,7 @@ lessonLocales["zh-Hans"] = {
     },
     "requests": {
       "At this counter, the customer asks for the menu, orders food, and asks for takeaway. Find the Korean request for each step. Which two ask the server to do something?": "顾客先请店员拿菜单，再点吃的，最后请店员打包。找出每一步用的韩语。哪两句是在请店员帮忙做一件事？",
-      "저기요 can attract attention politely in a café.": "在咖啡馆用 저기요 可以礼貌地招呼店员。",
+      "김밥 두 줄 주세요 tells the barista what to serve. 포장해 주세요 adds how you want it: to go. Try placing the order in those two short sentences.": "김밥 두 줄 주세요 先说要两卷紫菜包饭，포장해 주세요 再说要打包。试着用这两句点一次单。",
       "Place an item or quantity before 주세요. For a favor, combine the action stem with 아 or 어, then add 주세요. 하다 becomes 해. 메뉴 주세요 asks for the menu itself. 보여 주세요 asks someone to show it.": "要东西时把物品或数量放在 주세요 前；请人做事时，动词词干接 아 或 어，再加 주세요。하다 变成 해。메뉴 주세요 是索取菜单，보여 주세요 是请对方给你看。",
       "A recipient can take 한테 or 에게. Compare a destination marked with 에. Start a request with 저기요 to catch someone’s attention. Use 좀 to soften the request and close with 감사합니다.": "接受者用 한테 或 에게，目的地用 에。先用 저기요 招呼对方，加 좀 使请求更委婉，最后用 감사합니다 致谢。",
       "김 is a sheet of seaweed and 밥 is cooked rice. Together 김밥 names the dish. 줄 counts the long rolls.": "김 是海苔，밥 是熟米饭，合起来 김밥 指紫菜包饭。长条状的饭卷用 줄 计数。",
@@ -406,7 +406,7 @@ lessonLocales["zh-Hans"] = {
     "meeting": {
       "Hear the words, then arrange a meeting": "先听词，再模拟约见面",
       "Two classmates need a new place to meet. Before opening the translations, find the time they keep and the place they choose. Listen for 그럼 when one friend suggests a solution.": "两个同学要换个地方见面。先别看译文，找出他们仍约在几点、最后改到哪里。听听朋友提议换地方时，是怎样用 그럼 接话的。",
-      "A short confirmation like 세 시에 도서관 앞에서요? is natural when checking two details.": "确认细节时，可以简短地问 세 시에 도서관 앞에서요?（三点在图书馆门口吗？）。",
+      "The café is closed, so the classmates change the meeting place. Did they change the time too? Use 세 시에 and 도서관 앞에서 to confirm the whole plan aloud.": "咖啡馆关门了，两人改了见面地点。时间也改了吗？试着把 세 시에（三点）和 도서관 앞에서（在图书馆前）放进一句话，确认怎么碰面。",
       "Ask 누가 for the person doing the action. Ask 누구하고 for a companion. 하고 joins either noun shape. Use 이랑 after a consonant and 랑 after a vowel. Check the time and number of people separately.": "问动作执行者用 누가，问同行者用 누구하고。하고 可接任何名词，이랑 接在收音后，랑 接在元音后。分别确认时间和人数。",
       "Keep the time with 에. Mark the new destination with 에 on the way there and the meeting place with 에서. For a quick check, repeat the details with 요. Confirm the head count before ordering.": "时间用 에，前往的新目的地也用 에，见面地点用 에서。复述细节时加 요 即可简短确认。点单前记得核对人数。",
       "그럼 is a shortened 그러면. The conditional 면 helps explain the meaning “if so” or “in that case.”": "그럼 是 그러면 的缩略形式。其中的条件词尾 면 有助于理解“既然如此、那样的话”的意思。",
@@ -420,7 +420,7 @@ lessonLocales["zh-Hans"] = {
     },
     "respect": {
       "Find out where the professor is and where Minji is. Listen for the two ways of saying someone is in a place.": "教授在哪里？敏智又在哪里？先找出两人的位置，再听说某人“在”一个地方时，对话用了哪两个动词。",
-      "In a first meeting, a title such as 교수님 is useful when the relationship is clear.": "初次见面时，如果知道对方的身份，可以用 교수님（教授）等称谓。",
+      "Who is in the office, and who is in the library? Answer first about the professor with 연구실에 계세요, then about Minji with 도서관에 있어요.": "谁在办公室，谁在图书馆？先用 연구실에 계세요 回答教授在哪儿，再用 도서관에 있어요 回答 민지 在哪儿。",
       "Who is listening? A formal announcement can use ㅂ니다 after a vowel or 습니다 after most consonants. Questions use ㅂ니까 or 습니까. A final ㄹ drops before ㅂ. Who is acting? For a respected subject, add 시 after a vowel or 으시 after most consonants. 께서 can replace 이 or 가.": "先确定听者。正式陈述在元音后接 ㅂ니다，多数辅音后接 습니다；问句用 ㅂ니까 或 습니까。ㄹ 在 ㅂ 前脱落。再确定主语。尊敬主语时，元音后加 시，多数辅音后加 으시，께서 可替代 이/가。",
       "Use 계시다 for a respected person’s presence and 드시다 for their eating or drinking. Use 드리다 when you give to someone you honor. In context, 세요 can describe a respected person or politely ask someone to act.": "表示受尊敬者在场用 계시다，吃喝用 드시다，向其给予某物用 드리다。세요 既可描述受尊敬者，也可礼貌地请人做事，要结合语境判断。",
       "교수님 combines 敎授 “professor” with the respectful suffix 님. Notice the same suffix on 선생님.": "교수님 由 교수（敎授）和敬称后缀 님 构成。선생님 也有这个后缀。",
@@ -434,7 +434,7 @@ lessonLocales["zh-Hans"] = {
     },
     "ability": {
       "Listen for two separate answers: which sport does the speaker want to learn, and why can’t they go today?": "听清两件事：对方想学哪项运动？今天又为什么去不了？",
-      "Learn 수업이 있어서 as a chunk meaning “because I have class.” Unit 16 takes it apart.": "先把 수업이 있어서 当作“因为我有课”来记，第 16 课再分析结构。",
+      "오늘은 수업이 있어서 못 가요 gives a reason for declining. Which part means “I have class,” and which says “I can’t go”? Try answering the invitation with a reason of your own.": "对方用 오늘은 수업이 있어서 못 가요 婉拒邀请。哪一段说“今天有课”，哪一段说“去不了”？试着换成你自己的理由来回答。",
       "Attach 고 싶어요 to the action stem to express your own desire. With a questioning tone you can ask a listener about theirs. Use 고 싶어 해요 to report the wish someone else shows.": "动词词干后接 고 싶어요 表示自己的愿望，用疑问语调可询问听者的愿望。描述别人表现出来的愿望用 고 싶어 해요。",
       "Put ㄹ after a vowel, keep an existing ㄹ or add 을 after another consonant. Leave spaces around 수. 있어요 makes the action possible and 없어요 rules it out. 잘해요 says someone is good at it. A schedule conflict can block even a skilled person.": "元音后加 ㄹ，已有 ㄹ 时保留，其他辅音后加 을。수 前后留空格。있어요 表示能做，없어요 表示不能做；잘해요 表示擅长。即使擅长某事，也可能因时间冲突而做不了。",
       "수영 (水泳) joins 水 “water” and 泳 “swim.” Korean also borrows sports terms, as in 클라이밍 from English.": "수영（水泳）由“水”和“泳”构成。韩语也借用外来体育词汇，如来自英语的 클라이밍（攀岩）。",
@@ -448,7 +448,7 @@ lessonLocales["zh-Hans"] = {
     },
     "plans": {
       "Who suggests the film, who suggests a time, and who takes responsibility for the tickets? Listen for the ending on the last line.": "谁提议看电影，谁提了时间，最后又是谁负责买票？留意最后一句的词尾。",
-      "With a new acquaintance, a proposal such as 같이 갈까요? often gives more room to respond than asking directly what the other person wants.": "对刚认识的人说 같이 갈까요?（要一起去吗？），可以让对方自然地参与决定。",
+      "When you hear 몇 시에 볼까요?, suggest your own time using the reply 세 시는 어때요? as a model. Then switch roles and respond to your partner’s suggestion.": "听到 몇 시에 볼까요?（几点看？）时，照着 세 시는 어때요?（三点怎么样？）提议另一个时间。再交换角色，回应同伴的提议。",
       "Use ㄹ or 을 거예요 for a plan or prediction. A question ending in ㄹ까요 or 을까요 can invite a joint decision. With the weather it asks for a judgment. Let the context tell you which.": "ㄹ/을 거예요 表示计划或预测。ㄹ까요/을까요 可以邀请对方共同决定，询问天气时则是征求判断。要结合语境理解。",
       "Ask a familiar peer about their preference with ㄹ래요 or 을래요. To volunteer in response to a need, use ㄹ게요 or 을게요. Promise something you can control. Use 예매 for advance ticket purchases and 예약 for a reservation.": "询问熟人的意愿可用 ㄹ래요/을래요。回应对方需要、主动承担事情用 ㄹ게요/을게요，承诺的事应在自己控制范围内。预购票用 예매，预约用 예약。",
       "예매 (豫買) combines “in advance” and “buy.” Compare 예약 (豫約), arranging something in advance.": "예매（豫買）就是提前购买。比较 예약（豫約），即提前约定。",
@@ -462,7 +462,7 @@ lessonLocales["zh-Hans"] = {
     },
     "connections": {
       "Why did the speaker miss yesterday’s outing? What makes today different? Listen for the reason before each main verb.": "昨天为什么没去成？今天又有什么不同？听听主要动作前面是怎么交代理由的。",
-      "The person waiting asks why you didn’t come. You can reply that you couldn’t go. The viewpoint changes.": "等候的人问你为什么没来，你可以回答自己没能去。注意“来”和“去”反映的视角。",
+      "The classmate who was there asks 왜 못 왔어요? (“Why couldn’t you come?”). The other replies 못 갔어요 (“I couldn’t go”). Retell both sides and switch between 오다 and 가다 as you change roles.": "在场的同学问 왜 못 왔어요?（怎么没能来？），另一位答 못 갔어요（没能去）。试着分别替两人说一遍，换角色时留意“来” 오다 和“去” 가다。",
       "Attach 고 to a stem to link events. In this example only the final predicate marks past time. With 지만 you lead the listener to expect a contrast. Try switching the link and notice how the same facts feel different.": "词干接 고 可连接动作，本例只在最后的谓语标过去时。지만 提示后面有转折。换个连接词，体会同一组事实表达出的差别。",
       "Reuse the vowel choices from Unit 01 before 서. 가서 can set up the location for the next action. 피곤해서 gives a cause. To give a reason for a suggestion or instruction, try 니까 after a vowel or 으니까 after most consonants.": "서 前的元音选择与第 01 课相同。가서 可交代下一动作的地点，피곤해서 表示原因。为建议或指示给理由时，元音后可接 니까，多数辅音后接 으니까。",
       "피곤하다 combines 疲困 “fatigue” with 하다. Replace 하다 with 해서 to give tiredness as a reason.": "피곤하다 由 피곤（疲困）和 하다 组成。把 하다 换成 해서，就能用疲倦来说明原因。",
@@ -476,7 +476,7 @@ lessonLocales["zh-Hans"] = {
     },
     "rules": {
       "At the gallery, what can you do with a camera? What can you decide for yourself about your bag? Listen to the answers before checking the text.": "在美术馆，相机可以怎么用？包又可以怎么处理？先听工作人员的回答，再看译文。",
-      "These rules belong to our imaginary gallery. Ask a staff member if a real sign is unclear.": "这里是虚构展馆的规定。在真实展馆遇到不清楚的标识，可以询问工作人员。",
+      "The visitor asks 가방을 맡겨야 해요? Listen to 안 맡겨도 돼요. Can the visitor keep the bag? Compare that with the rule for flash: 플래시는 쓰면 안 돼요.": "参观者问 가방을 맡겨야 해요?（必须寄存包吗？）。听到 안 맡겨도 돼요，你觉得包能随身带吗？再对照闪光灯的规定：플래시는 쓰면 안 돼요。",
       "Add 면 after a vowel or ㄹ and 으면 after most consonants. 듣다 changes to 들으면. The condition comes first. To ask permission, use 아도 or 어도 plus 돼요 with a questioning tone.": "条件放前面。元音或 ㄹ 后接 면，多数辅音后接 으면；듣다 变成 들으면。询问是否允许时，用 아도/어도 돼요 加疑问语调。",
       "Use 아야 or 어야 해요 to require something. A condition followed by 안 돼요 prohibits it. Placing 안 before the action in 안 해도 돼요 gives permission to skip it. 지 마세요 is a direct request to stop or refrain.": "아야/어야 해요 表示必须做。条件后加 안 돼요 表示禁止。안 해도 돼요 中，안 放在动作前，表示可以不做。지 마세요 则直接请人别做。",
       "사진 (寫眞) combines 寫 “depict” with 眞 “truth.” The verb 찍다 turns the noun into the action of taking a picture.": "사진（寫眞）由“写、描绘”和“真”构成。与 찍다 搭配，사진을 찍다 就是拍照。",
@@ -490,7 +490,7 @@ lessonLocales["zh-Hans"] = {
     },
     "reschedule": {
       "Find the reason Friday is impossible. Then listen for three details: the replacement day, who will contact the professor and whether the room changes.": "先听周五为什么不行，再弄清楚改到哪天、谁联系教授、地点变不变。",
-      "친구한테 연락해요 is fine for a friend. With a professor as recipient, try 교수님께 연락드려요.": "联系朋友可以说 친구한테 연락해요。联系教授可以说 교수님께 연락드려요。",
+      "토요일로 바꿀까요? proposes a new day. 장소는 같아요 tells you what stays the same. Tell your partner which detail to change in the calendar.": "토요일로 바꿀까요? 提议改到星期六。听到 장소는 같아요 后，想想日程表上该改哪一项、保留哪一项，再告诉同伴。",
       "Professor Kim’s workshop is Friday at three in the reading room. Bring a student card. State the conflict, suggest Saturday instead and check the other person’s availability. 로 can mark the new option.": "金教授的工作坊原定周五三点在阅览室举行，需带学生证。说明冲突，提议改到周六，再确认对方是否有空。로 可标记新选项。",
       "Volunteer with ㄹ게요. Respect the professor as the recipient with 께 and 드리다. When you address the professor, report the confirmed time and place using formal endings. Keep the facts fixed.": "用 ㄹ게요 主动承担。向教授表达时用 께 和 드리다 表示尊敬，再用正式词尾报告确认好的时间和地点。前后信息应一致。",
       "연락 (連絡) means contact. Add 드리다 for a humble way of contacting someone. The two ㄹ sounds in [열락] are a pronunciation change.": "연락（連絡）表示联系。加 드리다 可谦逊地表示主动联系对方。[열락] 中连续的两个 ㄹ 来自音变。",
@@ -504,7 +504,7 @@ lessonLocales["zh-Hans"] = {
     },
     "descriptions": {
       "Listen to the lost-property conversation. Which two features let you pick out the bag before anyone points to it?": "听失物招领处的对话。还没等对方指给你看，哪两个特征就能帮你认出那个包？",
-      "As in Japanese, the modifier comes before the noun. In Korean, check both the predicate class and its time.": "修饰成分放在名词前，与日语相似。韩语还要区分谓词类别和动作时间。",
+      "In 작은 검은색 가방이요, the owner gives two clues before 가방: size, then color. Describe your own bag the same way and see if your partner can pick it out.": "失主说 작은 검은색 가방이요，在 가방 前面先说大小，再说颜色。照这个顺序描述一下你的包，让同伴找一找。",
       "Replace the sentence ending with 은 after a consonant or ㄴ after a vowel. Put the description before the noun. A final ㄹ drops before ㄴ in 길다 → 긴. Words ending in 있다 or 없다 use 는 here.": "用定语词尾替换句末词尾：有收音接 은，元音后接 ㄴ，把描述放在名词前。길다 → 긴 中 ㄹ 在 ㄴ 前脱落。以 있다 或 없다 结尾的词在这里用 는。",
       "With an ongoing or habitual action, use 는 before the noun. Drop ㄹ in 만들다 → 만드는. Move the shared noun outside its clause. The markers left behind tell you whether it was the doer or the object.": "进行中或习惯性的动作用 는 修饰名词。만들다 → 만드는 中 ㄹ 脱落。把两部分共有的名词移到修饰语后，保留下来的助词能帮助判断它原来是主语还是宾语。",
       "검은색 combines 검은, the descriptive form of 검다 “to be black,” with 色 “color.” This is a mixed native and Sino-Korean word.": "검은색 由固有词 검다（黑）的修饰形 검은 与汉字词 색（色）构成。",
@@ -518,7 +518,7 @@ lessonLocales["zh-Hans"] = {
     },
     "relative-time": {
       "Listen for when the speaker bought the Korean book and when they are reading it. What do they say about the next book?": "听清这本韩语书是什么时候买的、什么时候读的。下一本书买了吗？",
-      "The time of the description need not match the end of the sentence.": "修饰语的时间可以与主句谓语的时间不同。",
+      "In 다음에 읽을 책도 샀어요?, the reading is still ahead, but the question asks whether the purchase already happened. Say the line again and listen for 읽을 and 샀어요.": "다음에 읽을 책도 샀어요? 问的是“接下来要读的书也买了吗？”。书打算以后读，问的却是已经买了没有。再说一遍，留意 읽을 和 샀어요。",
       "Before a noun, use ㄴ or 은 for a completed action, 는 for an ongoing or repeated action, and ㄹ or 을 for an intended one. The time word can sit inside this description. Compare 영화 after 보다.": "在名词前，已完成的动作用 ㄴ/은，进行中或反复的动作用 는，预期的动作用 ㄹ/을。时间词也可放在修饰语内。比较 보다 修饰 영화 时的形式。",
       "좋은 describes a quality. 읽은 signals a completed action. In a longer sentence, first find the noun that finishes the description. Its particle tells you what job that entire phrase has in the main sentence.": "좋은 描述性质，읽은 表示已完成的动作。遇到长句，先找修饰语后面的名词，再看它的助词，确定整个短语在主句中的作用。",
       "한국어 (韓國語) combines 韓國 “Korea” with 語 “language.” Compare 영어 (英語), English.": "한국어（韓國語）由 韓國 和表示语言的 語 组成。比较 영어（英語）。",
@@ -532,7 +532,7 @@ lessonLocales["zh-Hans"] = {
     },
     "choices": {
       "Listen for two different recommendations. Which café is quieter, and which costs less? The same café need not win both comparisons.": "分别听出哪家店更安静、哪家更便宜。这两个问题的答案可能不是同一家。",
-      "Use 어느 to choose among specific cafés and 어떤 to ask what kind you want.": "从几家特定咖啡馆中选择用 어느，询问想要哪种咖啡馆用 어떤。",
+      "어느 카페가 더 조용해요? asks you to pick the quieter café. In the answer, 별 카페보다 gives the point of comparison. Which café would you recommend for a quiet afternoon?": "어느 카페가 더 조용해요? 要你选出更安静的咖啡馆。回答里的 별 카페보다 表示“和 별 咖啡馆相比”。如果想找个清静的地方坐一下午，你会推荐哪家？",
       "Attach 보다 to the reference point. Keep it on the same café when you move the words around. Swap the two cafés and their roles to reverse the claim. Use 더 for more, 덜 for less, and 가장 or 제일 for the top of a named set.": "比较基准后接 보다。即使调整语序，它仍跟着同一家咖啡馆。交换两家的角色，比较方向就反过来。더 表示更，덜 表示较少，가장 或 제일 表示某个范围内的最高程度。",
       "도 adds another option. 만 narrows the choice. In the restrictive 밖에 pattern, use a negative predicate. Offer alternatives with 나 after a vowel or 이나 after a consonant. Either choice is fine here.": "도 表示“也”，만 表示“只”。밖에 表示限定时与否定谓语搭配。提供选择时，元音后用 나，辅音后用 이나，表示任一项皆可。",
       "현금 (現金) joins 現 “present” and 金 “money” in the sense of funds available on the spot. Compare 가격 (價格), the price of something.": "현금（現金）指手头可用的现金。比较 가격（價格），即物品的价格。",
@@ -546,7 +546,7 @@ lessonLocales["zh-Hans"] = {
     },
     "experience": {
       "Has the speaker hiked in Korea? Listen for the answer and the advice that follows. When will the speaker check the weather?": "对方在韩国爬过山吗？听听怎么回答，以及朋友接着给了什么建议。对方打算什么时候看天气预报？",
-      "한번 can soften a suggestion. Write 한 번 for a literal count of one time.": "한번 可让建议更柔和。确实在数“一次”时，分开写 한 번。",
+      "In 가을에 한번 가 보세요, the speaker encourages a friend to give hiking a try. Read it as an invitation. If you were counting exactly one trip, you would write 한 번.": "가을에 한번 가 보세요 是在建议朋友秋天去爬山试试。用提建议的口吻说一遍。如果要数次数，明确说“去一次”，就把 한 번 分开写。",
       "보다 on its own means see or watch. After an action in 아 or 어 form it can mean “try.” Use 보세요 to suggest an experiment. The past form 봤어요 reports a trial.": "보다 单独使用表示看；接在动作的 아/어 形式后可以表示尝试。보세요 可建议对方试试，봤어요 表示曾经试过。",
       "Use the completed modifier ㄴ or 은 before 적이 있어요 to ask about a past experience. A plain past can report a particular event. Use 기 전에 for something you do before the event, and ㄴ or 은 후에 for something you do afterward.": "询问经历时，用完成形定语词尾 ㄴ/은 加 적이 있어요。普通过去时可报告一件具体的事。기 전에 表示在某事之前，ㄴ/은 후에 表示在某事之后。",
       "등산 (登山) is literally “ascend” plus “mountain.” Add 하다 to name the activity as a verb.": "등산（登山）就是登上山。加 하다 可组成表示这项活动的动词。",
@@ -560,7 +560,7 @@ lessonLocales["zh-Hans"] = {
     },
     "sound-lab": {
       "Listen to the conversation for two things: what the soup is like and what part of the flower catches the speaker’s eye. Then replay the words 국물 and 꽃잎 in context.": "先听懂两件事：汤怎么样？说话的人注意到花的哪个部分？再回到整句里听 국물 和 꽃잎。",
-      "In 꽃이 and 꽃잎이, the spelling starts with 꽃 both times. Listen for the difference between [꼬치] and [꼰니피]. What follows the flower in each word?": "꽃이 和 꽃잎이 的拼写都以 꽃 开头。听 [꼬치] 和 [꼰니피] 的区别。每个词的 꽃 后接的是什么？",
+      "In 저 꽃이 보여요?, listen for 치 in 꽃이 [꼬치]. In the reply, listen for 니 in 꽃잎이 [꼰니피]. Now say the question and answer aloud. Can you hear that difference in your own voice?": "听问句 저 꽃이 보여요?，留意 꽃이 [꼬치] 里的 치。再听答句，留意 꽃잎이 [꼰니피] 里的 니。自己把这两句连起来说一遍，听得出这两个音的区别吗？",
       "A sound that can distinguish words is an **음운 (音韻)**. When its environment changes what you hear, ask two questions. What happened to the sound? Which neighboring sound or word part explains it?": "能区别词义的语音单位叫 음운（音韻）。听到读音受环境影响时，先问哪个音发生了什么变化，再找触发变化的相邻语音或构词成分。",
       "Korean school grammar groups 음운 변동 (音韻 變動) into four types. Follow the sounds, even when the number of written blocks stays the same. In the diagrams, A and B stand for sounds. ∅ means no sound.": "韩国学校语法把 음운 변동（音韻變動）分为四类。即使音节块数相同，也要按实际语音分析。图中 A、B 表示音，∅ 表示没有声音。",
       "When a sound just moves": "音只移动位置时",
@@ -586,7 +586,7 @@ lessonLocales["zh-Hans"] = {
     },
     "day-out": {
       "The friends lose their first choice of exhibition. Find their alternative and listen for who offers to book it.": "朋友原想看的展览没票了。听清他们改看什么，又是谁主动提出订票。",
-      "Keep the plan friendly and the order polite. At the counter you can omit the subject when it’s clear who is ordering.": "用亲切语气商量计划，用礼貌语气点单。在柜台前，双方都清楚谁在点单时可省略主语。",
+      "표가 매진됐어요 explains why the first plan falls through. Listen for 그럼 (“in that case”) at the start of the reply. Which exhibition does the friend suggest instead?": "표가 매진됐어요 说明原来的计划为什么行不通。朋友接着用 그럼（那就……）提出另一个去处。朋友建议去看哪个展览？",
       "Two people share 18,000 won and prefer photography. A photo exhibition starts at two. A painting exhibition starts at three beside the library. Both last an hour. The café closes at five. Ask about photography inside, choose between a bus and walking, then offer to book.": "两人共有一万八千韩元，偏好摄影。摄影展两点开始，图书馆旁的绘画展三点开始，两场都持续一小时，咖啡馆五点关门。询问能否拍照，选公交或步行，再主动提出订票。",
       "The photo show sells out. Keep the meeting point, give the reason, and confirm the later start. A 20-minute walk or a 10-minute bus ride fits if you meet at 2:30. Travel is prepaid. Allow time for drinks after the show.": "摄影展已售罄。保留集合地点，解释原因，确认较晚的开场时间。两点半集合的话，步行二十分钟或坐公交十分钟都来得及。交通费已付，记得给看展后的饮品留出时间。",
       "입장료 (入場料) combines 入場 “entry” and 料 “fee.” A ticket 표 is what you receive after paying the fee.": "입장료（入場料）由表示入场的 入場 和表示费用的 料 组成。표 是付费后拿到的票。",

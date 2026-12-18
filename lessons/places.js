@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "지금 어디에 있어요?", "Where are you now?"], ["B", "역 앞에 있어요.", "I’m in front of the station."], ["A", "도서관에 어떻게 가요?", "How do you get to the library?"], ["B", "버스로 가요.", "I go by bus."]]
         },
         {"type": "breakdown", "chunks": [["Location", 2], ["Predicate", 1]], "line": "역 앞에 있어요.", "parts": ["역 · station", "앞 + 에 · in front of", "있어요 · am located"]},
-        {"type": "tip", "title": "In conversation", "text": "Japanese に and で can help distinguish existence from action."}
+        {"type": "tip", "title": "In conversation", "text": "어디에 있어요? asks for a place, so the reply is 역 앞에 있어요. 어떻게 가요? asks how to get there. This time the reply gives the means of travel: 버스로 가요."}
       ]
     },
     {

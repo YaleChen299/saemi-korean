@@ -94,7 +94,7 @@ window.HARU_LESSONS.push({
           ["민준이에요.","I’m Minjun. · 준 ends in the consonant ㄴ.",["verb"]],
           ["학생이에요.","I’m a student. · 생 ends in ㅇ.",["verb"]]
         ]},
-        {type:"tip",title:"Your turn",text:"Say 안녕하세요, pause, then introduce yourself with 저는 and your name. Finish with 만나서 반가워요."},
+        {type:"tip",title:"Your turn",text:"Say 안녕하세요, then introduce yourself with 저는 and your name. Finish your name with 예요 after a vowel or 이에요 after a final consonant, as in 유나예요 and 민준이에요."},
         {"type": "repair", "ask": "Introduce Minjun. Which ending follows 준?", "answer": "저는 민준이에요.", "why": "준 ends in ㄴ. Compare 유나예요, where 나 ends in a vowel."}
       ]
     },

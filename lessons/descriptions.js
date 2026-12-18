@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["Lost-property clerk", "어떤 가방을 찾아요?", "What kind of bag are you looking for?"], ["Bag owner", "작은 검은색 가방이요.", "A small black bag."], ["Lost-property clerk", "저기 있는 가방이에요?", "Is it the bag over there?"], ["Bag owner", "네, 맞아요.", "Yes, that’s right."]]
         },
         {"type": "breakdown", "chunks": [["Description", 1], ["Object", 1], ["Predicate", 1]], "line": "어떤 가방을 찾아요?", "parts": ["어떤 · what kind of", "가방 + 을 · bag, object", "찾 + 아요 · are you looking for"]},
-        {"type": "tip", "title": "In conversation", "text": "As in Japanese, the modifier comes before the noun. In Korean, check both the predicate class and its time."}
+        {"type": "tip", "title": "In conversation", "text": "In 작은 검은색 가방이요, the owner gives two clues before 가방: size, then color. Describe your own bag the same way and see if your partner can pick it out."}
       ]
     },
     {

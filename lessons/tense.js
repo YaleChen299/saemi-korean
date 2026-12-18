@@ -23,7 +23,7 @@ window.HARU_LESSONS.push({
         {type: "text", text: "Find two actions in the conversation: what did B finish yesterday, and what is B doing now? Check the time words first, then look at the verb endings."},
         {"type": "exchange", register: {level: "해요체", note: "지금은요? leaves the action understood. The speaker can ask a short follow-up and still sound polite by keeping 요."}, "rows": [["A", "어제 뭐 했어요?", "What did you do yesterday?"], ["B", "논문을 읽었어요.", "I read a paper."], ["A", "지금은요?", "And now?"], ["B", "지금은 요약을 쓰고 있어요.", "I’m writing a summary now."]]},
         {"type": "breakdown", "chunks": [["Time", 1], ["Object", 1], ["Action in progress", 2]], "line": "지금은 요약을 쓰고 있어요.", "parts": ["지금 + 은 · as for now", "요약 + 을 · summary, object", "쓰 + 고 · write, linking to 있어요", "있어요 · marks an ongoing action"]},
-        {"type": "tip", "title": "In conversation", "text": "내일 만나요 can confirm an appointment on tomorrow’s calendar. 내일 만날 거예요 makes the plan explicit."}
+        {"type": "tip", "title": "In conversation", "text": "After 논문을 읽었어요, the classmate asks 지금은요? (“And now?”). Answer with what you’re doing right now. You can borrow 쓰고 있어요 from the reply."}
       ]
     },
     {

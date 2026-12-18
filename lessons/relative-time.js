@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Description", 2], ["Subject", 1], ["Question word", 1]], "line": "지금 읽는 책이 뭐예요?", "parts": ["지금 · now", "읽 + 는 · reading", "책 + 이 · book, subject", "뭐 + 예요 · what is it"]},
-        {"type": "tip", "title": "In conversation", "text": "The time of the description need not match the end of the sentence."}
+        {"type": "tip", "title": "In conversation", "text": "In 다음에 읽을 책도 샀어요?, the reading is still ahead, but the question asks whether the purchase already happened. Say the line again and listen for 읽을 and 샀어요."}
       ]
     },
     {

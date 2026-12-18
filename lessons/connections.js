@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Reason", 2], ["Result", 2]], "line": "일이 많아서 못 갔어요.", "parts": ["일 + 이 · work, subject", "많 + 아서 · because there was a lot", "못 · could not", "가 + 았어요 · went"]},
-        {"type": "tip", "title": "In conversation", "text": "The person waiting asks why you didn’t come. You can reply that you couldn’t go. The viewpoint changes."}
+        {"type": "tip", "title": "In conversation", "text": "The classmate who was there asks 왜 못 왔어요? (“Why couldn’t you come?”). The other replies 못 갔어요 (“I couldn’t go”). Retell both sides and switch between 오다 and 가다 as you change roles."}
       ]
     },
     {

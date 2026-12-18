@@ -26,7 +26,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "수업이 몇 시에 시작해요?", "What time does class start?"], ["B", "오후 두 시 반에 시작해요.", "It starts at 2:30 p.m."], ["A", "몇 시에 끝나요?", "When does it finish?"], ["B", "네 시에 끝나요.", "It finishes at four."]]
         },
         {"type": "breakdown", "chunks": [["Time", 4], ["Predicate", 1]], "line": "오후 두 시 반에 시작해요.", "parts": ["오후 · in the afternoon", "두 · two", "시 · o’clock", "반 + 에 · at half past", "시작 + 해요 · starts"]},
-        {"type": "tip", "title": "In conversation", "text": "“Next Friday” can be ambiguous. Confirm a date as well as a time of day."}
+        {"type": "tip", "title": "In conversation", "text": "The two answers end in 시작해요 and 끝나요. Which time would you write beside each verb on a timetable? Listen for 반 in 오후 두 시 반에."}
       ]
     },
     {

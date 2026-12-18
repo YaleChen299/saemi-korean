@@ -27,7 +27,7 @@ window.HARU_LESSONS.push({
           rows: [["A", "국물이 어때요?", "How’s the broth?"], ["B", "국물이 맛있어요.", "The broth is delicious."], ["A", "저 꽃이 보여요?", "Can you see that flower?"], ["B", "네, 꽃잎이 예뻐요.", "Yes, the petals are pretty."]]
         },
         {"type": "breakdown", "chunks": [["Response", 1], ["Subject", 1], ["Predicate", 1]], "line": "네, 꽃잎이 예뻐요.", "parts": ["네 · yes", "꽃 + 잎 + 이 · petal, subject", "예쁘 + 어요 · is pretty"]},
-        {type:"tip", title:"Listen for one difference", text:"In 꽃이 and 꽃잎이, the spelling starts with 꽃 both times. Listen for the difference between [꼬치] and [꼰니피]. What follows the flower in each word?"},
+        {type:"tip", title:"Listen for one difference", text:"In 저 꽃이 보여요?, listen for 치 in 꽃이 [꼬치]. In the reply, listen for 니 in 꽃잎이 [꼰니피]. Now say the question and answer aloud. Can you hear that difference in your own voice?"},
         {type:"text", text:"A sound that can distinguish words is an **음운 (音韻)**. When its environment changes what you hear, ask two questions. What happened to the sound? Which neighboring sound or word part explains it?"}
       ]
     },

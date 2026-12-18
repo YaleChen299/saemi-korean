@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Volunteer", 1], ["Promise", 1]], "line": "제가 예매할게요.", "parts": ["저 + 가 → 제가 · I, the volunteer", "예매하 + ㄹ게요 · I’ll book the tickets"]},
-        {"type": "tip", "title": "In conversation", "text": "With a new acquaintance, a proposal such as 같이 갈까요? often gives more room to respond than asking directly what the other person wants."}
+        {"type": "tip", "title": "In conversation", "text": "When you hear 몇 시에 볼까요?, suggest your own time using the reply 세 시는 어때요? as a model. Then switch roles and respond to your partner’s suggestion."}
       ]
     },
     {

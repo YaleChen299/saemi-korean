@@ -31,7 +31,7 @@ window.HARU_LESSONS.push({
           ]
         },
         {"type": "breakdown", "chunks": [["Response", 1], ["Volunteer", 1], ["Recipient", 1], ["Promise", 1]], "line": "네, 제가 교수님께 연락드릴게요.", "parts": ["네 · yes", "제가 · I, the volunteer", "교수님 + 께 · to the professor", "연락드리 + ㄹ게요 · I’ll get in touch respectfully"]},
-        {"type": "tip", "title": "In conversation", "text": "친구한테 연락해요 is fine for a friend. With a professor as recipient, try 교수님께 연락드려요."}
+        {"type": "tip", "title": "In conversation", "text": "토요일로 바꿀까요? proposes a new day. 장소는 같아요 tells you what stays the same. Tell your partner which detail to change in the calendar."}
       ]
     },
     {
