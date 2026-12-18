@@ -276,10 +276,14 @@ input{color:var(--ink);border:0;outline:0!important;width:100%;min-width:0;backg
 .word-study h3{margin:26px 0 12px}
 .word-study p,.family-prompt p{margin:9px 0 12px}
 .word-sources{margin-top:16px;font-size:.9rem}
-.family-prompt{margin-top:25px;background:var(--subtle);padding:18px 20px;border-radius:15px}
+.family-prompt{
+  --green:var(--logo-ink);--deep:var(--logo-ink);--mint:var(--origin-line);
+  margin-top:25px;padding:18px 20px;border:1px solid var(--origin-line);border-radius:15px;background:var(--origin-wash)
+}
 .family-prompt+.block{margin-top:20px}
-.family-question+.family-question{border-top:1px solid var(--hair);margin-top:10px;padding-top:12px}
-.family-prompt .tagline{margin-bottom:5px}
+.family-question+.family-question{border-top:1px solid var(--origin-line);margin-top:10px;padding-top:12px}
+.family-prompt .tagline{display:flex;align-items:center;gap:9px;margin-bottom:10px;color:var(--logo-ink)}
+.family-prompt .tagline img{flex:none}
 .family-prompt details{border:0}
 .family-prompt summary{font-size:.95rem;padding:7px 0}
 .family-prompt .components{margin-bottom:12px}
@@ -647,8 +651,8 @@ nav{gap:clamp(12px,2vw,28px)}
 .course-about h2{margin:1.7rem 0 .6rem;font-size:1.25rem}
 .course-about p{margin:.6rem 0}
 .course-about .actions{justify-content:flex-start;flex-wrap:wrap}
-:root{--logo-ink:#18627c}
-:root[data-theme="dark"]{--logo-ink:#99d7e8}
+:root{--logo-ink:#18627c;--origin-wash:#eef7fa;--origin-line:#c7e2eb}
+:root[data-theme="dark"]{--logo-ink:#99d7e8;--origin-wash:#182f39;--origin-line:#334f5d}
 .brand,.course-about h1{color:var(--logo-ink)}
 .course-about .saemi-dark,:root[data-theme="dark"] .course-about .saemi-light{display:none}
 :root[data-theme="dark"] .course-about .saemi-dark{display:block}

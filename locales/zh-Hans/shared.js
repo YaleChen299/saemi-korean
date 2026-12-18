@@ -2540,6 +2540,7 @@ Object.assign(lessonLocales["zh-Hans"].catalog, {
   "별빛 is starlight. The first part tells you where the light comes from.": "별빛 就是星光。前面的 별 说明光来自哪里。",
   "수영 is swimming. What does 장 (場) add in 수영장?": "수영 是“游泳”。加上 장（場）变成 수영장，意思有什么变化？",
   "장 (場) means a place. 수영 (水泳) names the activity, and 수영장 (水泳場) names the place where you swim.": "장（場）指场所。수영（水泳）是游泳这项活动，수영장（水泳場）就是游泳的地方，也就是游泳池。",
+  "Trace the roots": "溯源",
   "In 연습 (練習), which character suggests learning through repetition?": "연습（練習）里，哪个字有反复练习的意思？",
   "What wish do 안 (安) and 녕 (寧) express when you greet someone?": "用 안녕 打招呼时，안（安）和 녕（寧）这两个字寄托了什么祝愿？",
   "Both characters suggest peace. 안녕 expresses a wish for well-being, which helps explain why friends can use it for both hello and goodbye. You can also see 안 (安) in 안전 (安全), “safety.”": "安、寧都有平安的意思。朋友见面和道别时都可以说 안녕，问候里含着祝对方平安的心意。안전（安全）里也有这个 안（安）。",

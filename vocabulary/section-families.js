@@ -206,7 +206,7 @@ function relatedWordPrompt({entry,other,root,cue,index,id,introduce}){
 
 function familyPromptGroup(cards){
   if(!cards.length)return ""
-  return '<aside class="family-prompt">'+tagline("Word families")+cards.map(({entry,question,answer})=>
+  return '<aside class="family-prompt"><div class="tagline"><img src="assets/saemi-icon.svg" width="30" height="30" alt=""><span><span lang="ko">어원 따라</span> · '+escapeHTML(lessonTranslation("Trace the roots"))+'</span></div>'+cards.map(({entry,question,answer})=>
     '<div class="family-question"><div class="form-line">'+wordSound(entry)+'<span class="small">'+escapeHTML(wordMeaning(entry))+'</span></div>'+
     '<details><summary>'+escapeHTML(lessonTranslation(question))+' '+icon("down",16)+'</summary>'+
     wordForm(entry)+'<p>'+prose(answer)+'</p>'+componentLinks(entry,true)+
