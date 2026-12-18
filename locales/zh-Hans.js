@@ -220,7 +220,9 @@ lessonLocales["zh-Hans"] = {
     },
     "present": {
       "Listen to the morning conversation. What two things does B do? Find the verb at the end of each answer and repeat it with 요.": "听这段关于早晨的对话。B 说自己做哪两件事？找出回答中两个句末的动词，带着 요 一起读。",
-      "Use 해요체 in everyday polite conversation. 바빠요 already describes a state and needs no extra verb for “am.”": "日常礼貌交谈可用 해요체。바빠요 本身就表示“忙”，无需另加表示“是”的动词。",
+      "Describing a state": "描述状态",
+      "바빠요 is a complete answer meaning “I’m busy.” Try 예뻐요 (“It’s pretty”) the same way. Each Korean word describes a state on its own.": "바빠요 一句就能说“我很忙”。试着单独说 예뻐요（很漂亮）。这两个词本身就能说明人或事物是什么状态。",
+      "Listen to 아침에 뭐 해요? and 책도 읽어요. Both end in 요. Answer the question with one thing you do in the morning. If you read too, try 저도 책을 읽어요.": "听听问句 아침에 뭐 해요? 和答句 책도 읽어요，两句都以 요 结尾。说一件你早上会做的事。如果你也看书，可以接一句 저도 책을 읽어요。",
       "Drop the dictionary ending 다. In 읽다, the stem is 읽. Look inside its last block for the vowel. With ㅏ or ㅗ, use 아요. With most other vowels, use 어요. Learn 하다 → 해요 as a unit.": "去掉词典形词尾 다。읽다 的词干是 읽，最后一个元音是 ㅣ。词干末元音是 ㅏ 或 ㅗ 时接 아요，其他多数元音接 어요。하다 → 해요 可整体记忆。",
       "After a vowel the sounds can merge. 가 + 아요 gives 가요. 오 + 아요 gives 와요. In 읽어요, a consonant keeps the vowels apart. A final ㅡ often drops. Look back to choose 아 or 어. With no earlier vowel, use 어. Save 르 for Unit 04.": "相邻元音可以缩合：가 + 아요 → 가요，오 + 아요 → 와요。읽어요 的辅音隔开了两个元音。末尾 ㅡ 常脱落，此时根据前一音节选 아 或 어，没有前一音节时选 어。르 的变化见第 04 课。",
       "In Korean, 공부 (工夫) means study. In Japanese, the same characters often refer to finding a clever way to do something.": "韩语的 공부（工夫）指学习。日语也写作「工夫」，常指动脑筋想出巧妙的做法。",

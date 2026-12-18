@@ -24,7 +24,7 @@ window.HARU_LESSONS.push({
         {type: "text", text: "Listen to the morning conversation. What two things does B do? Find the verb at the end of each answer and repeat it with 요."},
         {"type": "exchange", register: {level: "해요체", note: "A asks 뭐 해요? and B answers 마셔요. Questions and statements can both end in 요. Try giving your own morning routine in the same style."}, "rows": [["A", "아침에 뭐 해요?", "What do you do in the morning?"], ["B", "커피를 마셔요. 책도 읽어요.", "I drink coffee. I read books too."], ["A", "저도 책을 읽어요.", "I read books too."]]},
         {"type": "breakdown", "chunks": [["Time", 1], ["Question word", 1], ["Predicate", 1]], "line": "아침에 뭐 해요?", "parts": ["아침 + 에 · in the morning", "뭐 · what", "하 + 여요 → 해요 · do, politely"]},
-        {"type": "tip", "title": "In conversation", "text": "Use 해요체 in everyday polite conversation. 바빠요 already describes a state and needs no extra verb for “am.”"}
+        {"type": "tip", "title": "In conversation", "text": "Listen to 아침에 뭐 해요? and 책도 읽어요. Both end in 요. Answer the question with one thing you do in the morning. If you read too, try 저도 책을 읽어요."}
       ]
     },
     {
@@ -45,7 +45,9 @@ window.HARU_LESSONS.push({
           type: "text",
           text: "After a vowel the sounds can merge. 가 + 아요 gives 가요. 오 + 아요 gives 와요. In 읽어요, a consonant keeps the vowels apart. A final ㅡ often drops. Look back to choose 아 or 어. With no earlier vowel, use 어. Save 르 for Unit 04."
         },
-        {"type": "examples", "rows": [["영화를 봐요.", "I watch a movie."], ["커피를 마셔요.", "I drink coffee."], ["써요.", "I write."], ["바빠요.", "I’m busy."], ["예뻐요.", "It’s pretty."]]},
+        {"type": "examples", "rows": [["영화를 봐요.", "I watch a movie."], ["커피를 마셔요.", "I drink coffee."], ["써요.", "I write."]]},
+        {"type": "examples", "rows": [["바빠요.", "I’m busy."], ["예뻐요.", "It’s pretty."]]},
+        {"type": "tip", "title": "Describing a state", "text": "바빠요 is a complete answer meaning “I’m busy.” Try 예뻐요 (“It’s pretty”) the same way. Each Korean word describes a state on its own."},
         {"type": "note", "title": "Word origins", "text": "In Korean, 공부 (工夫) means study. In Japanese, the same characters often refer to finding a clever way to do something."},
         {"type": "soundFocus", "words": ["읽다", "읽어요"]},
         {"type": "contrast", "chinese": "In 我喝咖啡 the drink comes last. In 커피를 마셔요, name the drink before the action.", "japanese": "Japanese 飲みます and Korean 마셔요 can both address a new classmate politely. For the Korean ending, look at the stem vowel."}
