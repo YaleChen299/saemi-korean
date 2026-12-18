@@ -36,8 +36,9 @@ function courseBlock(b,i,v){
       '<div class="dialogue"><div>'+dialogueSpeakerLabel(who)+'<div class="korean">'+noteProse({text:k},'turn-'+i+'-'+rowIndex)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")+'</div>'
     case "breakdown":{
       const exchange=lesson.sections.flatMap(s=>s.blocks).filter(block=>block.type==="exchange").flatMap(block=>block.rows).find(([,ko])=>ko===b.line)
-      return chunkReader(b)+'<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
-      '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'+sentence(b.line)+sentenceMeaning(b.line,exchange?.[2],"breakdown-"+i,lesson,!!exchange)+guide(b.line)
+      const breakdown=b.chunks?chunkReader(b):'<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
+      '<div>'+word(w.replace(/[,.?!]/g,""))+'<div class="meaning">'+prose(b.parts[j])+'</div></div>').join("")+'</div>'
+      return breakdown+sentence(b.line)+sentenceMeaning(b.line,exchange?.[2],"breakdown-"+i,lesson,!!exchange)+guide(b.line)
     }
     case "rules":return soundGuide()
     case "soundOverview":return soundOverview()

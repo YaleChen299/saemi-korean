@@ -789,3 +789,17 @@ dialog:has(.lookup-card) h2{font-size:1.85rem;overflow-wrap:anywhere}
 .lookup-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-items:start;gap:10px;border-top:1px solid var(--hair);padding-top:14px}
 .lookup-actions button{min-height:44px;padding:9px 12px}
 .lookup-save{margin-inline-start:auto;color:var(--deep);background:var(--mint);border-radius:10px;font-weight:700}
+
+.phrase-wall{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px;margin:10px 0}
+.phrase-group{position:relative;flex:var(--words) 1 calc(var(--words)*6.4rem);min-width:0;border-radius:14px;background:var(--mint)}
+.phrase-group:nth-child(3n+2){background:var(--apricot)}
+.phrase-group:nth-child(3n){background:var(--blue-wash)}
+.phrase-group details{border:0;padding:0;margin:0}
+.phrase-group summary{padding:11px 39px 11px 12px;min-height:62px;overflow-wrap:anywhere}
+.phrase-group summary small,.phrase-group summary strong{display:block}
+.phrase-group summary small{font-size:.76rem;color:var(--copy)}
+.phrase-group>.listen{position:absolute;right:4px;top:12px;width:32px;height:36px;background:transparent}
+.phrase-words{display:grid;grid-template-columns:repeat(var(--words),minmax(0,1fr));border-top:2px solid var(--surface)}
+.phrase-words>div{min-width:0;padding:9px;overflow-wrap:anywhere}
+.phrase-words>div+div{border-left:2px solid var(--surface)}
+.phrase-words .word{max-width:100%;white-space:normal;overflow-wrap:anywhere}

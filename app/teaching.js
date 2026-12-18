@@ -77,9 +77,14 @@ function chunkReader(block){
   if(!block.chunks)return ""
   const words=block.line.split(" ")
   let offset=0
-  return '<div class="chunks role-chunks">'+block.chunks.map(([role,count],i)=>{
-    const phrase=words.slice(offset,offset+count).join(" ")
+  return '<div class="phrase-wall">'+block.chunks.map(([role,count],i)=>{
+    const group=words.slice(offset,offset+count)
+    const phrase=group.join(" ")
+    const cells=group.map((w,j)=>'<div>'+word(w.replace(/[,.?!]/g,""))+
+      '<div class="meaning">'+prose(block.parts[offset+j])+'</div></div>').join("")
     offset+=count
-    return chunkButton(phrase,role,i)
+    return '<div class="phrase-group" style="--words:'+count+'"><details><summary><span><small>'+
+      escapeHTML(lessonTranslation(role))+'</small><strong lang="ko">'+escapeHTML(phrase)+'</strong></span>'+icon("down",16)+
+      '</summary><div class="phrase-words">'+cells+'</div></details>'+listen(phrase)+'</div>'
   }).join("")+'</div>'
 }
