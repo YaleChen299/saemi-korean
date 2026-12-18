@@ -22,6 +22,13 @@ In the logo, the square ㅁ in 미 holds a little pool, with a droplet peeking a
 
 ![The 새미 wordmark with a droplet in the ㅁ and the subtitle 어원 한 모금](assets/saemi-light.webp)
 
+## Recent updates · December 2026
+
+- **501 Korean audio clips.** The complete pack adds 221 example sentences and two sentence breakdowns. Clips are matched by transcript, so an edited sentence automatically uses Korean text-to-speech until it has a matching recording.
+- **Expandable sentence breakdowns.** Each coloured phrase opens into its words and grammar notes. A separate speaker button plays just that phrase.
+- **어원 따라 · Trace the roots.** Blue droplet cards introduce Hanja and native word families alongside a relevant example. Unit 01 teaches the noun + 하다 pattern once. Later questions explore what the roots contribute to each word.
+- **Dialogue and review tools.** Speech-level notes pair dialogue lines with close-friend wording. Speaking practice lets you take a scene-specific role. The floating lookup switch opens word entries as you read, and saved words carry over into flashcards and progress transfers.
+
 ## Open the course
 
 Open `index.html` in a browser. Start with the Hangul introduction, or choose **Course** to browse the numbered units. **Vocabulary → Hanja & roots** opens the word families. The top bar switches explanations between English and Simplified Chinese. Progress stays in the browser, and **Transfer progress** lets you take a snapshot to another device.
