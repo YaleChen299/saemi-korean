@@ -49,13 +49,13 @@ const aboutCopy={
 }
 function aboutPage(){
   const copy=aboutCopy[explanationLanguage]||aboutCopy.en
-  return '<article class="panel course-about"><h1>'+copy.title+'</h1><p>'+copy.intro+'</p>'+
+  return '<article class="panel course-about"><h1>'+copy.title+'</h1><p>'+noteProse({text:copy.intro},"about-intro")+'</p>'+
     '<img class="saemi-light" src="assets/saemi-light.webp" width="800" height="533" alt="'+attr(copy.logo)+'"><img class="saemi-dark" src="assets/saemi-dark.webp" width="800" height="533" alt="'+attr(copy.logo)+'">'+
-    '<h2>'+copy.family+'</h2><p>'+copy.familyText+'</p><div class="actions">'+
+    '<h2>'+copy.family+'</h2><p>'+noteProse({text:copy.familyText},"about-familyText")+'</p><div class="actions">'+
     btn("family",copy.familyLink,"secondary","學")+btn("family",copy.nextLink,"secondary","生")+'</div>'+
-    '<h2>'+copy.sound+'</h2><p>'+copy.soundText+'</p><div class="actions">'+
+    '<h2>'+copy.sound+'</h2><p>'+noteProse({text:copy.soundText},"about-soundText")+'</p><div class="actions">'+
     ["학교","학생"].map(word=>speakBtn(word,'<span lang="ko">'+word+'</span>'+icon("sound",17))).join("")+'</div>'+
-    '<h2>'+copy.origin+'</h2><p>'+copy.originText+'</p>'+
+    '<h2>'+copy.origin+'</h2><p>'+noteProse({text:copy.originText},"about-originText")+'</p>'+
     '<section class="about-features"><h2>'+copy.features+'</h2><dl>'+copy.highlights.map(([title,intro])=>'<div><dt>'+escapeHTML(title)+'</dt><dd>'+escapeHTML(intro)+'</dd></div>').join("")+'</dl></section>'+
-    '<h2>'+copy.brand+'</h2><p>'+copy.brandText+'</p><p>'+copy.subtitleText+'</p></article>'
+    '<h2>'+copy.brand+'</h2><p>'+noteProse({text:copy.brandText},"about-brandText")+'</p><p>'+noteProse({text:copy.subtitleText},"about-subtitleText")+'</p></article>'
 }

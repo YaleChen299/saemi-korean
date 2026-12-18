@@ -192,7 +192,9 @@ function previewWord(trigger){
 function wordLabel(entry){
   return '<span lang="ko">'+escapeHTML(entry.ko)+'</span>'
 }
-function wordSound(entry){
+function wordSound(entry,lookupId){
+  if(lookupId)return '<div class="vocab-ko">'+noteWord(entry.ko,entry.key,lookupId,"text-btn")+listen(entry.ko,18)+'</div>'
+
   return '<div class="vocab-ko">'+speakBtn(entry.ko,wordLabel(entry)+icon("sound",18),"text-btn")+'</div>'
 }
 function familyMeaning(f){
@@ -253,7 +255,7 @@ function wordCard(entry,row,familyExample=false){
   const note=hint===entry.hanja?"":explanationLanguage==="en"&&hint.startsWith(entry.hanja+" · ")?
     hint.slice(entry.hanja.length).replace(/^ · /,""):hint
   const origin=row?"":'<div class="small">'+escapeHTML(lessonTranslation(entry.origin))+" · "+(entry.extra?lessonTranslation("Extra vocabulary"):entry.occurrences.map(r=>unitName(r.l)).join(", "))+'</div>'
-  return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry)+bookmark("v:"+entry.key,entry.ko)+'</div>'+
+  return '<article class="vocab-entry" data-lesson="'+attr((current.l||lesson).id)+'"><div class="spread">'+wordSound(entry,"headword-"+encodeURIComponent(entry.key))+bookmark("v:"+entry.key,entry.ko)+'</div>'+
     '<div class="form-line"><strong>'+escapeHTML(wordMeaning(entry,en))+'</strong>'+wordForm(entry)+'</div>'+origin+
     (row&&note?'<div class="meaning">'+prose(note)+'</div>':"")+guide(entry.ko,current.l)+componentLinks(entry)+
     (familyExample&&entry.examples.length?renderExample(entry.examples[0],current.l,"family-"+encodeURIComponent(entry.key)):"")+
@@ -356,7 +358,7 @@ function wordPage(entry){
   const related=[...entry.together].filter(e=>e.origin!=="Grammar").slice(0,5)
   const links=occurrences.map(r=>btn("openLesson",unitName(r.l)+" · "+escapeHTML(wordMeaning(entry,r.en)),"",r.l.id)).join("")
   const external=(label,url)=>'<a href="'+attr(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(lessonTranslation(label))+' ↗</a>'
-  return '<article class="word-study" data-lesson="'+attr((current.l||lesson).id)+'">'+tagline(origin)+'<div class="spread"><div class="form-line">'+wordSound(entry)+wordForm(entry)+
+  return '<article class="word-study" data-lesson="'+attr((current.l||lesson).id)+'">'+tagline(origin)+'<div class="spread"><div class="form-line">'+wordSound(entry,"detail-"+encodeURIComponent(entry.key))+wordForm(entry)+
     '<strong>'+escapeHTML(wordMeaning(entry,current.en))+'</strong></div>'+bookmark("v:"+entry.key,ko)+'</div>'+guide(ko,current.l)+
     (note&&note!==entry.hanja&&note!==origin?'<p>'+prose(note)+'</p>':"")+componentLinks(entry,true)+
     '<div class="word-sources">'+external("Korean Basic Dictionary",dictionaryLink(entry))+(source?external(source[0],source[1]):"")+'</div>'+

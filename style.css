@@ -760,5 +760,12 @@ nav{gap:clamp(12px,2vw,28px)}
 .card-ratings button{flex-direction:column;gap:4px}
 .card-ratings small{font-weight:400}
 
-.note-lookup{margin:6px 0 14px;padding:8px 12px;border:1px solid var(--control-line);border-radius:9px;font-size:.9rem}
-.note-lookup[aria-pressed=true]{background:var(--mint);color:var(--deep)}
+/* Fixed outside the study renderer so the control keeps focus across mode changes. */
+.word-mode-dock{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:8}
+#word-mode{display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--control-line);border-radius:50%;background:var(--surface);color:var(--green);box-shadow:0 3px 12px #162e302b}
+#word-mode[aria-pressed=true]{background:var(--green);color:var(--on-green)}
+#word-mode-tip{position:absolute;right:calc(100% + 8px);top:50%;transform:translateY(-50%);width:max-content;max-width:calc(100vw - 90px);padding:7px 12px;border-radius:9px;background:var(--notice);color:white;font-size:.88rem;line-height:1.4;visibility:hidden;pointer-events:none}
+.word-mode-dock.show-tip #word-mode-tip,.word-mode-dock:not(.tip-dismissed):has(:focus-visible) #word-mode-tip{visibility:visible}
+@media(hover:hover){.word-mode-dock:not(.tip-dismissed):hover #word-mode-tip{visibility:visible}}
+@media(max-width:700px){.footer-content{padding-bottom:calc(66px + env(safe-area-inset-bottom))}}
+.word.lookup-word{text-decoration:underline dotted;text-underline-offset:.2em}

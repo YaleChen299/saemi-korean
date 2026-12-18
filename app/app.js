@@ -42,13 +42,16 @@ function render(){
     btn("mode",icon(ic,20)+name,mode===id?"active":"",id,mode===id?'aria-current="page"':'')).join("")
   refreshSavedWords()
   $("#saved").innerHTML=icon("bookmark",23)+(state.marked.length||savedWords.size?'<span class="pin"></span>':'')
-  if(mode==="lesson"){renderHero();study.innerHTML=sectionPage()}
+  if(mode==="lesson"){
+    renderHero();study.innerHTML=sectionPage()
+  }
   else{
     $("#hero").innerHTML=""
     if(mode==="about")study.innerHTML=aboutPage()
     else if(mode==="vocab"){study.innerHTML=vocabPage();renderWords()}
     else{if(!state.quiz)resetQuiz();study.innerHTML=quizPage()}
   }
+  renderWordMode()
   translateView($("#tabs"))
   translateView($("#hero"))
   translateView(study)
@@ -101,14 +104,16 @@ function sectionPage(){
   const s=lesson.sections[section]
   const complete=state.done.includes(section),last=section===lesson.sections.length-1
   return '<div class="columns">'+sidebar()+'<article class="panel lesson"><div class="heading"><h2 lang="'+attr(explanationLanguage)+'">'+escapeHTML(lessonTranslation(s.title))+'</h2>'+bookmark("s"+section,s.title)+'</div>'+
-    btn("lookupNotes",icon("book",16)+escapeHTML(lessonTranslation("Look up words in notes")),"note-lookup","",'aria-pressed="'+lookupNotes+'"')+
     s.blocks.map((b,i)=>'<div class="block '+b.type+'" id="block'+i+'"'+(b.text?' lang="'+attr(explanationLanguage)+'"':'')+'>'+blockHTML(b,i)+'</div>').join("")+
     (section===0?wordPrompt(lesson):"")+
     '<div class="actions">'+(section?btn("section","Previous","secondary",section-1):"")+
     btn("complete",icon("check",19)+(last?(state.quiz?.finished?"Finish & see results":"Finish & take quiz"):(complete?"Continue":"Mark complete & continue")),"primary")+'</div></article></div>'
 }
 function renderExample([ko,en,roles=[]],owner=lesson,id,speaker){
-  const parts=ko.split(/\s+/).map((part,i)=>koreanTokens(escapeHTML(part),k=>word(k,roles[i]||"plain")))
+  const parts=ko.split(/\s+/).map((part,i)=>koreanTokens(escapeHTML(part),k=>{
+    const key=exampleKey(k,ko,owner)
+    return vocabulary.words.has(key)?noteWord(k,key,"word-"+id+"-"+i,roles[i]||"plain"):word(k,roles[i]||"plain")
+  }))
   return '<div class="example"><div>'+(speaker?dialogueSpeakerLabel(speaker):"")+'<div class="korean">'+parts.join(" ")+'</div>'+sentenceMeaning(ko,en,id,owner)+guide(ko,owner)+'</div>'+listen(ko)+'</div>'
 }
 function roleTile([role,ko,en,art,label=role]){
@@ -144,15 +149,55 @@ function syllableDiagram(words,idx,i,readChunks){
   return '<div class="diagram-row" aria-live="polite">'+blocks.join(icon("plus",23))+icon("equals",23)+
     roleTile(["whole",ko,en,art,"Word"])+'</div>'+wordChoices(words,idx,i)
 }
+function noteWord(k,key,id,tone=""){
+  const attrs='lang="ko" data-lookup-key="'+attr(key)+'" data-tone="'+attr(tone)+'" id="'+attr(id)+'"'
+  return lookupNotes?btn("previewWord",escapeHTML(k),"word lookup-word "+tone,key,attrs+' aria-haspopup="dialog"'):
+    speakBtn(k,escapeHTML(k),"word "+tone,"Hear ",attrs)
+}
 function noteProse(b,i){
-  if(!lookupNotes)return prose(b.text)
   let index=0
   return prose(b.text,true,k=>{
     const key=exampleKey(k,b.text,lesson)
-    return vocabulary.words.has(key)?btn("previewWord",escapeHTML(k),"word meaning-word",key,
-      'lang="ko" aria-haspopup="dialog" id="note-'+i+'-'+index+++'"'):word(k)
+    return vocabulary.words.has(key)?noteWord(k,key,"note-"+i+"-"+index++):word(k)
   })
 }
+function setNoteLookup(enabled){
+  if(lookupNotes===enabled)return
+  stopSound()
+  lookupNotes=enabled
+  persist("lookup-notes",enabled)
+  for(const node of study.querySelectorAll("[data-lookup-key]")){
+    node.outerHTML=noteWord(node.textContent,node.dataset.lookupKey,node.id,node.dataset.tone)
+  }
+  renderWordMode()
+  translateView(study)
+}
+function renderWordMode(){
+  const toggle=$("#word-mode")
+  toggle.innerHTML=icon(lookupNotes?"book":"sound",22)
+  toggle.setAttribute("aria-label",lessonTranslation("Word lookup mode"))
+  toggle.setAttribute("aria-pressed",String(lookupNotes))
+  $("#word-mode-tip").textContent=lessonTranslation(lookupNotes?"Tap a word to look it up":"Tap a word to hear it")
+}
+let wordModeTipTimer
+function toggleWordMode(){
+  setNoteLookup(!lookupNotes)
+  const dock=$("#word-mode").parentElement
+  dock.classList.remove("tip-dismissed")
+  dock.classList.add("show-tip")
+  clearTimeout(wordModeTipTimer)
+  wordModeTipTimer=setTimeout(()=>dock.classList.remove("show-tip"),1800)
+}
+function dismissWordModeTip(){
+  const dock=$("#word-mode").parentElement
+  dock.classList.remove("show-tip")
+  dock.classList.add("tip-dismissed")
+}
+$("#word-mode").addEventListener("blur",dismissWordModeTip)
+$("#word-mode").addEventListener("focus",e=>e.currentTarget.parentElement.classList.remove("tip-dismissed"))
+$("#word-mode").addEventListener("pointerenter",e=>e.currentTarget.parentElement.classList.remove("tip-dismissed"))
+document.addEventListener("keydown",e=>{if(e.key==="Escape")dismissWordModeTip()})
+
 function blockHTML(b,i){
   if(b.text)b={...b,text:lessonTranslation(b.text),title:lessonTranslation(b.title)}
   let v=widgets.get(keyFor(i))
@@ -407,10 +452,7 @@ function handleAction(el){
     case "openLesson":start(value);jump(true);break
     case "mode":if(value==="vocab")resetVocabulary();view(value,section,true);break
     case "wordTab":resetVocabulary(value);view("vocab",section,true);break
-    case "lookupNotes":
-      lookupNotes=!lookupNotes;persist("lookup-notes",lookupNotes);render()
-      study.querySelector('[data-action="lookupNotes"]').focus({preventScroll:true})
-      break
+    case "toggleWordMode":toggleWordMode();break
     case "previewWord":stopSound();previewWord(el);break
     case "exploreWord":{
       const trigger=document.getElementById(value)

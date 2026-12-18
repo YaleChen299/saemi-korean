@@ -4,7 +4,7 @@ function teachingBlock(b,i){
   switch(b.type){
     case "bridge":{
       const next=library[library.indexOf(lesson)+1]
-      return '<p>'+prose(b.text)+'</p>'+(b.next?(next?btn("openLesson",unitName(next)+" · "+escapeHTML(lessonDisplayTitle(next)),"text-btn",next.id):btn("mode","Vocabulary","text-btn","vocab")):"")
+      return '<p>'+noteProse(b,i)+'</p>'+(b.next?(next?btn("openLesson",unitName(next)+" · "+escapeHTML(lessonDisplayTitle(next)),"text-btn",next.id):btn("mode","Vocabulary","text-btn","vocab")):"")
     }
     case "patternPeek":return btn("openPattern",escapeHTML(lessonTranslation(b.label))+icon("book",15),"text-btn",i,'aria-haspopup="dialog"')
     case "repair":return '<p>'+prose(b.ask)+'</p>'+details("Check your phrasing",'<p>'+word(b.answer)+'</p><p>'+prose(b.why)+'</p>')

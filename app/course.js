@@ -33,7 +33,7 @@ function courseBlock(b,i,v){
   const show=(label,inside)=>'<details><summary>'+escapeHTML(label)+icon("down",16)+'</summary>'+inside+'</details>'
   switch(b.type){
     case "exchange":return sceneStrip()+conversationControls(b,i)+'<div class="conversation-turns">'+b.rows.map(([who,k,en],rowIndex)=>
-      '<div class="dialogue"><div>'+dialogueSpeakerLabel(who)+'<div class="korean">'+prose(k)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")+'</div>'
+      '<div class="dialogue"><div>'+dialogueSpeakerLabel(who)+'<div class="korean">'+noteProse({text:k},'turn-'+i+'-'+rowIndex)+'</div>'+sentenceMeaning(k,en,"dialogue-"+i+"-"+rowIndex,lesson,true)+guide(k)+'</div>'+listen(k)+'</div>').join("")+'</div>'
     case "breakdown":{
       const exchange=lesson.sections.flatMap(s=>s.blocks).filter(block=>block.type==="exchange").flatMap(block=>block.rows).find(([,ko])=>ko===b.line)
       return chunkReader(b)+'<h3>Word by word</h3><div class="chunks">'+b.line.split(" ").map((w,j)=>
