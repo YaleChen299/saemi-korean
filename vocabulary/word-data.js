@@ -597,7 +597,7 @@ const originSpotlights={
   "별":[null,"별 means “star” and 빛 means “light.” What would 별빛 mean?","별빛 is starlight. The first part tells you where the light comes from."],
   "수영장":["수영","수영 is swimming. What does 장 (場) add in 수영장?","장 (場) means a place. 수영 (水泳) names the activity, and 수영장 (水泳場) names the place where you swim."],
   "예매":[null,"In 예매 (豫買), which part tells you when you buy the ticket?","예 (豫) means “in advance” and 매 (買) means “buy.” 예매 means buying the ticket ahead of time."],
-  "확인하다":["정확하다","정확하다 means “to be accurate.” Which character in 확인하다 also carries the idea of certainty?","확 (確) appears in both words. In 확인 (確認), 인 (認) means to recognize or acknowledge. Together they give the sense of checking that something is indeed so."]
+  "확인하다":["정확하다","정확하다 means “to be accurate.” Which character in 확인하다 also carries the idea of certainty?","확 (確) appears in both words. In 확인 (確認), 인 (認) means to recognize or acknowledge. Together they mean checking that something is correct."]
 }
 
 const wordPrompts={

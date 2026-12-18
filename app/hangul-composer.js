@@ -31,7 +31,7 @@ const hangulComposer=(()=>{
   }
   function result(initial,vowel,final){
     const syllable=String.fromCharCode(0xac00+(initials.indexOf(initial)*21+hangulVowels.indexOf(vowel))*28+finals.indexOf(final))
-    const position=mixed[vowel]?text("Vowel below and to the right","元音占下方和右侧"):
+    const position=mixed[vowel]?text("Vowel below and to the right","元音写在初声的下方和右侧"):
       "ㅗㅛㅜㅠㅡ".includes(vowel)?text("Vowel below","元音在下"):text("Vowel on the right","元音在右")
     return '<div class="composition-line">'+layout(initial,vowel,final)+icon("equals",18)+'<strong lang="ko">'+syllable+'</strong>'+listen(syllable)+'</div><small>'+position+(final===" "?"":text(" · final at the bottom"," · 收音在最下方"))+'</small>'
   }

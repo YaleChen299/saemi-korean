@@ -173,8 +173,8 @@ function planFamilyPage(owner,section,used,encountered){
 
 function compoundPrompt({entry,parts,index,cue,id,base}){
   const zh=explanationLanguage==="zh-Hans"
-  const question=zh?base+"（"+entry.hanja+"）的字义合起来，怎么理解这个词？":
-    "How do the characters in "+base+" ("+entry.hanja+") build its meaning?"
+  const question=zh?base+"（"+entry.hanja+"）里的汉字各是什么意思？合起来呢？":
+    "What does each character in "+base+" ("+entry.hanja+") tell you about the word?"
   const gloss=(word,meaning)=>zh?word+"（"+meaning+"）":word+" ("+meaning+")"
   const pieces=parts.map((root,i)=>gloss(base[i]+" "+root.key,familyMeaning(root)))
   const answer=pieces.join(" + ")+" → "+gloss(entry.ko,wordMeaning(entry))
@@ -185,14 +185,14 @@ function relatedWordPrompt({entry,other,root,cue,index,id,introduce}){
   const zh=explanationLanguage==="zh-Hans"
   const comparison=introduce?other.ko+(zh?"（"+wordMeaning(other)+"）":" (“"+wordMeaning(other)+"”)"):other.ko
   const question=root.kind==="Hanja"?
-    (zh?entry.ko+" 和 "+comparison+" 共用哪个汉字？这个字是什么意思？":"Which Hanja do "+entry.ko+" and "+comparison+" share, and what does it mean?"):
+    (zh?entry.ko+" 和 "+comparison+" 里能找到哪个相同的汉字？它是什么意思？":"Can you find a Hanja character in both "+entry.ko+" and "+comparison+"? What does it mean?"):
     (zh?entry.ko+" 和 "+comparison+" 共用哪个词根？":"Which Korean root connects "+entry.ko+" and "+comparison+"?")
   const rootName=root.kind==="Hanja"?root.key+" ("+root.readings.join(" / ")+")":lessonTranslation(root.key)
   const pair=zh?entry.ko+"（"+wordMeaning(entry)+"）和 "+other.ko+"（"+wordMeaning(other)+"）":
     entry.ko+" (“"+wordMeaning(entry)+"”) and "+other.ko+" (“"+wordMeaning(other)+"”)"
   let answer
   if(root.kind==="Hanja"){
-    answer=zh?pair+" 都含有汉字「"+rootName+"」，意思是“"+familyMeaning(root)+"”。":
+    answer=zh?pair+" 里都有「"+root.key+"」（"+root.readings.join("、")+"）。这个字有“"+familyMeaning(root)+"”的意思。":
       pair+" share "+rootName+", meaning “"+familyMeaning(root)+"”."
   }else{
     answer=zh?pair+" 都属于「"+rootName+"」词族，和“"+familyMeaning(root)+"”有关。":

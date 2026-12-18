@@ -17,7 +17,7 @@ window.HARU_LESSONS.push({
           ["subject","고양이가","the cat","cat"], ["object","개를","the dog","dog"], ["verb","봐요","sees","eyes"]
         ], translation:"The cat sees the dog.", swap:[1,0,2],
         note:"The cat still does the seeing. 가 travels with 고양이 and 를 travels with 개. Putting the object first can shift the emphasis."},
-        {type:"tip",title:"Try it",text:"Swap 고양이가 and 개를 in the diagram. Which animal still does the seeing? Point to the particle that tells you."},
+        {type:"tip",title:"Try it",text:"Swap 고양이가 and 개를 in the diagram. Which animal is looking at the other one? Which particle tells you?"},
         {type:"subhead",text:"What if we change the particles?"},
         {type:"text",text:"Keep the nouns in the same order. Change only the endings that tell you who sees whom."},
         {type:"examples",rows:[
@@ -100,7 +100,7 @@ window.HARU_LESSONS.push({
     {
       label:"Sentence builder",title:"Build a longer sentence",
       blocks:[
-        {type:"text",text:"Tap 논문을 and 읽어요 to hear the object and verb. Add the time and place, then say “Today I read a paper at the library.” Play the whole sentence to compare. Remove 저는 and try again. Who is reading now?"},
+        {type:"text",text:"Tap 논문을 and 읽어요 to hear the object and verb. Add the time and place, then say “Today I read a paper at the library.” Play the whole sentence to compare. Remove 저는 and try again. Can your listener still tell who is reading?"},
         {type:"builder",parts:[
           ["topic","저는","I",true],["time","오늘","today",false],["place","도서관에서","at the library",false],
           ["object","논문을","a research paper",true],["manner","열심히","diligently",false],["verb","읽어요","read",true]

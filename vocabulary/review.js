@@ -34,8 +34,8 @@ const wordReview=(()=>{
   }
   const faces={
     read:["Korean → meaning","看韩语，想词义","Read the word aloud and recall its meaning.","先读出韩语，再想想它是什么意思。"],
-    produce:["Meaning → Korean","看词义，说韩语","Say the Korean word or type it below.","先试着用韩语说出来，也可以写在下面。"],
-    hear:["Listen → Korean","听音辨词","Play the word. Write what you hear and recall its meaning.","听一遍，试着写出听到的韩语，再想想它的意思。"]
+    produce:["Meaning → Korean","看词义，说韩语","Say the word in Korean. You can also type your answer.","先试着用韩语说出来，也可以写在下面。"],
+    hear:["Listen → Korean","听写单词","Play the word. Write what you hear and recall its meaning.","听一遍，试着写出听到的韩语，再想想它的意思。"]
   }
   function launchers(){
     return '<section class="review-launchers"><h3>'+icon("cards",20)+text("Flashcards","单词卡")+'</h3><div>'+
@@ -48,7 +48,7 @@ const wordReview=(()=>{
     source=which;queue=keys();total=queue.length
     if(!total){
       const empty=source==="saved"?text("Save a word with the bookmark beside its entry, then come back here.","点词条旁的书签就能收藏单词，再回这里复习。"):
-        text("You’re caught up. New bookmarks and cards due for review will appear here.","今天没有待复习的卡片。新收藏的词和到期的卡片都会出现在这里。")
+        text("You’re caught up. New bookmarks and cards due for review will appear here.","今天的复习已完成。以后新收藏的词和该复习的词都会出现在这里。")
       modal("Word review",'<div class="review-deck"><p>'+empty+'</p>'+btn("reviewWords",text("Practise this lesson","练习本课单词"),"secondary","lesson")+'</div>')
       return
     }
@@ -83,7 +83,7 @@ const wordReview=(()=>{
       const cue=face==="produce"?'<strong class="recall-gloss">'+meaning+'</strong>':face==="read"?sound:
         btn("listenOnly",icon("sound",22)+text("Play word","播放单词"),"secondary","","data-clip=\""+attr(entry.ko)+"\"")
       contents='<div class="recall-cue">'+cue+'</div><p>'+text(desc,cn)+'</p>'+
-        (face==="read"?"":'<label class="recall-input">'+text("Your Korean (optional)","写下韩语（选填）")+'<input id="review-response" lang="ko" maxlength="180" autocomplete="off" spellcheck="false"></label>')+
+        (face==="read"?"":'<label class="recall-input">'+text("Your answer in Korean (optional)","写下韩语（选填）")+'<input id="review-response" lang="ko" maxlength="180" autocomplete="off" spellcheck="false"></label>')+
         (entry.hanja?'<details class="recall-hint"><summary>'+text("Hanja hint","汉字提示")+icon("down",16)+'</summary><span>'+escapeHTML(entry.hanja)+'</span></details>':"")
       controls=btn("revealCard",text("Reveal answer","查看答案"),"primary reveal-card")
     }

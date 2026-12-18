@@ -182,12 +182,12 @@ Object.assign(lessonLocales["zh-Hans"].lessons["hangul"], {
   "Say your name, then introduce someone whose name ends differently.": "先介绍自己，再选一个末尾发音不同的名字，替对方做自我介绍。",
   "Vowel placement": "元音写在哪里",
   "In 하, ㅏ goes to the right of ㅎ. In 루, ㅜ goes underneath ㄹ. Read each completed square as one syllable.": "하 的 ㅏ 写在 ㅎ 右边，루 的 ㅜ 写在 ㄹ 下边。每个完整方块读一个音节。",
-  "When Yuna and Minjun first meet, both say 안녕하세요. Try introducing yourself with your own name and keeping the polite ending in 예요 or 이에요.": "初次见面，两人都用 안녕하세요 打招呼。换成自己的名字介绍一遍，记得用礼貌的句尾 예요 或 이에요。",
-  "Vowel below and to the right": "元音占下方和右侧",
+  "When Yuna and Minjun first meet, both say 안녕하세요. Try introducing yourself with your own name and keeping the polite ending in 예요 or 이에요.": "两人初次见面，都说 안녕하세요。试着介绍自己：名字以元音结尾时接 예요，有收音时接 이에요。",
+  "Vowel below and to the right": "元音写在初声的下方和右侧",
   "Vowel below": "元音在下",
   "Vowel on the right": "元音在右",
-  "Start with 가. Swap ㅏ for ㅗ. Where did the vowel move? Say both blocks, then listen.": "先读 가，再把 ㅏ 换成 ㅗ。元音的位置变了吗？先读出这两个音节，再听一听。",
+  "Start with 가. Swap ㅏ for ㅗ. Where did the vowel move? Say both blocks, then listen.": "先读 가，再把 ㅏ 换成 ㅗ。元音从哪里移到了哪里？先读出这两个音节，再听示范。",
   "Make 우 and 유. Keep ㅇ in place and change only the vowel. Read the two blocks together as 우유.": "分别拼出 우 和 유。保留开头的 ㅇ，只换元音，再把两个音节连起来读成 우유。",
   "Keep ㅏ and build 라, 바, 사 and 자. Open the stroke guide and trace the consonant you just used.": "保留 ㅏ，依次拼出 라、바、사、자。展开笔顺，跟着写一遍刚选的辅音。",
-  "Add ㄴ to turn 사 into 산. Listen, then remove the final and say what changed.": "在 사 底下添上 ㄴ，拼成 산。听一遍，再去掉收音，读一读两者有什么不同。"
+  "Add ㄴ to turn 사 into 산. Listen, then remove the final and say what changed.": "在 사 底下添上 ㄴ，拼成 산。先听 산 的发音，再去掉收音。读一读 사 和 산，说说差别在哪里。"
 })
