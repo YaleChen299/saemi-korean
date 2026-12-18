@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Buying a ticket can be a suggestion, a plan or a promise. Listen for who gets to decide."},
         {type: "text", text: "Who suggests the film, who suggests a time, and who takes responsibility for the tickets? Listen for the ending on the last line."},
         {
-          type: "exchange", register: {level: "해요체", note: "볼까요? invites the other person to decide together. 제가 예매할게요 offers to take care of booking. Both are polite, but only the second commits the speaker to an action."},
+          type: "exchange", register: {casual: [0, "토요일에 같이 영화 볼까?"], level: "해요체", note: "볼까요? invites the other person to decide together. 제가 예매할게요 offers to take care of booking. Both are polite, but only the second commits the speaker to an action."},
           rows: [
             ["A", "토요일에 같이 영화 볼까요?", "Shall we see a movie together on Saturday?"],
             ["B", "좋아요. 몇 시에 볼까요?", "Sure. What time shall we go?"],

@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Three books sit on your shelf. Distinguish the one you finished, the one you’re reading and the one you’ll read next."},
         {type: "text", text: "Listen for when the speaker bought the Korean book and when they are reading it. What do they say about the next book?"},
         {
-          type: "exchange", register: {level: "해요체", note: "In 지금 읽는 책이 뭐예요?, 읽는 describes the book. The polite ending belongs on the main question 뭐예요, even though 읽는 comes first."},
+          type: "exchange", register: {casual: [0, "지금 읽는 책이 뭐야?"], level: "해요체", note: "In 지금 읽는 책이 뭐예요?, 읽는 describes the book. The polite ending belongs on the main question 뭐예요, even though 읽는 comes first."},
           rows: [
             ["A", "지금 읽는 책이 뭐예요?", "What book are you reading now?"],
             ["B", "어제 산 한국어 책이에요.", "It’s the Korean textbook I bought yesterday."],

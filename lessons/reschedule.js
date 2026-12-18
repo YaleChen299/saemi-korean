@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "First negotiate a change with a classmate. Once you agree, send the professor a clear notice with the new time."},
         {type: "text", text: "Find the reason Friday is impossible. Then listen for three details: the replacement day, who will contact the professor and whether the room changes."},
         {
-          type: "exchange", register: {level: "해요체 · 하십시오체", note: "A is speaking to a classmate in 연락드릴게요. The ending is a polite promise to the classmate. 교수님께 and 드리다 show respect for the professor who will receive the message. B uses the formal 감사합니다 to say thanks."},
+          type: "exchange", register: {casual: [3, "고마워. 장소는 같아."], level: "해요체 · 하십시오체", note: "A is speaking to a classmate in 연락드릴게요. The ending is a polite promise to the classmate. 교수님께 and 드리다 show respect for the professor who will receive the message. B uses the formal 감사합니다 to say thanks."},
           rows: [
             ["A", "금요일에는 수업이 있어서 못 가요.", "I can’t go on Friday because I have class."],
             ["B", "그럼 토요일로 바꿀까요?", "Then shall we move it to Saturday?"],

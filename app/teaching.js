@@ -52,7 +52,20 @@ function registerControl(block,index){
   return btn("registerNote",escapeHTML(block.register.level),"root-link",index,'aria-haspopup="dialog"')
 }
 function showRegister(block){
-  if(block.register)modal("Speech level",'<p>'+prose(block.register.note)+'</p>')
+  if(!block.register)return
+  const {level,note,casual}=block.register
+  const t=text=>escapeHTML(lessonTranslation(text))
+  let comparison=""
+  if(casual){
+    const [row,line]=casual
+    const original=block.rows[row][block.type==="examples"?0:1]
+    comparison='<p><b>'+t("In the dialogue")+'</b><br>'+word(original)+'</p>'+
+      '<p><b>'+t("With a close friend · 해체")+'</b><br>'+word(line)+'</p>'
+  }
+  modal("Speech level",'<h3 lang="ko">'+escapeHTML(level)+'</h3><p>'+t("해요체 is everyday polite speech. 해요 is the polite conversational form of 하다 (to do), and 체 (體) means style. The ending shows how you address your listener.")+'</p>'+
+    '<p>'+prose(note)+'</p>'+comparison+'<details><summary>'+t("The six speech levels")+' '+icon("down",16)+'</summary><p>'+
+    t("A common modern classification has six styles. The dialogues mainly use 해요체 (everyday polite). Unit 18 also uses 하십시오체 (formal polite). 해체 is the casual style you hear between close friends who use 반말 together.")+'</p><p>'+
+    t("The other three are 해라체 (plain style, also common in writing), 하게체 (a traditional familiar style) and 하오체 (a traditional semi-formal style).")+'</p></details>')
 }
 // A chunk can be a syllable in a word or a phrase in a sentence.
 function chunkButton(phrase,label,index,detail="",style=""){

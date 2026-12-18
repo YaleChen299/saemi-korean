@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Two events can happen in order, or one can explain the other. Choose the link before joining the sentences."},
         {type: "text", text: "Why did the speaker miss yesterday’s outing? What makes today different? Listen for the reason before each main verb."},
         {
-          type: "exchange", register: {level: "해요체", note: "어제 왜 못 왔어요? asks why the listener couldn’t come. In the reply 일이 많아서 못 갔어요, the reason leads into a polite ending on the final verb."},
+          type: "exchange", register: {casual: [0, "어제 왜 못 왔어?"], level: "해요체", note: "어제 왜 못 왔어요? asks why the listener couldn’t come. In the reply 일이 많아서 못 갔어요, the reason leads into a polite ending on the final verb."},
           rows: [
             ["A", "어제 왜 못 왔어요?", "Why couldn’t you come yesterday?"],
             ["B", "일이 많아서 못 갔어요.", "I couldn’t go because I had a lot of work."],

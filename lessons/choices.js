@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "A friend asks which of two cafés is quieter. Make the comparison clear even if you mention the louder café first."},
         {type: "text", text: "Listen for two different recommendations. Which café is quieter, and which costs less? The same café need not win both comparisons."},
         {
-          type: "exchange", register: {level: "해요체", note: "The follow-up 가격은 어때요? switches from noise to price. Keep 요 when you ask for the second comparison, just as the speaker does in the first question."},
+          type: "exchange", register: {casual: [2, "가격은 어때?"], level: "해요체", note: "The follow-up 가격은 어때요? switches from noise to price. Keep 요 when you ask for the second comparison, just as the speaker does in the first question."},
           rows: [
             ["A", "어느 카페가 더 조용해요?", "Which café is quieter?"],
             ["B", "나무 카페가 별 카페보다 더 조용해요.", "Namu Café is quieter than Byeol Café."],

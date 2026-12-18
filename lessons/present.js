@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
       blocks: [
         {"type": "bridge", "text": "You can greet a classmate. When they ask about your morning, how will you turn 마시다 and 읽다 into a reply?"},
         {type: "text", text: "Listen to the morning conversation. What two things does B do? Find the verb at the end of each answer and repeat it with 요."},
-        {"type": "exchange", register: {level: "해요체", note: "A asks 뭐 해요? and B answers 마셔요. Questions and statements can both end in 요. Try giving your own morning routine in the same style."}, "rows": [["A", "아침에 뭐 해요?", "What do you do in the morning?"], ["B", "커피를 마셔요. 책도 읽어요.", "I drink coffee. I read books too."], ["A", "저도 책을 읽어요.", "I read books too."]]},
+        {"type": "exchange", register: {casual: [0, "아침에 뭐 해?"], level: "해요체", note: "A asks 뭐 해요? and B answers 마셔요. Questions and statements can both end in 요. Try giving your own morning routine in the same style."}, "rows": [["A", "아침에 뭐 해요?", "What do you do in the morning?"], ["B", "커피를 마셔요. 책도 읽어요.", "I drink coffee. I read books too."], ["A", "저도 책을 읽어요.", "I read books too."]]},
         {"type": "breakdown", "chunks": [["Time", 1], ["Question word", 1], ["Predicate", 1]], "line": "아침에 뭐 해요?", "parts": ["아침 + 에 · in the morning", "뭐 · what", "하 + 여요 → 해요 · do, politely"]},
         {"type": "tip", "title": "In conversation", "text": "Listen to 아침에 뭐 해요? and 책도 읽어요. Both end in 요. Answer the question with one thing you do in the morning. If you read too, try 저도 책을 읽어요."}
       ]

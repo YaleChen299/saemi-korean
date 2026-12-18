@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "A gallery allows some things, requires others and leaves a few up to you. A misplaced 안 changes the sign."},
         {type: "text", text: "At the gallery, what can you do with a camera? What can you decide for yourself about your bag? Listen to the answers before checking the text."},
         {
-          type: "exchange", register: {level: "해요체", note: "The visitor asks 찍어도 돼요? for permission. The reply 쓰면 안 돼요 states a firm rule while still speaking politely to the visitor."},
+          type: "exchange", register: {casual: [0, "여기서 사진을 찍어도 돼?"], level: "해요체", note: "The visitor asks 찍어도 돼요? for permission. The reply 쓰면 안 돼요 states a firm rule while still speaking politely to the visitor."},
           rows: [
             ["Visitor", "여기서 사진을 찍어도 돼요?", "May I take photos here?"],
             ["Gallery attendant", "네, 플래시는 쓰면 안 돼요.", "Yes, but you can’t use flash."],

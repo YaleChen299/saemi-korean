@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Order a quantity, then read the price. Two cups and two thousand won use different words for two."},
         {type: "text", text: "Listen as a customer buys coffee. Find the price of one cup and the number ordered. Can you work out the bill before hearing the last line?"},
         {
-          type: "exchange", register: {level: "해요체", note: "At the counter, the customer uses 두 잔 주세요 to ask for two cups. The seller uses 사천 원이에요 to give the total. Both keep 요 even in a quick sale."},
+          type: "exchange", register: {casual: [1, "이천 원이야."], level: "해요체", note: "At the counter, the customer uses 두 잔 주세요 to ask for two cups. The seller uses 사천 원이에요 to give the total. Both keep 요 even in a quick sale."},
           rows: [["Customer", "커피 한 잔에 얼마예요?", "How much is one cup of coffee?"], ["Barista", "이천 원이에요.", "It’s 2,000 won."], ["Customer", "두 잔 주세요.", "Two cups, please."], ["Barista", "모두 사천 원이에요.", "That’s 4,000 won altogether."]]
         },
         {"type": "breakdown", "chunks": [["Item", 1], ["Unit price", 2], ["Price question", 1]], "line": "커피 한 잔에 얼마예요?", "parts": ["커피 · coffee", "하나 → 한 · one before a counter", "잔 + 에 · per cup", "얼마 + 예요 · how much is it?"]},

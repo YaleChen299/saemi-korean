@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "You’re speaking to a classmate about a professor. Then you make the same announcement to an audience. Which part of the verb changes each time?"},
         {type: "text", text: "Find out where the professor is and where Minji is. Listen for the two ways of saying someone is in a place."},
         {
-          type: "exchange", register: {level: "해요체", note: "Who is listening, and who is in the office? Both answers end in 요 for the listener. 계세요 also honours the professor as the person being discussed. The answer about Minji uses 있어요."},
+          type: "exchange", register: {casual: [1, "연구실에 계셔."], level: "해요체", note: "Who is listening, and who is in the office? Both answers end in 요 for the listener. 계세요 also honours the professor as the person being discussed. The answer about Minji uses 있어요."},
           rows: [["A", "교수님은 지금 어디에 계세요?", "Where is the professor now?"], ["B", "연구실에 계세요.", "In the office."], ["A", "민지 씨도 연구실에 있어요?", "Is Minji in the office too?"], ["B", "아니요, 도서관에 있어요.", "No, she’s in the library."]]
         },
         {"type": "breakdown", "chunks": [["Location", 1], ["Honorific predicate", 1]], "line": "연구실에 계세요.", "parts": ["연구실 + 에 · in the office", "계시 + 어요 · is there, respectfully"]},

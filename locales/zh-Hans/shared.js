@@ -1,4 +1,10 @@
 Object.assign(lessonLocales["zh-Hans"].catalog, {
+  "In the dialogue": "对话中的说法",
+  "With a close friend · 해체": "和熟悉的朋友说 · 해체",
+  "The six speech levels": "韩语的六种语体",
+  "해요체 is everyday polite speech. 해요 is the polite conversational form of 하다 (to do), and 체 (體) means style. The ending shows how you address your listener.": "해요체 是日常交谈中常用的礼貌语体。해요 是 하다（做）的礼貌说法，체（體）指语体。听句尾，就能听出说话人对听者用的是哪种口吻。",
+  "A common modern classification has six styles. The dialogues mainly use 해요체 (everyday polite). Unit 18 also uses 하십시오체 (formal polite). 해체 is the casual style you hear between close friends who use 반말 together.": "现代韩语常分为六种语体。课程对话主要用 해요체（日常礼貌体），第 18 课还用到 하십시오체（正式礼貌体）。相互说 반말 的亲近朋友之间，常用随意的 해체。",
+  "The other three are 해라체 (plain style, also common in writing), 하게체 (a traditional familiar style) and 하오체 (a traditional semi-formal style).": "另外三种是 해라체（平叙体，也常见于书面语）、하게체（传统上长辈对熟悉的晚辈等使用）和 하오체（传统的半正式语体）。",
   "A polite reply showing agreement or acknowledgment.": "用来礼貌地表示同意，或表示听到了对方的话。",
   "Yes, let’s go together.": "好，我们一起去。",
   "Yes, here it is.": "好，在这儿。",

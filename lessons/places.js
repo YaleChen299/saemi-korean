@@ -22,7 +22,7 @@ window.HARU_LESSONS.push({
         {"type": "bridge", "text": "Knowing the station name gets you only halfway there. Say which side of it to meet on and how to get there."},
         {type: "text", text: "Someone is giving directions. Listen once for where they are now, then again for where they are going and how they will get there."},
         {
-          type: "exchange", register: {level: "해요체", note: "도서관에 어떻게 가요? is a polite way to ask for directions. The other person can answer briefly with 버스로 가요 and keep the same tone."},
+          type: "exchange", register: {casual: [2, "도서관에 어떻게 가?"], level: "해요체", note: "도서관에 어떻게 가요? is a polite way to ask for directions. The other person can answer briefly with 버스로 가요 and keep the same tone."},
           rows: [["A", "지금 어디에 있어요?", "Where are you now?"], ["B", "역 앞에 있어요.", "I’m in front of the station."], ["A", "도서관에 어떻게 가요?", "How do you get to the library?"], ["B", "버스로 가요.", "I go by bus."]]
         },
         {"type": "breakdown", "chunks": [["Location", 2], ["Predicate", 1]], "line": "역 앞에 있어요.", "parts": ["역 · station", "앞 + 에 · in front of", "있어요 · am located"]},
