@@ -163,7 +163,10 @@ function blockHTML(b,i){
     case "tip":return icon("bulb",22)+'<p><strong>'+escapeHTML(b.title)+'</strong> '+noteProse(b,i)+'</p>'
     case "note":return '<details><summary>'+escapeHTML(b.title)+icon("down",18)+'</summary><p>'+noteProse(b,i)+'</p></details>'
     case "image":return '<figure><img src="'+attr(b.src)+'" alt="'+attr(b.alt)+'"><figcaption>'+prose(b.caption||"")+'</figcaption></figure>'
-    case "examples":return (b.speakers?conversationControls(b,i):"")+b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j,b.speakers?.[j])).join("")
+    case "examples":{
+      const rows=b.rows.map((row,j)=>renderExample(row,lesson,"example-"+i+"-"+j,b.speakers?.[j])).join("")
+      return b.speakers?conversationControls(b,i)+'<div class="conversation-turns">'+rows+'</div>':rows
+    }
     case "patternPeek":case "bridge":case "repair":case "contrast":case "soundFocus":case "frame":return teachingBlock(b,i)
     case "composer":return hangulComposer.html(b)
     case "syllables":return syllableDiagram(b.words,v??0,i,b.readChunks)
