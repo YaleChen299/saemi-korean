@@ -803,3 +803,30 @@ dialog:has(.lookup-card) h2{font-size:1.85rem;overflow-wrap:anywhere}
 .phrase-words>div{min-width:0;padding:9px;overflow-wrap:anywhere}
 .phrase-words>div+div{border-left:2px solid var(--surface)}
 .phrase-words .word{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* About page • hands-on feature guide */
+.about-features dl>div{border:0;padding:0}
+.about-features dt{color:var(--ink);font-size:1.12rem}
+.feature-tour{background:var(--subtle);border:1px solid var(--hair);border-radius:16px;padding:.85rem;margin:.6rem 0 .8rem;text-align:center;color:var(--green)}
+.tour-row{display:flex;gap:.55rem;align-items:center;justify-content:center;flex-wrap:wrap}
+.tour-row+.tour-row{margin-top:.65rem}
+.tour-row img{width:2.6rem;margin:0}
+.feature-tour .demo-clip{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.15rem .4rem;max-width:100%;min-height:44px;padding:.5rem .7rem;border:1px solid var(--control-line);background:var(--surface);color:var(--green);border-radius:12px;box-shadow:var(--shadow);font-weight:700}
+.demo-clip span{font-size:1.1rem;word-break:keep-all}
+.demo-clip small{flex-basis:100%;color:var(--copy);font-weight:400}
+.feature-tour .demo-clip:hover,.feature-tour .demo-clip:focus-visible{background:var(--mint)}
+.feature-tour summary{cursor:pointer;font-weight:700;font-size:.92rem;padding:.6rem 0 0}
+.feature-tour details[open] summary{margin-bottom:.6rem}
+@media(min-width:760px){
+  .about-features dl{gap:1.6rem}
+  .about-features dl>div{display:flow-root}
+  .feature-tour{float:left;width:46%;margin:.3rem 1.25rem .4rem 0}
+}
+.feature-tour .tour-dialogue{margin:0;padding:0}
+.tour-dialogue .dialogue{display:grid;justify-items:start;gap:.3rem;padding:.55rem;border-radius:12px}
+.tour-dialogue .dialogue:nth-child(even){justify-items:end}
+.feature-tour .secondary{max-width:100%;white-space:normal;height:auto;min-height:44px}
+.feature-tour .sentence-meaning{margin-inline:auto;text-align:center}
+.tour-device{display:grid;gap:.25rem;justify-items:center;font-size:.85rem}
+#tour-mode[aria-pressed=true]{background:var(--mint)}
+#tour-school{font-size:1.35rem;min-height:44px}

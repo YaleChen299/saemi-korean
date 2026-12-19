@@ -19,7 +19,12 @@ const aboutCopy={
       ["自己动手造句","在第 02 课的造句练习里，加上时间或地点，逐块听自己拼出的句子，再听整句。打开例句的“意思”，点韩文词语就能查词，关掉词条就能接着读。"],
       ["选一个角色练对话","先听完整段对话。点语体标签，比较对话里的礼貌说法和对亲近朋友的说法。再打开“口语练习”，选一个角色。轮到你时，先自己接话，再听示范。需要多练一句时，可以选好起始句和结束句，再打开循环播放。"],
       ["从听懂到自己说","做听力题时，先听清对方说了什么，再选答案。到了口语任务，试着先按自己的想法说一遍，再打开示范，用自查清单看看有没有把意思说全。"],
-      ["复习收藏的单词","查词时随手收藏。在词汇页的“单词卡”下选择“收藏的单词”，先试着回想，再翻卡核对。想换手机接着学时，用进度链接或二维码带走这次的学习记录。"]
+      ["复习收藏的单词","查词时随手收藏。在词汇页的“单词卡”下选择“收藏的单词”，先试着回想，再翻卡核对。想换手机接着学时，用进度链接或二维码带走这次的学习记录。"],
+      ["连续播放整段对话","点“播放整段对话”，跟着高亮看是谁在说话。想停下来跟读时，点“停止对话”。再点某一句旁边的喇叭，就能单独重听。"],
+      ["听发音或查词义","点下方的按钮切换模式，再试试点 학교。喇叭模式会朗读，书本模式会打开词条。页面上的悬浮按钮也能切换，设置会沿用到课程里。"],
+      ["展开整句的意思","点“意思”查看译文和汉字，再点展开行里的 책을，看看它对应哪个词条。"],
+      ["切换录音和合成语音","打开音频设置，关闭“优先播放课程录音”，即可用设备的韩语语音朗读。设备有多个韩语声音时，可以在列表里选择。"],
+      ["换台设备接着学","网页版可用手机扫码或复制链接，在另一台设备上确认导入。打开本地文件时，先下载进度文件，再在新设备上导入。每次转移只包含当时的进度。"]
     ],
     brand:"새미 和那一小口泉水",
     brandText:"샘 是韩语固有词，指泉眼。接上主格助词 이，샘이 连读成 [새미]。我们把这个读音写成名字「새미」。再看看 미：方方的 ㅁ 围出一池泉水，小水滴从水面探出头来。",
@@ -45,7 +50,12 @@ const aboutCopy={
       ["Build your own sentence","In Unit 02’s sentence builder, add a time or place. Listen to each part, then play the sentence you built. Open Meaning under an example and tap a Korean word to look it up without losing your place."],
       ["Practise one side of a dialogue","Listen to a dialogue and open its speech-level label to compare a line with what you might say to a close friend. Then open Speaking practice and choose a role. Give your reply before playing the model. Select a short range to repeat any lines you want to practise together."],
       ["Go from listening to speaking","In a listening quiz, use what you hear to choose an answer. For a speaking task, try your own response before opening the model. Use the self-check to see whether you got your message across."],
-      ["Come back to the words you want to keep","Bookmark a word as you read. Under Flashcards in Vocabulary, choose Saved words. Try to recall each answer before you reveal it. To continue on your phone, carry your progress over with a link or QR code."]
+      ["Come back to the words you want to keep","Bookmark a word as you read. Under Flashcards in Vocabulary, choose Saved words. Try to recall each answer before you reveal it. To continue on your phone, carry your progress over with a link or QR code."],
+      ["Play a whole conversation","Select Play all and follow the highlight as each speaker takes a turn. Choose Stop dialogue to pause your practice, then use a speaker button to replay one line."],
+      ["Switch between sound and word lookup","Switch modes below, then tap 학교. The speaker mode reads it aloud. The book mode opens its entry. The floating button does the same thing, and your choice carries into lessons."],
+      ["Reveal the sentence meaning","Open Meaning to see the translation and Hanja. Tap 책을 in the expanded line to see which dictionary entry it belongs to."],
+      ["Choose a Korean voice","Open Audio and turn off Recorded clips first to hear your device’s Korean voice throughout. If several Korean voices are installed, choose one from the list."],
+      ["Take your progress to another device","On the website, scan the QR code or copy the link and confirm the import on your other device. For a local copy, download the progress file and import it there. Repeat the transfer after studying to include new progress."]
     ],
     brand:"The spring inside 새미",
     brandText:"샘 is a native Korean word for a spring. Add the subject particle 이 and 샘이 sounds like [새미], which we chose as the spelling of the name. Look inside 미 in the logo: the square ㅁ holds a little pool, with a droplet peeking above the water.",
@@ -62,6 +72,56 @@ function aboutPage(){
     '<h2>'+copy.sound+'</h2><p>'+noteProse({text:copy.soundText},"about-soundText")+'</p><div class="actions">'+
     ["학교","학생"].map(word=>speakBtn(word,'<span lang="ko">'+word+'</span>'+icon("sound",17))).join("")+'</div>'+
     '<h2>'+copy.origin+'</h2><p>'+noteProse({text:copy.originText},"about-originText")+'</p>'+
-    '<section class="about-features"><h2>'+copy.features+'</h2><dl>'+copy.highlights.map(([title,intro])=>'<div><dt>'+escapeHTML(title)+'</dt><dd>'+escapeHTML(intro)+'</dd></div>').join("")+'</dl></section>'+
+    '<section class="about-features"><h2>'+copy.features+'</h2><dl>'+copy.highlights.map(([title,intro],i)=>'<div><dt>'+escapeHTML(title)+'</dt><dd>'+aboutDemo(i)+escapeHTML(intro)+'</dd></div>').join("")+'</dl></section>'+
     '<h2>'+copy.brand+'</h2><p>'+noteProse({text:copy.brandText},"about-brandText")+'</p><p>'+noteProse({text:copy.subtitleText},"about-subtitleText")+'</p></article>'
+}
+
+// Miniatures use the same playback controls as the lesson, without saving an attempt.
+function aboutDemo(index){
+  const t=(en,zh)=>explanationLanguage==="zh-Hans"?zh:en
+  const art=name=>'<img src="assets/'+name+'.svg" width="48" height="48" alt="">'
+  const clip=(ko,hint="")=>speakBtn(ko,'<span lang="ko">'+ko+'</span>'+icon("sound",15)+
+    (hint?'<small>'+hint+'</small>':""),"demo-clip",t("Hear ","听 "))
+  const row=(...parts)=>'<div class="tour-row">'+parts.join("")+'</div>'
+  const reveal=(prompt,answer)=>'<details><summary>'+prompt+'</summary>'+answer+'</details>'
+  const demos=[
+    ()=>row(art("day"),clip("하","ㅎ + ㅏ"),"+",clip("루","ㄹ + ㅜ"))+row("↓",clip("하루",t("a day","一天"))),
+    ()=>row(clip("아침에"),clip("뭐"),clip("해요?"))+
+      row(clip("아침에 뭐 해요?",t("What do you do in the morning?","早上做什么？"))),
+    ()=>row(clip("일이 많아서",t("Reason","原因")), "→",clip("못 갔어요",t("Result","结果")))+
+      reveal(t("Unpack the reason","拆开看原因"),row(clip("일이",t("work + subject marker","工作 + 主格助词")),clip("많아서",t("because there’s a lot","因为很多")))),
+    ()=>row(art("saemi-icon"),clip("책상",t("desk · 冊床","书桌 · 冊床")))+
+      reveal(t("Which part means book?","哪个字表示书？"),row(clip("책",t("冊 · book","冊 · 书")),"→",clip("책상",t("冊床 · desk","冊床 · 书桌")))),
+    ()=>row(clip("논문을",t("Object","宾语")),clip("읽어요",t("Verb","动词")))+
+      reveal(t("Add a time","加上时间"),row(clip("오늘 논문을 읽어요.",t("I’m reading a paper today.","我今天读论文。")))),
+    ()=>row(art("tiger"),clip("아침에 뭐 해요?",t("A · Your partner","A · 对方")))+
+      reveal(t("B · Reply aloud, then listen","B · 先回答，再听示范"),row(clip("커피를 마셔요. 책도 읽어요.",t("I drink coffee. I read books too.","我喝咖啡，也看书。")))),
+    ()=>row(speakBtn("저도 책을 읽어요.",icon("sound",20)+t("Listen first","先听一听"),"demo-clip"))+
+      reveal(t("What does the speaker read?","说话人读什么？"),row(icon("book",28),clip("저도 책을 읽어요.",t("I read books too. Now repeat it.","我也看书。跟着读一遍。")))),
+    ()=>row(icon("bookmark",22),clip("학교"),"→",icon("cards",25))+
+      reveal(t("Flip the card","翻卡核对"),row(clip("학교",t("學校 · school","學校 · 学校")))),
+    ()=>'<div class="block tour-dialogue" data-lesson="present">'+
+      btn("playExchange",icon("play",16)+lessonTranslation("Play all"),"secondary compact","tour",'aria-pressed="false"')+
+      '<div class="conversation-turns">'+tourTurns().map(([speaker,ko])=>
+        '<div class="dialogue">'+dialogueSpeakerLabel(speaker)+clip(ko)+'</div>').join("")+'</div></div>',
+    ()=>row(btn("toggleWordMode",tourModeLabel(),"secondary compact","",'id="tour-mode" aria-pressed="'+lookupNotes+'"'))+
+      row(noteWord("학교","학교","tour-school")),
+    ()=>row(clip("저도 책을 읽어요."))+sentenceMeaning("저도 책을 읽어요.","I read books too.","tour",tourLesson()),
+    ()=>row(btn("tourAudio",icon("headphones",19)+t("Audio","音频设置"),"secondary compact"))+
+      row(clip("안녕하세요!")),
+    ()=>row('<span class="tour-device">'+icon("system",28)+t("This device","本机")+'</span>',"→",
+      '<span class="tour-device">'+icon("system",23)+t("New device","新设备")+'</span>')+
+      row(btn("progressLinks",lessonTranslation("Transfer progress"),"secondary compact"))
+  ]
+  return '<div class="feature-tour">'+demos[index]()+'</div>'
+}
+
+function tourLesson(){
+  return library.find(l=>l.id==="present")
+}
+function tourTurns(){
+  return exchangeRows(tourLesson().sections.flatMap(section=>section.blocks).find(b=>b.type==="exchange"))
+}
+function tourModeLabel(){
+  return icon(lookupNotes?"book":"sound",19)+lessonTranslation(lookupNotes?"Tap a word to look it up":"Tap a word to hear it")
 }

@@ -175,6 +175,11 @@ function setNoteLookup(enabled){
 }
 function renderWordMode(){
   const toggle=$("#word-mode")
+  const tour=$("#tour-mode")
+  if(tour){
+    tour.innerHTML=tourModeLabel()
+    tour.setAttribute("aria-pressed",String(lookupNotes))
+  }
   toggle.innerHTML=icon(lookupNotes?"book":"sound",22)
   toggle.setAttribute("aria-label",lessonTranslation("Word lookup mode"))
   toggle.setAttribute("aria-pressed",String(lookupNotes))
@@ -443,7 +448,7 @@ function handleAction(el){
     case "importProgress":importProgress();break
     case "library":courseIndex();break
     case "exercise":exerciseAction(value);break
-    case "playExchange":playExchange(exchangeRows(getBlock(n)),el);break
+    case "playExchange":playExchange(value==="tour"?tourTurns():exchangeRows(getBlock(n)),el);break
     case "listenOnly":$("#status").classList.remove("show");playKorean(el.dataset.clip,el);break
     case "recordings":settings.recordings=settings.recordings===false;persist("audio",settings);stopSound();renderSound();break
     case "guides":
@@ -526,6 +531,11 @@ function handleAction(el){
     case "appearance":appearance.panel($("#themePanel").hidden);break
     case "theme":appearance.choose(value);break
     case "audio":soundPanel($("#soundPanel").hidden);break
+    case "tourAudio":
+      $("#audio").focus()
+      $("#audio").scrollIntoView({block:"nearest"})
+      soundPanel(true)
+      break
     case "rate":settings.rate=n;persist("audio",settings);renderSound();break
     case "help":soundPanel(false);audioHelp();break
     case "about":sources();break
